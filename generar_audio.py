@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Genera la narración de los videos con edge-tts.
 
-Voz: es-CO-SalomeNeural, con la velocidad reducida un 5% (--rate=-5%)
+Voz: es-MX-JorgeNeural, con la velocidad reducida un 5% (--rate=-5%)
 para que suene más pausada y natural.
 
 Ejemplos:
@@ -19,7 +19,7 @@ from typing import Optional
 
 import edge_tts
 
-VOZ = "es-CO-SalomeNeural"
+VOZ = "es-MX-JorgeNeural"
 VELOCIDAD = "-5%"
 
 
@@ -50,7 +50,7 @@ async def generar_audio(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Genera audio con edge-tts (voz es-CO-SalomeNeural, -5%).")
+    parser = argparse.ArgumentParser(description="Genera audio con edge-tts (voz es-MX-JorgeNeural, -5%).")
     fuente = parser.add_mutually_exclusive_group(required=True)
     fuente.add_argument("--texto", help="Texto a narrar.")
     fuente.add_argument("--archivo", type=Path, help="Archivo .txt con el guion.")
