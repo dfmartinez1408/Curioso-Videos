@@ -2,7 +2,7 @@
 
 Usage: python revoz.py <folder>   (folder holds original.mp4, guion.txt, asr.json)
 """
-import difflib, json, re, subprocess, sys, unicodedata
+import difflib, json, os, re, subprocess, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 
 GEN = str(__import__("pathlib").Path(__file__).resolve().parent.parent / "generar_audio.py")
@@ -26,7 +26,7 @@ at = [norm(w["w"]) for w in asr]
 m = {}
 for b in difflib.SequenceMatcher(None, st, at, autojunk=False).get_matching_blocks():
     for i in range(b.size): m[b.a + i] = b.b + i
-starts, last_end = [], None
+starts = []
 for k in range(len(sents)):
     idx = [i for i, o in enumerate(owner) if o == k]
     hit = next((i for i in idx if i in m), None)
@@ -45,6 +45,13 @@ try:
         if not cands:
             cands = [t for t, txt in caps if ws[0] in [norm(w) for w in txt.split() if norm(w)][:2]
                      and abs(t - starts[k]) < 1.5]
+        # order rule: a sentence can't start before the previous sentence's last word was shown
+        # (video 50: "en dos mil veintidós" was anchored on the caption of "...en dos mil diecinueve")
+        if k:
+            pw = [w for w in [norm(x) for x in sents[k - 1].split()][-3:] if len(w) >= 4]
+            seen = lambda t: "".join(dict.fromkeys(c for u, c in cs if starts[k - 1] <= u <= t + 0.05))
+            if pw and pw[-1][:5] in seen(starts[k] + 4):   # skip if OCR never shows that word
+                cands = [t for t in cands if pw[-1][:5] in seen(t)]
         if cands:
             # earliest frame of the closest run of matching frames
             best = min(cands, key=lambda t: abs(t - starts[k]))
@@ -55,6 +62,8 @@ except FileNotFoundError:
     pass
 for k in range(1, len(starts)):
     starts[k] = max(starts[k], starts[k-1] + 0.3)
+if os.environ.get("DRYRUN"):
+    print(n, "starts", starts); raise SystemExit
 lastidx = [i for i, o in enumerate(owner) if o == len(sents) - 1]
 hits = [i for i in lastidx if i in m]
 speech_end = min(asr[m[hits[-1]]]["e"] + (lastidx[-1] - hits[-1]) * 0.3, VID - 0.2)
