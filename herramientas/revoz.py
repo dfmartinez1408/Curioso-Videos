@@ -62,6 +62,21 @@ except FileNotFoundError:
     pass
 for k in range(1, len(starts)):
     starts[k] = max(starts[k], starts[k-1] + 0.3)
+# snap each sentence start back to the start of the scene transition that opens it, so the new
+# image never shows up before the voice (video 51: scenes led the voice by 0.1-0.3 s).
+# Scene score is measured above the caption band (captions sit at y>=1330).
+_sc = subprocess.run(["ffmpeg", "-i", f"{n}/original.mp4", "-vf",
+                      "crop=iw:1250:0:0,select='gte(scene,0)',metadata=print:key=lavfi.scene_score",
+                      "-f", "null", "-"], capture_output=True, text=True).stderr
+SC = [(float(a), float(b)) for a, b in re.findall(r"pts_time:([0-9.]+).*?scene_score=([0-9.]+)", _sc, re.S)]
+for k in range(1, len(starts)):
+    win = [i for i, (a, _) in enumerate(SC) if starts[k] - 0.5 <= a <= starts[k] + 0.1]
+    if not win: continue
+    i = max(win, key=lambda i: SC[i][1])
+    if SC[i][1] < 0.015: continue                      # no scene change at this sentence
+    while i > 0 and SC[i - 1][1] >= 0.012 and SC[i - 1][0] >= starts[k] - 0.6: i -= 1
+    if SC[i][0] < starts[k]:
+        starts[k] = round(max(SC[i][0], starts[k - 1] + 0.3), 3)
 if os.environ.get("DRYRUN"):
     print(n, "starts", starts); raise SystemExit
 lastidx = [i for i, o in enumerate(owner) if o == len(sents) - 1]
