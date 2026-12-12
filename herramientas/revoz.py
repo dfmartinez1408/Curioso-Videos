@@ -1,4 +1,6 @@
-"""Re-narrate a finished video with Jorge (es-MX-JorgeNeural, -5%) keeping burned-in captions in sync.
+"""Re-narrate a finished video with Jorge (es-MX-JorgeNeural, +15%) keeping burned-in captions in sync.
+
+Each video slice is sped up or slowed down so its sentence fits with a short pause after it.
 
 Usage: python revoz.py <folder>   (folder holds original.mp4, guion.txt, asr.json)
 """
@@ -6,7 +8,8 @@ import difflib, json, os, re, subprocess, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 
 GEN = str(__import__("pathlib").Path(__file__).resolve().parent.parent / "generar_audio.py")
-GAP = 0.25          # pause after each sentence
+GAP = float(os.environ.get("GAP", 0.12))    # pause after each sentence (max 0.15 s asked)
+FMIN = float(os.environ.get("FMIN", 0.6))   # fastest allowed video speed-up (slice duration factor)
 n = sys.argv[1]
 run = lambda *a: subprocess.run(a, check=True, capture_output=True, text=True).stdout
 dur = lambda f: float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f))
@@ -93,7 +96,7 @@ def gen(k):
     return dur(f"{n}/seg_{k:02d}.wav")
 with ThreadPoolExecutor(4) as ex: speech = list(ex.map(gen, range(len(sents))))
 
-# --- slice video at sentence starts, stretch each slice so its sentence fits (never speed up)
+# --- slice video at sentence starts, retime each slice so its sentence + GAP fills it
 N = len(sents); cut = [0.0] + starts[1:] + [VID]
 pos, total, report, expr = [], 0.0, [], None
 pieces = []
@@ -101,9 +104,9 @@ for k in range(N):
     slot = cut[k + 1] - cut[k]
     pre = starts[0] if k == 0 else 0.0
     post = (VID - speech_end) if k == N - 1 else GAP
-    D = max(slot, pre + speech[k] + post); f = D / slot
+    f = max(FMIN, (speech[k] + post) / (slot - pre)); D = f * slot
     pieces.append((cut[k], total, f))
-    pos.append(total + pre); total += D
+    pos.append(total + pre * f); total += D
     report.append(f"x{f:.2f}")
 expr = f"{pieces[-1][1]:.4f}+(T-{pieces[-1][0]:.4f})*{pieces[-1][2]:.5f}"
 for c0, o, f in reversed(pieces[:-1]):
