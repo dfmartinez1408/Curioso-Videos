@@ -2,7 +2,7 @@
 
 ## Generar la narración (edge-tts)
 
-La voz es `es-MX-JorgeNeural`, con la velocidad reducida un 5% (`--rate=-5%`) para que suene más pausada y natural.
+La voz es `es-MX-JorgeNeural`, con la velocidad aumentada un 15% (`--rate=+15%`) para que los videos se sientan rápidos.
 
 ```bash
 pip install -r requirements.txt
@@ -17,7 +17,7 @@ python generar_audio.py --archivo guiones/video1.txt -o audio/video1.mp3 --subti
 Desde la línea de comandos, lo mismo sin el script:
 
 ```bash
-edge-tts --voice es-MX-JorgeNeural --rate=-5% --text "Hola, curiosos" --write-media audio/intro.mp3
+edge-tts --voice es-MX-JorgeNeural --rate=+15% --text "Hola, curiosos" --write-media audio/intro.mp3
 ```
 
 ## Cambiar la voz de un video ya terminado
