@@ -88,7 +88,7 @@ export const Catatumbo: React.FC<{ t: Tiempos }> = ({ t }) => {
   );
 };
 
-type WF = { w: (p: string, n?: number) => number };
+export type WF = { w: (p: string, n?: number) => number };
 
 const Gancho: React.FC<WF> = ({ w }) => {
   const f = useCurrentFrame();
@@ -248,7 +248,7 @@ const Atrapada: React.FC<WF> = ({ w }) => {
   );
 };
 
-const Cierre: React.FC<WF> = ({ w }) => {
+export const Cierre: React.FC<WF> = ({ w }) => {
   const f = useCurrentFrame();
   const s = salta(f, w("tú"), FPS, 12);
   const b = salta(f, w("leo"), FPS, 12);

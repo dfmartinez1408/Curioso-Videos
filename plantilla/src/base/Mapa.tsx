@@ -35,8 +35,9 @@ export const Mapa: React.FC<{
   zonas?: { lon: number; lat: number; km: number; at: number; color?: string }[];
   puntos?: Punto[];
   etiquetas?: Etiqueta[];
+  rutas?: { puntos: [number, number][]; at: number; dur: number; color?: string }[];
   entrada?: number;
-}> = ({ camaras, resaltar = [], tenir = [], zonas = [], puntos = [], etiquetas = [], entrada = 0 }) => {
+}> = ({ camaras, resaltar = [], tenir = [], zonas = [], puntos = [], etiquetas = [], rutas = [], entrada = 0 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const cams = useMemo(() => camaras.map((c) => ({ f: c.f, ...ajuste(c.caja) })), [camaras]);
@@ -94,6 +95,29 @@ export const Mapa: React.FC<{
             <g key={j} opacity={a}>
               <path d={path(d) ?? ""} fill={col} fillOpacity={0.55 * pulso} filter="url(#brillo)" />
               <path d={path(d) ?? ""} fill={col} fillOpacity={0.35 * pulso} stroke={col} strokeWidth={4} />
+            </g>
+          );
+        })}
+        {rutas.map((r, j) => {
+          const xyz = r.puntos.map(([lo, la]) => xy(lo, la));
+          const segs = xyz.slice(1).map((q, k) => Math.hypot(q[0] - xyz[k][0], q[1] - xyz[k][1]));
+          const total = segs.reduce((a, b) => a + b, 0);
+          const avance = interpolate(f, [r.at, r.at + r.dur], [0, total], { ...clamp, easing: inOut });
+          let resto = avance; let punta = xyz[0];
+          for (let k = 0; k < segs.length && resto > 0; k++) {
+            const u = Math.min(1, resto / segs[k]);
+            punta = [xyz[k][0] + (xyz[k + 1][0] - xyz[k][0]) * u, xyz[k][1] + (xyz[k + 1][1] - xyz[k][1]) * u];
+            resto -= segs[k];
+          }
+          const d = "M" + xyz.map((q) => `${q[0]},${q[1]}`).join(" L");
+          const col = r.color ?? C.oro;
+          return f < r.at ? null : (
+            <g key={`r${j}`}>
+              <path d={d} fill="none" stroke={col} strokeOpacity={0.35} strokeWidth={14} strokeLinecap="round" strokeLinejoin="round"
+                strokeDasharray={`${avance} ${total + 10}`} filter="url(#brillo)" />
+              <path d={d} fill="none" stroke={col} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round"
+                strokeDasharray={`${avance} ${total + 10}`} />
+              <circle cx={punta[0]} cy={punta[1]} r={13} fill="#fff" stroke={col} strokeWidth={6} />
             </g>
           );
         })}

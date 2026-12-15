@@ -1,0 +1,825 @@
+{
+ "lineas": [
+  {
+   "texto": "La natilla y los buñuelos no son colombianos. Bueno, no del todo.",
+   "inicio": 0.0,
+   "fin": 4.224,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 0.0,
+     "fin": 0.066
+    },
+    {
+     "texto": "natilla",
+     "inicio": 0.077,
+     "fin": 0.458
+    },
+    {
+     "texto": "y",
+     "inicio": 0.469,
+     "fin": 0.512
+    },
+    {
+     "texto": "los",
+     "inicio": 0.523,
+     "fin": 0.686
+    },
+    {
+     "texto": "buñuelos",
+     "inicio": 0.697,
+     "fin": 1.143
+    },
+    {
+     "texto": "no",
+     "inicio": 1.153,
+     "fin": 1.316
+    },
+    {
+     "texto": "son",
+     "inicio": 1.327,
+     "fin": 1.512
+    },
+    {
+     "texto": "colombianos",
+     "inicio": 1.523,
+     "fin": 2.208
+    },
+    {
+     "texto": "Bueno",
+     "inicio": 2.951,
+     "fin": 3.31
+    },
+    {
+     "texto": "no",
+     "inicio": 3.571,
+     "fin": 3.712
+    },
+    {
+     "texto": "del",
+     "inicio": 3.723,
+     "fin": 3.886
+    },
+    {
+     "texto": "todo",
+     "inicio": 3.897,
+     "fin": 4.212
+    }
+   ]
+  },
+  {
+   "texto": "Los dos llegaron de España en la época de la Colonia, y tienen raíces árabes.",
+   "inicio": 4.344,
+   "fin": 8.268,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 4.344,
+     "fin": 4.487
+    },
+    {
+     "texto": "dos",
+     "inicio": 4.498,
+     "fin": 4.661
+    },
+    {
+     "texto": "llegaron",
+     "inicio": 4.672,
+     "fin": 4.998
+    },
+    {
+     "texto": "de",
+     "inicio": 5.009,
+     "fin": 5.074
+    },
+    {
+     "texto": "España",
+     "inicio": 5.085,
+     "fin": 5.444
+    },
+    {
+     "texto": "en",
+     "inicio": 5.454,
+     "fin": 5.531
+    },
+    {
+     "texto": "la",
+     "inicio": 5.541,
+     "fin": 5.672
+    },
+    {
+     "texto": "época",
+     "inicio": 5.683,
+     "fin": 5.987
+    },
+    {
+     "texto": "de",
+     "inicio": 5.998,
+     "fin": 6.085
+    },
+    {
+     "texto": "la",
+     "inicio": 6.096,
+     "fin": 6.172
+    },
+    {
+     "texto": "Colonia",
+     "inicio": 6.183,
+     "fin": 6.65
+    },
+    {
+     "texto": "y",
+     "inicio": 6.889,
+     "fin": 6.987
+    },
+    {
+     "texto": "tienen",
+     "inicio": 6.998,
+     "fin": 7.313
+    },
+    {
+     "texto": "raíces",
+     "inicio": 7.324,
+     "fin": 7.759
+    },
+    {
+     "texto": "árabes",
+     "inicio": 7.77,
+     "fin": 8.259
+    }
+   ]
+  },
+  {
+   "texto": "La natilla viene de las coladas de harina y leche de los españoles.",
+   "inicio": 8.387,
+   "fin": 11.464,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 8.387,
+     "fin": 8.46
+    },
+    {
+     "texto": "natilla",
+     "inicio": 8.471,
+     "fin": 8.841
+    },
+    {
+     "texto": "viene",
+     "inicio": 8.852,
+     "fin": 9.08
+    },
+    {
+     "texto": "de",
+     "inicio": 9.091,
+     "fin": 9.189
+    },
+    {
+     "texto": "las",
+     "inicio": 9.199,
+     "fin": 9.33
+    },
+    {
+     "texto": "coladas",
+     "inicio": 9.341,
+     "fin": 9.732
+    },
+    {
+     "texto": "de",
+     "inicio": 9.743,
+     "fin": 9.808
+    },
+    {
+     "texto": "harina",
+     "inicio": 9.819,
+     "fin": 10.123
+    },
+    {
+     "texto": "y",
+     "inicio": 10.134,
+     "fin": 10.199
+    },
+    {
+     "texto": "leche",
+     "inicio": 10.21,
+     "fin": 10.504
+    },
+    {
+     "texto": "de",
+     "inicio": 10.515,
+     "fin": 10.602
+    },
+    {
+     "texto": "los",
+     "inicio": 10.613,
+     "fin": 10.754
+    },
+    {
+     "texto": "españoles",
+     "inicio": 10.765,
+     "fin": 11.46
+    }
+   ]
+  },
+  {
+   "texto": "Aquí se adaptó con ingredientes locales, hasta volverse un postre nuestro.",
+   "inicio": 11.584,
+   "fin": 15.138,
+   "palabras": [
+    {
+     "texto": "Aquí",
+     "inicio": 11.584,
+     "fin": 11.763
+    },
+    {
+     "texto": "se",
+     "inicio": 11.774,
+     "fin": 11.872
+    },
+    {
+     "texto": "adaptó",
+     "inicio": 11.883,
+     "fin": 12.209
+    },
+    {
+     "texto": "con",
+     "inicio": 12.22,
+     "fin": 12.35
+    },
+    {
+     "texto": "ingredientes",
+     "inicio": 12.361,
+     "fin": 12.926
+    },
+    {
+     "texto": "locales",
+     "inicio": 12.937,
+     "fin": 13.405
+    },
+    {
+     "texto": "hasta",
+     "inicio": 13.6,
+     "fin": 13.828
+    },
+    {
+     "texto": "volverse",
+     "inicio": 13.839,
+     "fin": 14.296
+    },
+    {
+     "texto": "un",
+     "inicio": 14.307,
+     "fin": 14.426
+    },
+    {
+     "texto": "postre",
+     "inicio": 14.437,
+     "fin": 14.752
+    },
+    {
+     "texto": "nuestro",
+     "inicio": 14.763,
+     "fin": 15.138
+    }
+   ]
+  },
+  {
+   "texto": "Y los buñuelos de los recetarios de los siglos dieciocho y diecinueve eran de harina de trigo, no llevaban queso, y a veces se bañaban en almíbar.",
+   "inicio": 15.258,
+   "fin": 22.244,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 15.258,
+     "fin": 15.288
+    },
+    {
+     "texto": "los",
+     "inicio": 15.299,
+     "fin": 15.462
+    },
+    {
+     "texto": "buñuelos",
+     "inicio": 15.473,
+     "fin": 15.864
+    },
+    {
+     "texto": "de",
+     "inicio": 15.875,
+     "fin": 15.94
+    },
+    {
+     "texto": "los",
+     "inicio": 15.951,
+     "fin": 16.093
+    },
+    {
+     "texto": "recetarios",
+     "inicio": 16.104,
+     "fin": 16.647
+    },
+    {
+     "texto": "de",
+     "inicio": 16.658,
+     "fin": 16.723
+    },
+    {
+     "texto": "los",
+     "inicio": 16.734,
+     "fin": 16.821
+    },
+    {
+     "texto": "siglos",
+     "inicio": 16.832,
+     "fin": 17.147
+    },
+    {
+     "texto": "dieciocho",
+     "inicio": 17.158,
+     "fin": 17.604
+    },
+    {
+     "texto": "y",
+     "inicio": 17.614,
+     "fin": 17.658
+    },
+    {
+     "texto": "diecinueve",
+     "inicio": 17.669,
+     "fin": 18.18
+    },
+    {
+     "texto": "eran",
+     "inicio": 18.19,
+     "fin": 18.386
+    },
+    {
+     "texto": "de",
+     "inicio": 18.397,
+     "fin": 18.462
+    },
+    {
+     "texto": "harina",
+     "inicio": 18.473,
+     "fin": 18.723
+    },
+    {
+     "texto": "de",
+     "inicio": 18.734,
+     "fin": 18.843
+    },
+    {
+     "texto": "trigo",
+     "inicio": 18.854,
+     "fin": 19.18
+    },
+    {
+     "texto": "no",
+     "inicio": 19.451,
+     "fin": 19.571
+    },
+    {
+     "texto": "llevaban",
+     "inicio": 19.582,
+     "fin": 19.984
+    },
+    {
+     "texto": "queso",
+     "inicio": 19.995,
+     "fin": 20.354
+    },
+    {
+     "texto": "y",
+     "inicio": 20.593,
+     "fin": 20.691
+    },
+    {
+     "texto": "a",
+     "inicio": 20.701,
+     "fin": 20.756
+    },
+    {
+     "texto": "veces",
+     "inicio": 20.767,
+     "fin": 21.049
+    },
+    {
+     "texto": "se",
+     "inicio": 21.06,
+     "fin": 21.147
+    },
+    {
+     "texto": "bañaban",
+     "inicio": 21.158,
+     "fin": 21.571
+    },
+    {
+     "texto": "en",
+     "inicio": 21.582,
+     "fin": 21.691
+    },
+    {
+     "texto": "almíbar",
+     "inicio": 21.701,
+     "fin": 22.19
+    }
+   ]
+  },
+  {
+   "texto": "El buñuelo de queso que hoy conocemos es una versión colombiana.",
+   "inicio": 22.364,
+   "fin": 25.228,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 22.364,
+     "fin": 22.431
+    },
+    {
+     "texto": "buñuelo",
+     "inicio": 22.442,
+     "fin": 22.779
+    },
+    {
+     "texto": "de",
+     "inicio": 22.789,
+     "fin": 22.887
+    },
+    {
+     "texto": "queso",
+     "inicio": 22.898,
+     "fin": 23.203
+    },
+    {
+     "texto": "que",
+     "inicio": 23.213,
+     "fin": 23.333
+    },
+    {
+     "texto": "hoy",
+     "inicio": 23.344,
+     "fin": 23.507
+    },
+    {
+     "texto": "conocemos",
+     "inicio": 23.518,
+     "fin": 24.04
+    },
+    {
+     "texto": "es",
+     "inicio": 24.05,
+     "fin": 24.17
+    },
+    {
+     "texto": "una",
+     "inicio": 24.181,
+     "fin": 24.311
+    },
+    {
+     "texto": "versión",
+     "inicio": 24.322,
+     "fin": 24.659
+    },
+    {
+     "texto": "colombiana",
+     "inicio": 24.67,
+     "fin": 25.228
+    }
+   ]
+  },
+  {
+   "texto": "Además, al principio no eran comida de Navidad: se comían en cualquier época del año.",
+   "inicio": 25.348,
+   "fin": 29.803,
+   "palabras": [
+    {
+     "texto": "Además",
+     "inicio": 25.348,
+     "fin": 25.77
+    },
+    {
+     "texto": "al",
+     "inicio": 25.987,
+     "fin": 26.118
+    },
+    {
+     "texto": "principio",
+     "inicio": 26.129,
+     "fin": 26.596
+    },
+    {
+     "texto": "no",
+     "inicio": 26.607,
+     "fin": 26.781
+    },
+    {
+     "texto": "eran",
+     "inicio": 26.792,
+     "fin": 26.966
+    },
+    {
+     "texto": "comida",
+     "inicio": 26.976,
+     "fin": 27.292
+    },
+    {
+     "texto": "de",
+     "inicio": 27.303,
+     "fin": 27.4
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 27.411,
+     "fin": 27.824
+    },
+    {
+     "texto": "se",
+     "inicio": 28.063,
+     "fin": 28.205
+    },
+    {
+     "texto": "comían",
+     "inicio": 28.216,
+     "fin": 28.574
+    },
+    {
+     "texto": "en",
+     "inicio": 28.585,
+     "fin": 28.683
+    },
+    {
+     "texto": "cualquier",
+     "inicio": 28.694,
+     "fin": 29.053
+    },
+    {
+     "texto": "época",
+     "inicio": 29.063,
+     "fin": 29.335
+    },
+    {
+     "texto": "del",
+     "inicio": 29.346,
+     "fin": 29.509
+    },
+    {
+     "texto": "año",
+     "inicio": 29.52,
+     "fin": 29.803
+    }
+   ]
+  },
+  {
+   "texto": "Se volvieron la pareja de diciembre por las novenas, y por las mezclas listas en caja, que facilitaron hacerlos en casa.",
+   "inicio": 29.923,
+   "fin": 35.856,
+   "palabras": [
+    {
+     "texto": "Se",
+     "inicio": 29.923,
+     "fin": 30.033
+    },
+    {
+     "texto": "volvieron",
+     "inicio": 30.044,
+     "fin": 30.436
+    },
+    {
+     "texto": "la",
+     "inicio": 30.447,
+     "fin": 30.512
+    },
+    {
+     "texto": "pareja",
+     "inicio": 30.523,
+     "fin": 30.849
+    },
+    {
+     "texto": "de",
+     "inicio": 30.86,
+     "fin": 30.947
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 30.957,
+     "fin": 31.381
+    },
+    {
+     "texto": "por",
+     "inicio": 31.392,
+     "fin": 31.555
+    },
+    {
+     "texto": "las",
+     "inicio": 31.566,
+     "fin": 31.697
+    },
+    {
+     "texto": "novenas",
+     "inicio": 31.707,
+     "fin": 32.142
+    },
+    {
+     "texto": "y",
+     "inicio": 32.338,
+     "fin": 32.414
+    },
+    {
+     "texto": "por",
+     "inicio": 32.425,
+     "fin": 32.588
+    },
+    {
+     "texto": "las",
+     "inicio": 32.599,
+     "fin": 32.751
+    },
+    {
+     "texto": "mezclas",
+     "inicio": 32.762,
+     "fin": 33.153
+    },
+    {
+     "texto": "listas",
+     "inicio": 33.164,
+     "fin": 33.501
+    },
+    {
+     "texto": "en",
+     "inicio": 33.512,
+     "fin": 33.61
+    },
+    {
+     "texto": "caja",
+     "inicio": 33.62,
+     "fin": 33.957
+    },
+    {
+     "texto": "que",
+     "inicio": 34.186,
+     "fin": 34.294
+    },
+    {
+     "texto": "facilitaron",
+     "inicio": 34.305,
+     "fin": 34.914
+    },
+    {
+     "texto": "hacerlos",
+     "inicio": 34.925,
+     "fin": 35.37
+    },
+    {
+     "texto": "en",
+     "inicio": 35.381,
+     "fin": 35.479
+    },
+    {
+     "texto": "casa",
+     "inicio": 35.49,
+     "fin": 35.849
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú de qué equipo eres: buñuelo con natilla, o natilla sola?",
+   "inicio": 35.976,
+   "fin": 39.086,
+   "palabras": [
+    {
+     "texto": "Tú",
+     "inicio": 35.976,
+     "fin": 36.013
+    },
+    {
+     "texto": "de",
+     "inicio": 36.023,
+     "fin": 36.121
+    },
+    {
+     "texto": "qué",
+     "inicio": 36.132,
+     "fin": 36.23
+    },
+    {
+     "texto": "equipo",
+     "inicio": 36.241,
+     "fin": 36.589
+    },
+    {
+     "texto": "eres",
+     "inicio": 36.6,
+     "fin": 36.915
+    },
+    {
+     "texto": "buñuelo",
+     "inicio": 37.143,
+     "fin": 37.513
+    },
+    {
+     "texto": "con",
+     "inicio": 37.523,
+     "fin": 37.632
+    },
+    {
+     "texto": "natilla",
+     "inicio": 37.643,
+     "fin": 38.056
+    },
+    {
+     "texto": "o",
+     "inicio": 38.263,
+     "fin": 38.328
+    },
+    {
+     "texto": "natilla",
+     "inicio": 38.339,
+     "fin": 38.719
+    },
+    {
+     "texto": "sola",
+     "inicio": 38.73,
+     "fin": 39.086
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 39.206,
+   "fin": 44.803,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 39.206,
+     "fin": 39.397
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 39.408,
+     "fin": 39.831
+    },
+    {
+     "texto": "Natural",
+     "inicio": 39.842,
+     "fin": 40.299
+    },
+    {
+     "texto": "Y",
+     "inicio": 41.042,
+     "fin": 41.173
+    },
+    {
+     "texto": "tú",
+     "inicio": 41.184,
+     "fin": 41.412
+    },
+    {
+     "texto": "qué",
+     "inicio": 41.662,
+     "fin": 41.771
+    },
+    {
+     "texto": "tan",
+     "inicio": 41.781,
+     "fin": 41.923
+    },
+    {
+     "texto": "curioso",
+     "inicio": 41.934,
+     "fin": 42.379
+    },
+    {
+     "texto": "eres",
+     "inicio": 42.39,
+     "fin": 42.781
+    },
+    {
+     "texto": "Te",
+     "inicio": 43.531,
+     "fin": 43.629
+    },
+    {
+     "texto": "leo",
+     "inicio": 43.64,
+     "fin": 43.858
+    },
+    {
+     "texto": "en",
+     "inicio": 43.868,
+     "fin": 43.923
+    },
+    {
+     "texto": "los",
+     "inicio": 43.934,
+     "fin": 44.042
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 44.053,
+     "fin": 44.771
+    }
+   ]
+  }
+ ],
+ "duracion": 46.003
+}

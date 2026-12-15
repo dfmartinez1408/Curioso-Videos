@@ -1,7 +1,10 @@
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { FPS, H, W } from "./base/estilo";
 import { VideoCN, type PropsVideo } from "./base/VideoCN";
+import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
+import { Leticia, meta as metaLeticia } from "./videos/Leticia";
+import { Natilla, meta as metaNatilla } from "./videos/Natilla";
 
 /** Lee tiempos.json y boca.json de la carpeta del video y fija la duración. */
 const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -12,7 +15,12 @@ const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
   return { durationInFrames: Math.ceil(tiempos.duracion * FPS), props: { ...props, tiempos, boca } };
 };
 
-const videos = [{ id: "Catatumbo", carpeta: "catatumbo", Escenas: Catatumbo, meta: metaCatatumbo }];
+const videos = [
+  { id: "Catatumbo", carpeta: "catatumbo", Escenas: Catatumbo, meta: metaCatatumbo },
+  { id: "Bolivar", carpeta: "bolivar", Escenas: Bolivar, meta: metaBolivar },
+  { id: "Leticia", carpeta: "leticia", Escenas: Leticia, meta: metaLeticia },
+  { id: "Natilla", carpeta: "natilla", Escenas: Natilla, meta: metaNatilla },
+];
 
 export const RemotionRoot: React.FC = () => (
   <>

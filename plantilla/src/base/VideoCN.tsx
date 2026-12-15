@@ -1,7 +1,7 @@
 import { Audio } from "@remotion/media";
 import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Cabecera } from "./Cabecera";
-import { Fondo } from "./Fondo";
+import { Fondo, TEMAS } from "./Fondo";
 import { Rayo } from "./Rayo";
 import { Subtitulos } from "./Subtitulos";
 import { clamp, FPS } from "./estilo";
@@ -28,16 +28,16 @@ export const Centro: React.FC<{ children: React.ReactNode; top?: number; bottom?
 
 /** Arma un video: fondo, escenas por línea, cabecera, Rayo, subtítulos y la narración. */
 export const VideoCN: React.FC<PropsVideo & {
-  tag: string; titulo: string; subtitulo: string;
+  tag: string; titulo: string; subtitulo: string; tema?: keyof typeof TEMAS;
   Escenas: React.FC<{ t: Tiempos }>;
   ocultarCabeceraEnCierre?: boolean;
-}> = ({ carpeta, tiempos, boca, tag, titulo, subtitulo, Escenas, ocultarCabeceraEnCierre = true }) => {
+}> = ({ carpeta, tiempos, boca, tag, titulo, subtitulo, tema, Escenas, ocultarCabeceraEnCierre = true }) => {
   if (!tiempos) return null;
   const ultima = tiempos.lineas[tiempos.lineas.length - 1];
   const cierre = Math.round(ultima.inicio * FPS);
   return (
     <AbsoluteFill style={{ backgroundColor: "#070b18" }}>
-      <Fondo />
+      <Fondo tema={TEMAS[tema ?? "noticia"]} />
       <Escenas t={tiempos} />
       <Cabecera tag={tag} titulo={titulo} subtitulo={subtitulo} ocultarDesde={ocultarCabeceraEnCierre ? cierre : undefined} />
       <Rayo boca={boca} cierre={cierre} />
