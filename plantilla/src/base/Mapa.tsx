@@ -1,0 +1,147 @@
+import { geoGraticule10, geoMercator, geoPath } from "d3-geo";
+import type { FeatureCollection, Geometry } from "geojson";
+import { useMemo } from "react";
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
+import geoData from "../geo/sudamerica_norte.json";
+import { C, bebas, clamp, entra, inOut, inter, salta } from "./estilo";
+
+type FC = FeatureCollection<Geometry, Record<string, string | null>>;
+const GEO = geoData as unknown as { paises: FC; deptos: FC; rios: FC; lagos: FC };
+
+export type Caja = [[number, number], [number, number]]; // [[oeste, sur], [este, norte]]
+export type Camara = { f: number; caja: Caja };
+export type Punto = { nombre: string; lon: number; lat: number; at: number; lado?: "izq" | "der" };
+export type Etiqueta = { texto: string; lon: number; lat: number; at: number; hasta?: number; tam?: number; color?: string };
+
+const CENTRO: [number, number] = [540, 760];
+const AREA: [number, number] = [940, 820];
+
+const ajuste = (caja: Caja) => {
+  const p = geoMercator().fitSize(AREA, { type: "MultiPoint", coordinates: [caja[0], caja[1]] });
+  return {
+    escala: p.scale(),
+    centro: [(caja[0][0] + caja[1][0]) / 2, (caja[0][1] + caja[1][1]) / 2] as [number, number],
+  };
+};
+
+/**
+ * Mapa vectorial (Natural Earth) con cámara animada entre cajas geográficas,
+ * departamentos resaltados, países teñidos, zonas con brillo, pines y etiquetas.
+ */
+export const Mapa: React.FC<{
+  camaras: Camara[];
+  resaltar?: { depto: string; at: number; color?: string; suaveDesde?: number }[];
+  tenir?: { pais: string; at: number; color: string }[];
+  zonas?: { lon: number; lat: number; km: number; at: number; color?: string }[];
+  puntos?: Punto[];
+  etiquetas?: Etiqueta[];
+  entrada?: number;
+}> = ({ camaras, resaltar = [], tenir = [], zonas = [], puntos = [], etiquetas = [], entrada = 0 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const cams = useMemo(() => camaras.map((c) => ({ f: c.f, ...ajuste(c.caja) })), [camaras]);
+
+  // cámara: interpola centro y escala (logarítmica) entre los puntos clave
+  let i = cams.findIndex((c) => c.f > f);
+  if (i === -1) i = cams.length;
+  const A = cams[Math.max(0, i - 1)], B = cams[Math.min(i, cams.length - 1)];
+  const k = A === B ? 1 : interpolate(f, [A.f, B.f], [0, 1], { ...clamp, easing: inOut });
+  const escala = Math.exp(Math.log(A.escala) + (Math.log(B.escala) - Math.log(A.escala)) * k);
+  const centro: [number, number] = [A.centro[0] + (B.centro[0] - A.centro[0]) * k, A.centro[1] + (B.centro[1] - A.centro[1]) * k];
+  const proj = geoMercator().scale(escala).center(centro).translate(CENTRO).clipExtent([[-60, -60], [1140, 1980]]);
+  const path = geoPath(proj);
+  const xy = (lon: number, lat: number) => proj([lon, lat]) as [number, number];
+  const aparece = entra(f, entrada, 18);
+
+  return (
+    <AbsoluteFill style={{ opacity: aparece }}>
+      <svg width={1080} height={1920}>
+        <defs>
+          <radialGradient id="mar" cx="50%" cy="42%" r="70%">
+            <stop offset="0" stopColor="#10224a" /><stop offset="1" stopColor="#060b1a" />
+          </radialGradient>
+          <filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14" /></filter>
+          <radialGradient id="zona"><stop offset="0" stopColor="#fff" stopOpacity="1" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient>
+        </defs>
+        <rect width={1080} height={1920} fill="url(#mar)" />
+        <path d={path(geoGraticule10()) ?? ""} fill="none" stroke="#2a4a8a" strokeOpacity={0.25} strokeWidth={1} />
+        {GEO.paises.features.map((p, j) => {
+          const a3 = p.properties.ADM0_A3;
+          const t = tenir.find((x) => x.pais === a3);
+          const ta = t ? entra(f, t.at, 16) : 0;
+          return (
+            <g key={j}>
+              <path d={path(p) ?? ""} fill={a3 === "COL" ? "#2f4a86" : "#141f3a"}
+                stroke={a3 === "COL" ? "#8fa8e8" : "#2d3d66"} strokeWidth={a3 === "COL" ? 3 : 1.5} />
+              {t && <path d={path(p) ?? ""} fill={t.color} fillOpacity={0.4 * ta} stroke={t.color} strokeOpacity={ta} strokeWidth={3} />}
+            </g>
+          );
+        })}
+        {GEO.deptos.features.map((d, j) => (
+          <path key={j} d={path(d) ?? ""} fill="none" stroke="#3c5596" strokeOpacity={0.7} strokeWidth={1.2} />
+        ))}
+        {GEO.lagos.features.map((d, j) => <path key={j} d={path(d) ?? ""} fill="#0c1a3a" />)}
+        {GEO.rios.features.map((d, j) => (
+          <path key={j} d={path(d) ?? ""} fill="none" stroke={C.cielo} strokeOpacity={0.35} strokeWidth={2} />
+        ))}
+        {resaltar.map((r, j) => {
+          const d = GEO.deptos.features.find((x) => x.properties.name === r.depto);
+          if (!d) throw new Error(`No existe el departamento ${r.depto}`);
+          const a = entra(f, r.at, 16);
+          const pulso = (0.75 + 0.25 * Math.sin((f - r.at) / 7)) * (r.suaveDesde ? 1 - 0.75 * entra(f, r.suaveDesde, 20) : 1);
+          const col = r.color ?? C.oro;
+          return (
+            <g key={j} opacity={a}>
+              <path d={path(d) ?? ""} fill={col} fillOpacity={0.55 * pulso} filter="url(#brillo)" />
+              <path d={path(d) ?? ""} fill={col} fillOpacity={0.35 * pulso} stroke={col} strokeWidth={4} />
+            </g>
+          );
+        })}
+        {zonas.map((z, j) => {
+          const [x, y] = xy(z.lon, z.lat);
+          const [x2] = xy(z.lon + z.km / 111, z.lat);
+          const a = entra(f, z.at, 20);
+          const r = Math.abs(x2 - x) * (0.9 + 0.1 * Math.sin((f - z.at) / 9));
+          return (
+            <g key={j} opacity={a}>
+              <circle cx={x} cy={y} r={r * 1.25} fill={z.color ?? C.rojo} fillOpacity={0.25} filter="url(#brillo)" />
+              <circle cx={x} cy={y} r={r} fill="none" stroke={z.color ?? C.rojo} strokeWidth={4} strokeDasharray="14 10"
+                style={{ rotate: `${f * 0.6}deg`, transformOrigin: `${x}px ${y}px` }} />
+            </g>
+          );
+        })}
+      </svg>
+      {etiquetas.map((e, j) => {
+        const [x, y] = xy(e.lon, e.lat);
+        const a = entra(f, e.at, 14) * (e.hasta ? 1 - entra(f, e.hasta, 10) : 1);
+        return (
+          <div key={j} style={{ position: "absolute", left: x, top: y, translate: `-50% ${-50 + (1 - a) * 30}%`,
+            opacity: a, fontFamily: bebas, fontSize: e.tam ?? 64, color: e.color ?? C.blanco, letterSpacing: 4,
+            whiteSpace: "nowrap", textShadow: "0 4px 18px rgba(0,0,0,0.9)" }}>
+            {e.texto}
+          </div>
+        );
+      })}
+      {puntos.map((p, j) => {
+        const [x, y] = xy(p.lon, p.lat);
+        const s = salta(f, p.at, fps, 10);
+        const onda = ((f - p.at) % 40) / 40;
+        const izq = p.lado === "izq";
+        return f < p.at ? null : (
+          <div key={j} style={{ position: "absolute", left: x, top: y }}>
+            <div style={{ position: "absolute", width: 90, height: 90, left: -45, top: -45, borderRadius: 45,
+              border: `4px solid ${C.oro}`, opacity: 1 - onda, scale: `${0.3 + onda}` }} />
+            <div style={{ position: "absolute", width: 26, height: 26, left: -13, top: -13, borderRadius: 13,
+              background: C.oro, border: "5px solid #fff", scale: `${s}`, boxShadow: `0 0 24px ${C.oro}` }} />
+            <div style={{ position: "absolute", top: -34, [izq ? "right" : "left"]: 30, scale: `${s}`,
+              transformOrigin: izq ? "right center" : "left center", background: "rgba(8,12,28,0.88)",
+              border: `3px solid ${C.oro}`, borderRadius: 16, padding: "6px 20px", whiteSpace: "nowrap",
+              fontFamily: inter, fontWeight: 800, fontSize: 40, color: "#fff" }}>
+              {p.nombre}
+            </div>
+          </div>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};

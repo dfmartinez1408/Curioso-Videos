@@ -2,7 +2,7 @@
 """Genera la narración de los videos con edge-tts.
 
 Voz: es-MX-JorgeNeural, con la velocidad aumentada un 15% (--rate=+15%)
-para que suene más pausada y natural.
+para que los videos se sientan ágiles.
 
 Ejemplos:
     python generar_audio.py --texto "Hola, curiosos" -o audio/intro.mp3

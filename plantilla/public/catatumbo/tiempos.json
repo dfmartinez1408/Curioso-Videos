@@ -1,0 +1,995 @@
+{
+ "lineas": [
+  {
+   "texto": "Seis soldados murieron este fin de semana en un ataque con drones en el Catatumbo. ¿Pero dónde queda y por qué hay guerra allí? Te lo explico.",
+   "inicio": 0.0,
+   "fin": 7.797,
+   "palabras": [
+    {
+     "texto": "Seis",
+     "inicio": 0.0,
+     "fin": 0.22
+    },
+    {
+     "texto": "soldados",
+     "inicio": 0.231,
+     "fin": 0.676
+    },
+    {
+     "texto": "murieron",
+     "inicio": 0.687,
+     "fin": 1.057
+    },
+    {
+     "texto": "este",
+     "inicio": 1.067,
+     "fin": 1.263
+    },
+    {
+     "texto": "fin",
+     "inicio": 1.274,
+     "fin": 1.448
+    },
+    {
+     "texto": "de",
+     "inicio": 1.459,
+     "fin": 1.524
+    },
+    {
+     "texto": "semana",
+     "inicio": 1.535,
+     "fin": 1.894
+    },
+    {
+     "texto": "en",
+     "inicio": 1.904,
+     "fin": 2.002
+    },
+    {
+     "texto": "un",
+     "inicio": 2.013,
+     "fin": 2.122
+    },
+    {
+     "texto": "ataque",
+     "inicio": 2.133,
+     "fin": 2.459
+    },
+    {
+     "texto": "con",
+     "inicio": 2.47,
+     "fin": 2.644
+    },
+    {
+     "texto": "drones",
+     "inicio": 2.654,
+     "fin": 3.002
+    },
+    {
+     "texto": "en",
+     "inicio": 3.013,
+     "fin": 3.133
+    },
+    {
+     "texto": "el",
+     "inicio": 3.144,
+     "fin": 3.241
+    },
+    {
+     "texto": "Catatumbo",
+     "inicio": 3.252,
+     "fin": 3.839
+    },
+    {
+     "texto": "Pero",
+     "inicio": 4.583,
+     "fin": 4.757
+    },
+    {
+     "texto": "dónde",
+     "inicio": 4.767,
+     "fin": 5.017
+    },
+    {
+     "texto": "queda",
+     "inicio": 5.028,
+     "fin": 5.3
+    },
+    {
+     "texto": "y",
+     "inicio": 5.311,
+     "fin": 5.376
+    },
+    {
+     "texto": "por",
+     "inicio": 5.387,
+     "fin": 5.55
+    },
+    {
+     "texto": "qué",
+     "inicio": 5.561,
+     "fin": 5.691
+    },
+    {
+     "texto": "hay",
+     "inicio": 5.702,
+     "fin": 5.811
+    },
+    {
+     "texto": "guerra",
+     "inicio": 5.822,
+     "fin": 6.061
+    },
+    {
+     "texto": "allí",
+     "inicio": 6.072,
+     "fin": 6.354
+    },
+    {
+     "texto": "Te",
+     "inicio": 7.104,
+     "fin": 7.213
+    },
+    {
+     "texto": "lo",
+     "inicio": 7.224,
+     "fin": 7.289
+    },
+    {
+     "texto": "explico",
+     "inicio": 7.3,
+     "fin": 7.789
+    }
+   ]
+  },
+  {
+   "texto": "El Catatumbo es una región de Norte de Santander, en la frontera con Venezuela.",
+   "inicio": 7.917,
+   "fin": 11.702,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 7.917,
+     "fin": 7.998
+    },
+    {
+     "texto": "Catatumbo",
+     "inicio": 8.009,
+     "fin": 8.509
+    },
+    {
+     "texto": "es",
+     "inicio": 8.52,
+     "fin": 8.629
+    },
+    {
+     "texto": "una",
+     "inicio": 8.64,
+     "fin": 8.781
+    },
+    {
+     "texto": "región",
+     "inicio": 8.792,
+     "fin": 9.096
+    },
+    {
+     "texto": "de",
+     "inicio": 9.107,
+     "fin": 9.183
+    },
+    {
+     "texto": "Norte",
+     "inicio": 9.194,
+     "fin": 9.498
+    },
+    {
+     "texto": "de",
+     "inicio": 9.509,
+     "fin": 9.596
+    },
+    {
+     "texto": "Santander",
+     "inicio": 9.607,
+     "fin": 10.118
+    },
+    {
+     "texto": "en",
+     "inicio": 10.346,
+     "fin": 10.433
+    },
+    {
+     "texto": "la",
+     "inicio": 10.444,
+     "fin": 10.531
+    },
+    {
+     "texto": "frontera",
+     "inicio": 10.542,
+     "fin": 10.977
+    },
+    {
+     "texto": "con",
+     "inicio": 10.988,
+     "fin": 11.129
+    },
+    {
+     "texto": "Venezuela",
+     "inicio": 11.14,
+     "fin": 11.694
+    }
+   ]
+  },
+  {
+   "texto": "Son unos quince municipios, como Tibú, El Tarra y Ábrego.",
+   "inicio": 11.822,
+   "fin": 15.099,
+   "palabras": [
+    {
+     "texto": "Son",
+     "inicio": 11.822,
+     "fin": 11.984
+    },
+    {
+     "texto": "unos",
+     "inicio": 11.995,
+     "fin": 12.202
+    },
+    {
+     "texto": "quince",
+     "inicio": 12.213,
+     "fin": 12.484
+    },
+    {
+     "texto": "municipios",
+     "inicio": 12.495,
+     "fin": 13.136
+    },
+    {
+     "texto": "como",
+     "inicio": 13.321,
+     "fin": 13.528
+    },
+    {
+     "texto": "Tibú",
+     "inicio": 13.539,
+     "fin": 13.843
+    },
+    {
+     "texto": "El",
+     "inicio": 14.06,
+     "fin": 14.213
+    },
+    {
+     "texto": "Tarra",
+     "inicio": 14.223,
+     "fin": 14.517
+    },
+    {
+     "texto": "y",
+     "inicio": 14.528,
+     "fin": 14.658
+    },
+    {
+     "texto": "Ábrego",
+     "inicio": 14.669,
+     "fin": 15.099
+    }
+   ]
+  },
+  {
+   "texto": "Es una de las zonas con más coca del país: casi cuarenta y cuatro mil hectáreas en dos mil veintitrés, según Naciones Unidas.",
+   "inicio": 15.219,
+   "fin": 21.387,
+   "palabras": [
+    {
+     "texto": "Es",
+     "inicio": 15.219,
+     "fin": 15.302
+    },
+    {
+     "texto": "una",
+     "inicio": 15.313,
+     "fin": 15.455
+    },
+    {
+     "texto": "de",
+     "inicio": 15.466,
+     "fin": 15.563
+    },
+    {
+     "texto": "las",
+     "inicio": 15.574,
+     "fin": 15.683
+    },
+    {
+     "texto": "zonas",
+     "inicio": 15.694,
+     "fin": 15.976
+    },
+    {
+     "texto": "con",
+     "inicio": 15.987,
+     "fin": 16.139
+    },
+    {
+     "texto": "más",
+     "inicio": 16.15,
+     "fin": 16.346
+    },
+    {
+     "texto": "coca",
+     "inicio": 16.357,
+     "fin": 16.596
+    },
+    {
+     "texto": "del",
+     "inicio": 16.607,
+     "fin": 16.748
+    },
+    {
+     "texto": "país",
+     "inicio": 16.759,
+     "fin": 17.161
+    },
+    {
+     "texto": "casi",
+     "inicio": 17.422,
+     "fin": 17.672
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 17.683,
+     "fin": 17.998
+    },
+    {
+     "texto": "y",
+     "inicio": 18.009,
+     "fin": 18.052
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 18.063,
+     "fin": 18.313
+    },
+    {
+     "texto": "mil",
+     "inicio": 18.324,
+     "fin": 18.487
+    },
+    {
+     "texto": "hectáreas",
+     "inicio": 18.498,
+     "fin": 18.955
+    },
+    {
+     "texto": "en",
+     "inicio": 18.966,
+     "fin": 19.085
+    },
+    {
+     "texto": "dos",
+     "inicio": 19.096,
+     "fin": 19.27
+    },
+    {
+     "texto": "mil",
+     "inicio": 19.281,
+     "fin": 19.411
+    },
+    {
+     "texto": "veintitrés",
+     "inicio": 19.422,
+     "fin": 19.944
+    },
+    {
+     "texto": "según",
+     "inicio": 20.139,
+     "fin": 20.455
+    },
+    {
+     "texto": "Naciones",
+     "inicio": 20.466,
+     "fin": 20.9
+    },
+    {
+     "texto": "Unidas",
+     "inicio": 20.911,
+     "fin": 21.387
+    }
+   ]
+  },
+  {
+   "texto": "Durante años, el ELN y el Frente 33 de las disidencias de las FARC se repartieron el territorio.",
+   "inicio": 21.507,
+   "fin": 27.116,
+   "palabras": [
+    {
+     "texto": "Durante",
+     "inicio": 21.507,
+     "fin": 21.868
+    },
+    {
+     "texto": "años",
+     "inicio": 21.879,
+     "fin": 22.238
+    },
+    {
+     "texto": "el",
+     "inicio": 22.488,
+     "fin": 22.651
+    },
+    {
+     "texto": "ELN",
+     "inicio": 22.662,
+     "fin": 23.184
+    },
+    {
+     "texto": "y",
+     "inicio": 23.195,
+     "fin": 23.325
+    },
+    {
+     "texto": "el",
+     "inicio": 23.336,
+     "fin": 23.423
+    },
+    {
+     "texto": "Frente",
+     "inicio": 23.434,
+     "fin": 23.76
+    },
+    {
+     "texto": "33",
+     "inicio": 23.771,
+     "fin": 24.119
+    },
+    {
+     "texto": "de",
+     "inicio": 24.119,
+     "fin": 24.466
+    },
+    {
+     "texto": "las",
+     "inicio": 24.466,
+     "fin": 24.814
+    },
+    {
+     "texto": "disidencias",
+     "inicio": 24.814,
+     "fin": 25.162
+    },
+    {
+     "texto": "de",
+     "inicio": 25.173,
+     "fin": 25.238
+    },
+    {
+     "texto": "las",
+     "inicio": 25.249,
+     "fin": 25.39
+    },
+    {
+     "texto": "FARC",
+     "inicio": 25.401,
+     "fin": 25.673
+    },
+    {
+     "texto": "se",
+     "inicio": 25.684,
+     "fin": 25.814
+    },
+    {
+     "texto": "repartieron",
+     "inicio": 25.825,
+     "fin": 26.401
+    },
+    {
+     "texto": "el",
+     "inicio": 26.412,
+     "fin": 26.521
+    },
+    {
+     "texto": "territorio",
+     "inicio": 26.532,
+     "fin": 27.116
+    }
+   ]
+  },
+  {
+   "texto": "Pero el dieciséis de enero de dos mil veinticinco, el ELN lanzó una ofensiva contra el Frente 33, por el control de la coca y de las rutas hacia Venezuela.",
+   "inicio": 27.236,
+   "fin": 35.455,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 27.236,
+     "fin": 27.338
+    },
+    {
+     "texto": "el",
+     "inicio": 27.349,
+     "fin": 27.403
+    },
+    {
+     "texto": "dieciséis",
+     "inicio": 27.414,
+     "fin": 27.881
+    },
+    {
+     "texto": "de",
+     "inicio": 27.892,
+     "fin": 27.968
+    },
+    {
+     "texto": "enero",
+     "inicio": 27.979,
+     "fin": 28.251
+    },
+    {
+     "texto": "de",
+     "inicio": 28.262,
+     "fin": 28.338
+    },
+    {
+     "texto": "dos",
+     "inicio": 28.349,
+     "fin": 28.533
+    },
+    {
+     "texto": "mil",
+     "inicio": 28.544,
+     "fin": 28.675
+    },
+    {
+     "texto": "veinticinco",
+     "inicio": 28.686,
+     "fin": 29.294
+    },
+    {
+     "texto": "el",
+     "inicio": 29.555,
+     "fin": 29.718
+    },
+    {
+     "texto": "ELN",
+     "inicio": 29.729,
+     "fin": 30.218
+    },
+    {
+     "texto": "lanzó",
+     "inicio": 30.229,
+     "fin": 30.544
+    },
+    {
+     "texto": "una",
+     "inicio": 30.555,
+     "fin": 30.729
+    },
+    {
+     "texto": "ofensiva",
+     "inicio": 30.74,
+     "fin": 31.207
+    },
+    {
+     "texto": "contra",
+     "inicio": 31.218,
+     "fin": 31.512
+    },
+    {
+     "texto": "el",
+     "inicio": 31.522,
+     "fin": 31.599
+    },
+    {
+     "texto": "Frente",
+     "inicio": 31.609,
+     "fin": 31.936
+    },
+    {
+     "texto": "33",
+     "inicio": 31.946,
+     "fin": 32.642
+    },
+    {
+     "texto": "por",
+     "inicio": 32.859,
+     "fin": 33.001
+    },
+    {
+     "texto": "el",
+     "inicio": 33.012,
+     "fin": 33.099
+    },
+    {
+     "texto": "control",
+     "inicio": 33.109,
+     "fin": 33.49
+    },
+    {
+     "texto": "de",
+     "inicio": 33.501,
+     "fin": 33.577
+    },
+    {
+     "texto": "la",
+     "inicio": 33.588,
+     "fin": 33.675
+    },
+    {
+     "texto": "coca",
+     "inicio": 33.686,
+     "fin": 33.968
+    },
+    {
+     "texto": "y",
+     "inicio": 33.979,
+     "fin": 34.022
+    },
+    {
+     "texto": "de",
+     "inicio": 34.033,
+     "fin": 34.142
+    },
+    {
+     "texto": "las",
+     "inicio": 34.153,
+     "fin": 34.327
+    },
+    {
+     "texto": "rutas",
+     "inicio": 34.338,
+     "fin": 34.653
+    },
+    {
+     "texto": "hacia",
+     "inicio": 34.664,
+     "fin": 34.87
+    },
+    {
+     "texto": "Venezuela",
+     "inicio": 34.881,
+     "fin": 35.446
+    }
+   ]
+  },
+  {
+   "texto": "En un año, esa guerra dejó más de cien mil desplazados.",
+   "inicio": 35.575,
+   "fin": 38.525,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 35.575,
+     "fin": 35.642
+    },
+    {
+     "texto": "un",
+     "inicio": 35.653,
+     "fin": 35.773
+    },
+    {
+     "texto": "año",
+     "inicio": 35.784,
+     "fin": 36.055
+    },
+    {
+     "texto": "esa",
+     "inicio": 36.305,
+     "fin": 36.534
+    },
+    {
+     "texto": "guerra",
+     "inicio": 36.544,
+     "fin": 36.784
+    },
+    {
+     "texto": "dejó",
+     "inicio": 36.794,
+     "fin": 37.055
+    },
+    {
+     "texto": "más",
+     "inicio": 37.066,
+     "fin": 37.305
+    },
+    {
+     "texto": "de",
+     "inicio": 37.316,
+     "fin": 37.392
+    },
+    {
+     "texto": "cien",
+     "inicio": 37.403,
+     "fin": 37.621
+    },
+    {
+     "texto": "mil",
+     "inicio": 37.631,
+     "fin": 37.805
+    },
+    {
+     "texto": "desplazados",
+     "inicio": 37.816,
+     "fin": 38.525
+    }
+   ]
+  },
+  {
+   "texto": "Ahora, el Gobierno lanzó una ofensiva con bombardeos contra estos grupos, y el Ejército le atribuye al ELN el ataque de este fin de semana en Ábrego.",
+   "inicio": 38.645,
+   "fin": 46.541,
+   "palabras": [
+    {
+     "texto": "Ahora",
+     "inicio": 38.645,
+     "fin": 39.0
+    },
+    {
+     "texto": "el",
+     "inicio": 39.25,
+     "fin": 39.381
+    },
+    {
+     "texto": "Gobierno",
+     "inicio": 39.392,
+     "fin": 39.783
+    },
+    {
+     "texto": "lanzó",
+     "inicio": 39.794,
+     "fin": 40.077
+    },
+    {
+     "texto": "una",
+     "inicio": 40.087,
+     "fin": 40.25
+    },
+    {
+     "texto": "ofensiva",
+     "inicio": 40.261,
+     "fin": 40.718
+    },
+    {
+     "texto": "con",
+     "inicio": 40.729,
+     "fin": 40.881
+    },
+    {
+     "texto": "bombardeos",
+     "inicio": 40.892,
+     "fin": 41.457
+    },
+    {
+     "texto": "contra",
+     "inicio": 41.468,
+     "fin": 41.761
+    },
+    {
+     "texto": "estos",
+     "inicio": 41.772,
+     "fin": 42.044
+    },
+    {
+     "texto": "grupos",
+     "inicio": 42.055,
+     "fin": 42.424
+    },
+    {
+     "texto": "y",
+     "inicio": 42.653,
+     "fin": 42.74
+    },
+    {
+     "texto": "el",
+     "inicio": 42.75,
+     "fin": 42.837
+    },
+    {
+     "texto": "Ejército",
+     "inicio": 42.848,
+     "fin": 43.316
+    },
+    {
+     "texto": "le",
+     "inicio": 43.327,
+     "fin": 43.403
+    },
+    {
+     "texto": "atribuye",
+     "inicio": 43.414,
+     "fin": 43.87
+    },
+    {
+     "texto": "al",
+     "inicio": 43.881,
+     "fin": 44.001
+    },
+    {
+     "texto": "ELN",
+     "inicio": 44.011,
+     "fin": 44.5
+    },
+    {
+     "texto": "el",
+     "inicio": 44.511,
+     "fin": 44.62
+    },
+    {
+     "texto": "ataque",
+     "inicio": 44.631,
+     "fin": 44.957
+    },
+    {
+     "texto": "de",
+     "inicio": 44.968,
+     "fin": 45.098
+    },
+    {
+     "texto": "este",
+     "inicio": 45.109,
+     "fin": 45.337
+    },
+    {
+     "texto": "fin",
+     "inicio": 45.348,
+     "fin": 45.533
+    },
+    {
+     "texto": "de",
+     "inicio": 45.544,
+     "fin": 45.631
+    },
+    {
+     "texto": "semana",
+     "inicio": 45.642,
+     "fin": 46.001
+    },
+    {
+     "texto": "en",
+     "inicio": 46.011,
+     "fin": 46.109
+    },
+    {
+     "texto": "Ábrego",
+     "inicio": 46.12,
+     "fin": 46.541
+    }
+   ]
+  },
+  {
+   "texto": "Y en medio de todo sigue atrapada la población civil.",
+   "inicio": 46.661,
+   "fin": 49.173,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 46.661,
+     "fin": 46.733
+    },
+    {
+     "texto": "en",
+     "inicio": 46.744,
+     "fin": 46.842
+    },
+    {
+     "texto": "medio",
+     "inicio": 46.852,
+     "fin": 47.113
+    },
+    {
+     "texto": "de",
+     "inicio": 47.124,
+     "fin": 47.233
+    },
+    {
+     "texto": "todo",
+     "inicio": 47.244,
+     "fin": 47.494
+    },
+    {
+     "texto": "sigue",
+     "inicio": 47.505,
+     "fin": 47.765
+    },
+    {
+     "texto": "atrapada",
+     "inicio": 47.776,
+     "fin": 48.2
+    },
+    {
+     "texto": "la",
+     "inicio": 48.211,
+     "fin": 48.309
+    },
+    {
+     "texto": "población",
+     "inicio": 48.32,
+     "fin": 48.765
+    },
+    {
+     "texto": "civil",
+     "inicio": 48.776,
+     "fin": 49.135
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 49.293,
+   "fin": 54.89,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 49.293,
+     "fin": 49.484
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 49.495,
+     "fin": 49.919
+    },
+    {
+     "texto": "Natural",
+     "inicio": 49.93,
+     "fin": 50.386
+    },
+    {
+     "texto": "Y",
+     "inicio": 51.13,
+     "fin": 51.26
+    },
+    {
+     "texto": "tú",
+     "inicio": 51.271,
+     "fin": 51.499
+    },
+    {
+     "texto": "qué",
+     "inicio": 51.749,
+     "fin": 51.858
+    },
+    {
+     "texto": "tan",
+     "inicio": 51.869,
+     "fin": 52.01
+    },
+    {
+     "texto": "curioso",
+     "inicio": 52.021,
+     "fin": 52.467
+    },
+    {
+     "texto": "eres",
+     "inicio": 52.477,
+     "fin": 52.869
+    },
+    {
+     "texto": "Te",
+     "inicio": 53.619,
+     "fin": 53.717
+    },
+    {
+     "texto": "leo",
+     "inicio": 53.727,
+     "fin": 53.945
+    },
+    {
+     "texto": "en",
+     "inicio": 53.956,
+     "fin": 54.01
+    },
+    {
+     "texto": "los",
+     "inicio": 54.021,
+     "fin": 54.13
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 54.141,
+     "fin": 54.858
+    }
+   ]
+  }
+ ],
+ "duracion": 56.09
+}

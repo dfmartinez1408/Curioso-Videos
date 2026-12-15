@@ -1,0 +1,33 @@
+import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
+import { FPS, H, W } from "./base/estilo";
+import { VideoCN, type PropsVideo } from "./base/VideoCN";
+import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
+
+/** Lee tiempos.json y boca.json de la carpeta del video y fija la duración. */
+const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
+  const [tiempos, boca] = await Promise.all([
+    fetch(staticFile(`${props.carpeta}/tiempos.json`)).then((r) => r.json()),
+    fetch(staticFile(`${props.carpeta}/boca.json`)).then((r) => r.json()),
+  ]);
+  return { durationInFrames: Math.ceil(tiempos.duracion * FPS), props: { ...props, tiempos, boca } };
+};
+
+const videos = [{ id: "Catatumbo", carpeta: "catatumbo", Escenas: Catatumbo, meta: metaCatatumbo }];
+
+export const RemotionRoot: React.FC = () => (
+  <>
+    {videos.map((v) => (
+      <Composition
+        key={v.id}
+        id={v.id}
+        component={(p: PropsVideo) => <VideoCN {...p} {...v.meta} Escenas={v.Escenas} />}
+        durationInFrames={FPS * 60}
+        fps={FPS}
+        width={W}
+        height={H}
+        defaultProps={{ carpeta: v.carpeta, tiempos: null, boca: [] } as PropsVideo}
+        calculateMetadata={cargar}
+      />
+    ))}
+  </>
+);
