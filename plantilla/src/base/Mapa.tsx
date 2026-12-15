@@ -2,11 +2,17 @@ import { geoGraticule10, geoMercator, geoPath } from "d3-geo";
 import type { FeatureCollection, Geometry } from "geojson";
 import { useMemo } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import geoData from "../geo/sudamerica_norte.json";
-import { C, bebas, clamp, entra, inOut, inter, salta } from "./estilo";
+import geoNorte from "../geo/sudamerica_norte.json";
+import geoCaribe from "../geo/caribe.json";
+import { C, bebas, clamp, entra, inOut, inter, salta, suave } from "./estilo";
 
 type FC = FeatureCollection<Geometry, Record<string, string | null>>;
-const GEO = geoData as unknown as { paises: FC; deptos: FC; rios: FC; lagos: FC };
+type Geo = { paises: FC; deptos: FC; rios: FC; lagos: FC };
+/** Geografías disponibles: "norte" (norte de Suramérica) y "caribe" (Caribe y Centroamérica). */
+const GEOS = { norte: geoNorte as unknown as Geo, caribe: geoCaribe as unknown as Geo };
+
+/** Enlace diplomático: arco animado entre dos puntos que puede romperse. */
+export type Enlace = { de: [number, number]; a: [number, number]; at: number; dur?: number; rompe?: number; color?: string; curva?: number };
 
 export type Caja = [[number, number], [number, number]]; // [[oeste, sur], [este, norte]]
 export type Camara = { f: number; caja: Caja };
@@ -36,8 +42,11 @@ export const Mapa: React.FC<{
   puntos?: Punto[];
   etiquetas?: Etiqueta[];
   rutas?: { puntos: [number, number][]; at: number; dur: number; color?: string }[];
+  enlaces?: Enlace[];
   entrada?: number;
-}> = ({ camaras, resaltar = [], tenir = [], zonas = [], puntos = [], etiquetas = [], rutas = [], entrada = 0 }) => {
+  geo?: keyof typeof GEOS;
+}> = ({ camaras, resaltar = [], tenir = [], zonas = [], puntos = [], etiquetas = [], rutas = [], enlaces = [], entrada = 0, geo = "norte" }) => {
+  const GEO = GEOS[geo];
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const cams = useMemo(() => camaras.map((c) => ({ f: c.f, ...ajuste(c.caja) })), [camaras]);
@@ -72,8 +81,8 @@ export const Mapa: React.FC<{
           const ta = t ? entra(f, t.at, 16) : 0;
           return (
             <g key={j}>
-              <path d={path(p) ?? ""} fill={a3 === "COL" ? "#2f4a86" : "#141f3a"}
-                stroke={a3 === "COL" ? "#8fa8e8" : "#2d3d66"} strokeWidth={a3 === "COL" ? 3 : 1.5} />
+              <path d={path(p) ?? ""} fill={a3 === "COL" ? "#2f4a86" : "#1a2849"}
+                stroke={a3 === "COL" ? "#8fa8e8" : "#3e5284"} strokeWidth={a3 === "COL" ? 3 : 1.5} />
               {t && <path d={path(p) ?? ""} fill={t.color} fillOpacity={0.4 * ta} stroke={t.color} strokeOpacity={ta} strokeWidth={3} />}
             </g>
           );
@@ -118,6 +127,49 @@ export const Mapa: React.FC<{
               <path d={d} fill="none" stroke={col} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round"
                 strokeDasharray={`${avance} ${total + 10}`} />
               <circle cx={punta[0]} cy={punta[1]} r={13} fill="#fff" stroke={col} strokeWidth={6} />
+            </g>
+          );
+        })}
+        {enlaces.map((e, j) => {
+          if (f < e.at) return null;
+          const p0 = xy(...e.de), p2 = xy(...e.a);
+          const dx = p2[0] - p0[0], dy = p2[1] - p0[1];
+          const L = Math.hypot(dx, dy);
+          const k = (e.curva ?? 0.22) * L;
+          const c: [number, number] = [(p0[0] + p2[0]) / 2 + (dy / L) * k, (p0[1] + p2[1]) / 2 - (dx / L) * k];
+          const pt = (u: number): [number, number] => [
+            (1 - u) * (1 - u) * p0[0] + 2 * (1 - u) * u * c[0] + u * u * p2[0],
+            (1 - u) * (1 - u) * p0[1] + 2 * (1 - u) * u * c[1] + u * u * p2[1]];
+          const tramo = (u0: number, u1: number) => {
+            const n = 40; let d = "";
+            for (let q = 0; q <= n; q++) { const [x, y] = pt(u0 + ((u1 - u0) * q) / n); d += `${q ? "L" : "M"}${x},${y}`; }
+            return d;
+          };
+          const dib = interpolate(f, [e.at, e.at + (e.dur ?? 20)], [0, 1], { ...clamp, easing: inOut });
+          const roto = e.rompe !== undefined && f >= e.rompe;
+          const g = roto ? interpolate(f, [e.rompe!, e.rompe! + 12], [0, 0.13], { ...clamp, easing: suave }) : 0;
+          const col = roto ? C.rojo : (e.color ?? C.oro);
+          const flujo = -((f - e.at) * 3) % 40;
+          const linea = (d: string, key: string) => (
+            <g key={key}>
+              <path d={d} fill="none" stroke={col} strokeOpacity={0.35} strokeWidth={16} strokeLinecap="round" filter="url(#brillo)" />
+              <path d={d} fill="none" stroke={col} strokeWidth={7} strokeLinecap="round"
+                strokeDasharray={roto ? "18 14" : undefined} strokeDashoffset={roto ? 0 : undefined} />
+              {!roto && <path d={d} fill="none" stroke="#fff" strokeOpacity={0.8} strokeWidth={3} strokeLinecap="round"
+                strokeDasharray="6 34" strokeDashoffset={flujo} />}
+            </g>
+          );
+          const [mx, my] = pt(0.5);
+          const sx = roto ? salta(f, e.rompe!, fps, 9) : 0;
+          return (
+            <g key={`e${j}`}>
+              {roto ? [linea(tramo(0, 0.5 - g), "a"), linea(tramo(0.5 + g, 1), "b")] : linea(tramo(0, dib), "a")}
+              {roto && (
+                <g transform={`translate(${mx},${my}) scale(${sx})`}>
+                  <circle r={40} fill={C.rojo} stroke="#fff" strokeWidth={6} />
+                  <path d="M-15,-15 L15,15 M15,-15 L-15,15" stroke="#fff" strokeWidth={9} strokeLinecap="round" />
+                </g>
+              )}
             </g>
           );
         })}

@@ -368,3 +368,119 @@ export const Siguenos: React.FC<{ at: number; arriba: string; abajo: string }> =
     </>
   );
 };
+
+// ---------- Diplomacia y política ----------
+
+const estrella = (cx: number, cy: number, r: number) =>
+  Array.from({ length: 10 }, (_, i) => {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.42 : r;
+    return `${i ? "L" : "M"}${cx + rr * Math.cos(a)},${cy + rr * Math.sin(a)}`;
+  }).join("") + "Z";
+
+/** Bandera ondeando suavemente (COL, CUB, NIC, PER, VEN). */
+export const Bandera: React.FC<{ pais: "COL" | "CUB" | "NIC" | "PER" | "VEN"; s?: number; f?: number }> = ({ pais, s = 220, f = 0 }) => {
+  const id = `b${pais}${s}`;
+  const contenido = {
+    COL: <><rect width="150" height="50" fill="#fcd116" /><rect y="50" width="150" height="25" fill="#003893" /><rect y="75" width="150" height="25" fill="#ce1126" /></>,
+    CUB: <>{[0, 1, 2, 3, 4].map((i) => <rect key={i} y={i * 20} width="150" height="20" fill={i % 2 ? "#fff" : "#002a8f"} />)}
+      <path d="M0 0 L78 50 L0 100 Z" fill="#cf142b" /><path d={estrella(24, 50, 15)} fill="#fff" /></>,
+    NIC: <><rect width="150" height="100" fill="#0067c6" /><rect y="33.3" width="150" height="33.4" fill="#fff" />
+      <path d="M75 39 L86 58 L64 58 Z" fill="#7fc15a" stroke="#c8a000" strokeWidth="1.5" /><circle cx="75" cy="50" r="13" fill="none" stroke="#c8a000" strokeWidth="1.5" /></>,
+    PER: <><rect width="150" height="100" fill="#d91023" /><rect x="50" width="50" height="100" fill="#fff" /></>,
+    VEN: <><rect width="150" height="33.3" fill="#ffcc00" /><rect y="33.3" width="150" height="33.4" fill="#00247d" /><rect y="66.6" width="150" height="33.4" fill="#cf142b" /></>,
+  }[pais];
+  // onda: desplaza verticalmente franjas finas
+  const ondas = 6;
+  return (
+    <svg width={s} height={s * 0.7} viewBox="-6 -8 162 116" style={{ overflow: "visible", filter: "drop-shadow(0 14px 24px rgba(0,0,0,.5))" }}>
+      <defs>
+        <clipPath id={id}><path d={`M0 0 ${Array.from({ length: ondas + 1 }, (_, i) => `L${i * 25} ${Math.sin(f / 8 + i) * 3}`).join(" ")} L150 100 ${Array.from({ length: ondas + 1 }, (_, i) => `L${150 - i * 25} ${100 + Math.sin(f / 8 + ondas - i) * 3}`).join(" ")} Z`} /></clipPath>
+        <linearGradient id={`${id}s`} x1="0" x2="1">
+          {Array.from({ length: 7 }, (_, i) => <stop key={i} offset={i / 6} stopColor="#000" stopOpacity={0.12 + 0.12 * Math.sin(f / 8 + i * 1.3)} />)}
+        </linearGradient>
+      </defs>
+      <g clipPath={`url(#${id})`}>{contenido}<rect width="150" height="100" fill={`url(#${id}s)`} /></g>
+      <rect width="150" height="100" rx="4" fill="none" stroke={T} strokeWidth="5" />
+    </svg>
+  );
+};
+
+/** Edificio de embajada con columnas y bandera. */
+export const Embajada: React.FC<Ico & { pais?: "COL" | "CUB" | "NIC" }> = ({ s = 220, c = "#e9dcc0", pais = "COL" }) => {
+  const band = { COL: ["#fcd116", "#003893", "#ce1126"], CUB: ["#002a8f", "#fff", "#cf142b"], NIC: ["#0067c6", "#fff", "#0067c6"] }[pais];
+  return (
+    <svg width={s} height={s} viewBox="0 0 100 100">
+      <path d="M50 4 V20" {...sw} />
+      {band.map((b, i) => <rect key={i} x="51" y={4 + i * 4} width="18" height="4" fill={b} />)}
+      <rect x="51" y="4" width="18" height="12" fill="none" stroke={T} strokeWidth="2.5" />
+      <path d="M10 40 L50 20 L90 40 Z" fill={c} {...sw} />
+      <rect x="14" y="40" width="72" height="6" fill={c} {...sw} />
+      {[22, 38, 54, 70].map((x) => <rect key={x} x={x} y="46" width="8" height="34" fill="#fff" {...sw} strokeWidth={4} />)}
+      <rect x="8" y="80" width="84" height="10" rx="2" fill={c} {...sw} />
+    </svg>
+  );
+};
+
+/** Reloj con manecilla que gira; `v` = 0..1 vuelta completada. */
+export const Reloj: React.FC<Ico & { v?: number }> = ({ s = 220, c = "#fff", v = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <circle cx="50" cy="52" r="40" fill={c} {...sw} />
+    <path d={`M50 52 L50 12 A40 40 0 ${v > 0.5 ? 1 : 0} 1 ${50 + 40 * Math.sin(v * 2 * Math.PI)} ${52 - 40 * Math.cos(v * 2 * Math.PI)} Z`} fill={C.rojo} fillOpacity={0.35} />
+    {Array.from({ length: 12 }, (_, i) => {
+      const a = (i * Math.PI) / 6;
+      return <path key={i} d={`M${50 + 33 * Math.sin(a)} ${52 - 33 * Math.cos(a)} L${50 + 37 * Math.sin(a)} ${52 - 37 * Math.cos(a)}`} stroke={T} strokeWidth="3" />;
+    })}
+    <path d={`M50 52 L${50 + 30 * Math.sin(v * 2 * Math.PI)} ${52 - 30 * Math.cos(v * 2 * Math.PI)}`} stroke={C.rojo} strokeWidth="5" strokeLinecap="round" />
+    <path d={`M50 52 L${50 + 20 * Math.sin(v * 24 * Math.PI)} ${52 - 20 * Math.cos(v * 24 * Math.PI)}`} stroke={T} strokeWidth="5" strokeLinecap="round" />
+    <circle cx="50" cy="52" r="5" fill={T} />
+    <rect x="44" y="4" width="12" height="8" rx="2" fill={c} {...sw} strokeWidth={4} />
+  </svg>
+);
+
+/** Mazo de juez. `g` = ángulo del golpe en grados. */
+export const Mazo: React.FC<Ico & { g?: number }> = ({ s = 200, c = "#8a5a3a", g = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="18" y="80" width="54" height="10" rx="3" fill="#6b4428" {...sw} />
+    <g style={{ transform: `rotate(${g}deg)`, transformOrigin: "70px 70px" }}>
+      <path d="M44 44 L74 74" stroke={T} strokeWidth="11" strokeLinecap="round" />
+      <path d="M44 44 L74 74" stroke={c} strokeWidth="5" strokeLinecap="round" />
+      <rect x="18" y="20" width="44" height="22" rx="5" fill={c} {...sw} transform="rotate(45 40 31)" />
+    </g>
+  </svg>
+);
+
+/** Maleta de viaje (diplomáticos que salen). */
+export const Maleta: React.FC<Ico> = ({ s = 160, c = "#3d4f7a" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M38 24 V16 H62 V24" fill="none" {...sw} />
+    <rect x="16" y="24" width="68" height="56" rx="8" fill={c} {...sw} />
+    <path d="M34 24 V80 M66 24 V80" stroke={T} strokeWidth="4" />
+    <circle cx="28" cy="86" r="5" fill={T} /><circle cx="72" cy="86" r="5" fill={T} />
+  </svg>
+);
+
+/** Marca circular de sí (✓ verde) o no (✕ rojo) que aparece con rebote. */
+export const Marca: React.FC<{ si: boolean; at: number; s?: number }> = ({ si, at, s = 90 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = salta(f, at, fps, 10);
+  const col = si ? C.verde : C.rojo;
+  return (
+    <svg width={s} height={s} viewBox="0 0 100 100" style={{ scale: `${k}`, opacity: Math.min(1, k * 2), filter: `drop-shadow(0 0 16px ${col}88)` }}>
+      <circle cx="50" cy="50" r="44" fill={col} stroke="#fff" strokeWidth="7" />
+      <path d={si ? "M30 52 L45 66 L72 36" : "M33 33 L67 67 M67 33 L33 67"} fill="none" stroke="#fff" strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+};
+
+/** Pasaporte con sello de visa. */
+export const Pasaporte: React.FC<Ico> = ({ s = 160, c = "#7a1f3d" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="22" y="10" width="56" height="80" rx="6" fill={c} {...sw} />
+    <circle cx="50" cy="42" r="13" fill="none" stroke={C.oro} strokeWidth="3.5" />
+    <path d="M37 42 H63 M50 29 Q42 42 50 55 Q58 42 50 29" fill="none" stroke={C.oro} strokeWidth="2.5" />
+    <rect x="34" y="64" width="32" height="5" rx="2" fill={C.oro} />
+    <g transform="rotate(-14 70 74)"><rect x="54" y="62" width="34" height="20" rx="4" fill="#fff" stroke={C.verde} strokeWidth="4" />
+      <text x="71" y="77" textAnchor="middle" fontSize="12" fontWeight="900" fill={C.verde} fontFamily="Inter">VISA</text></g>
+  </svg>
+);

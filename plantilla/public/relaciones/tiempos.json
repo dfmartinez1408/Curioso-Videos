@@ -1,0 +1,920 @@
+{
+ "lineas": [
+  {
+   "texto": "Colombia rompió relaciones con Cuba y Nicaragua. ¿Qué significa eso, y qué cambia para ti? Te lo explico.",
+   "inicio": 0.0,
+   "fin": 6.625,
+   "palabras": [
+    {
+     "texto": "Colombia",
+     "inicio": 0.0,
+     "fin": 0.295
+    },
+    {
+     "texto": "rompió",
+     "inicio": 0.306,
+     "fin": 0.61
+    },
+    {
+     "texto": "relaciones",
+     "inicio": 0.621,
+     "fin": 1.154
+    },
+    {
+     "texto": "con",
+     "inicio": 1.165,
+     "fin": 1.339
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 1.349,
+     "fin": 1.61
+    },
+    {
+     "texto": "y",
+     "inicio": 1.621,
+     "fin": 1.665
+    },
+    {
+     "texto": "Nicaragua",
+     "inicio": 1.676,
+     "fin": 2.241
+    },
+    {
+     "texto": "Qué",
+     "inicio": 2.984,
+     "fin": 3.082
+    },
+    {
+     "texto": "significa",
+     "inicio": 3.093,
+     "fin": 3.68
+    },
+    {
+     "texto": "eso",
+     "inicio": 3.691,
+     "fin": 3.984
+    },
+    {
+     "texto": "y",
+     "inicio": 4.18,
+     "fin": 4.267
+    },
+    {
+     "texto": "qué",
+     "inicio": 4.278,
+     "fin": 4.397
+    },
+    {
+     "texto": "cambia",
+     "inicio": 4.408,
+     "fin": 4.712
+    },
+    {
+     "texto": "para",
+     "inicio": 4.723,
+     "fin": 4.919
+    },
+    {
+     "texto": "ti",
+     "inicio": 4.93,
+     "fin": 5.169
+    },
+    {
+     "texto": "Te",
+     "inicio": 5.93,
+     "fin": 6.039
+    },
+    {
+     "texto": "lo",
+     "inicio": 6.049,
+     "fin": 6.115
+    },
+    {
+     "texto": "explico",
+     "inicio": 6.126,
+     "fin": 6.615
+    }
+   ]
+  },
+  {
+   "texto": "Este lunes, el presidente Abelardo de la Espriella anunció la ruptura formal con los gobiernos de los dos países.",
+   "inicio": 6.745,
+   "fin": 12.217,
+   "palabras": [
+    {
+     "texto": "Este",
+     "inicio": 6.745,
+     "fin": 6.939
+    },
+    {
+     "texto": "lunes",
+     "inicio": 6.95,
+     "fin": 7.32
+    },
+    {
+     "texto": "el",
+     "inicio": 7.57,
+     "fin": 7.7
+    },
+    {
+     "texto": "presidente",
+     "inicio": 7.711,
+     "fin": 8.167
+    },
+    {
+     "texto": "Abelardo",
+     "inicio": 8.178,
+     "fin": 8.58
+    },
+    {
+     "texto": "de",
+     "inicio": 8.591,
+     "fin": 8.689
+    },
+    {
+     "texto": "la",
+     "inicio": 8.7,
+     "fin": 8.765
+    },
+    {
+     "texto": "Espriella",
+     "inicio": 8.776,
+     "fin": 9.189
+    },
+    {
+     "texto": "anunció",
+     "inicio": 9.2,
+     "fin": 9.57
+    },
+    {
+     "texto": "la",
+     "inicio": 9.581,
+     "fin": 9.667
+    },
+    {
+     "texto": "ruptura",
+     "inicio": 9.678,
+     "fin": 10.07
+    },
+    {
+     "texto": "formal",
+     "inicio": 10.081,
+     "fin": 10.45
+    },
+    {
+     "texto": "con",
+     "inicio": 10.461,
+     "fin": 10.602
+    },
+    {
+     "texto": "los",
+     "inicio": 10.613,
+     "fin": 10.733
+    },
+    {
+     "texto": "gobiernos",
+     "inicio": 10.744,
+     "fin": 11.211
+    },
+    {
+     "texto": "de",
+     "inicio": 11.222,
+     "fin": 11.287
+    },
+    {
+     "texto": "los",
+     "inicio": 11.298,
+     "fin": 11.45
+    },
+    {
+     "texto": "dos",
+     "inicio": 11.461,
+     "fin": 11.635
+    },
+    {
+     "texto": "países",
+     "inicio": 11.646,
+     "fin": 12.211
+    }
+   ]
+  },
+  {
+   "texto": "Les dio veinticuatro horas a sus diplomáticos para salir de Colombia.",
+   "inicio": 12.337,
+   "fin": 15.49,
+   "palabras": [
+    {
+     "texto": "Les",
+     "inicio": 12.337,
+     "fin": 12.489
+    },
+    {
+     "texto": "dio",
+     "inicio": 12.499,
+     "fin": 12.63
+    },
+    {
+     "texto": "veinticuatro",
+     "inicio": 12.641,
+     "fin": 13.217
+    },
+    {
+     "texto": "horas",
+     "inicio": 13.228,
+     "fin": 13.489
+    },
+    {
+     "texto": "a",
+     "inicio": 13.499,
+     "fin": 13.543
+    },
+    {
+     "texto": "sus",
+     "inicio": 13.554,
+     "fin": 13.706
+    },
+    {
+     "texto": "diplomáticos",
+     "inicio": 13.717,
+     "fin": 14.38
+    },
+    {
+     "texto": "para",
+     "inicio": 14.391,
+     "fin": 14.576
+    },
+    {
+     "texto": "salir",
+     "inicio": 14.586,
+     "fin": 14.923
+    },
+    {
+     "texto": "de",
+     "inicio": 14.934,
+     "fin": 15.01
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 15.021,
+     "fin": 15.489
+    }
+   ]
+  },
+  {
+   "texto": "Y antes ya había ordenado cerrar las embajadas colombianas en La Habana y en Managua.",
+   "inicio": 15.61,
+   "fin": 19.52,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 15.61,
+     "fin": 15.67
+    },
+    {
+     "texto": "antes",
+     "inicio": 15.68,
+     "fin": 15.985
+    },
+    {
+     "texto": "ya",
+     "inicio": 15.996,
+     "fin": 16.115
+    },
+    {
+     "texto": "había",
+     "inicio": 16.126,
+     "fin": 16.333
+    },
+    {
+     "texto": "ordenado",
+     "inicio": 16.344,
+     "fin": 16.746
+    },
+    {
+     "texto": "cerrar",
+     "inicio": 16.757,
+     "fin": 17.094
+    },
+    {
+     "texto": "las",
+     "inicio": 17.104,
+     "fin": 17.257
+    },
+    {
+     "texto": "embajadas",
+     "inicio": 17.267,
+     "fin": 17.746
+    },
+    {
+     "texto": "colombianas",
+     "inicio": 17.757,
+     "fin": 18.311
+    },
+    {
+     "texto": "en",
+     "inicio": 18.322,
+     "fin": 18.409
+    },
+    {
+     "texto": "La",
+     "inicio": 18.42,
+     "fin": 18.496
+    },
+    {
+     "texto": "Habana",
+     "inicio": 18.507,
+     "fin": 18.844
+    },
+    {
+     "texto": "y",
+     "inicio": 18.854,
+     "fin": 18.996
+    },
+    {
+     "texto": "en",
+     "inicio": 19.007,
+     "fin": 19.083
+    },
+    {
+     "texto": "Managua",
+     "inicio": 19.094,
+     "fin": 19.52
+    }
+   ]
+  },
+  {
+   "texto": "¿Su argumento? Que son regímenes autoritarios. Y aclaró que la decisión no va contra los pueblos, sino contra sus gobiernos.",
+   "inicio": 19.64,
+   "fin": 27.181,
+   "palabras": [
+    {
+     "texto": "Su",
+     "inicio": 19.64,
+     "fin": 19.75
+    },
+    {
+     "texto": "argumento",
+     "inicio": 19.76,
+     "fin": 20.315
+    },
+    {
+     "texto": "Que",
+     "inicio": 21.058,
+     "fin": 21.167
+    },
+    {
+     "texto": "son",
+     "inicio": 21.178,
+     "fin": 21.373
+    },
+    {
+     "texto": "regímenes",
+     "inicio": 21.384,
+     "fin": 21.895
+    },
+    {
+     "texto": "autoritarios",
+     "inicio": 21.906,
+     "fin": 22.678
+    },
+    {
+     "texto": "Y",
+     "inicio": 23.428,
+     "fin": 23.558
+    },
+    {
+     "texto": "aclaró",
+     "inicio": 23.569,
+     "fin": 23.917
+    },
+    {
+     "texto": "que",
+     "inicio": 23.928,
+     "fin": 24.037
+    },
+    {
+     "texto": "la",
+     "inicio": 24.047,
+     "fin": 24.102
+    },
+    {
+     "texto": "decisión",
+     "inicio": 24.113,
+     "fin": 24.591
+    },
+    {
+     "texto": "no",
+     "inicio": 24.602,
+     "fin": 24.732
+    },
+    {
+     "texto": "va",
+     "inicio": 24.743,
+     "fin": 24.852
+    },
+    {
+     "texto": "contra",
+     "inicio": 24.863,
+     "fin": 25.134
+    },
+    {
+     "texto": "los",
+     "inicio": 25.145,
+     "fin": 25.286
+    },
+    {
+     "texto": "pueblos",
+     "inicio": 25.297,
+     "fin": 25.667
+    },
+    {
+     "texto": "sino",
+     "inicio": 25.873,
+     "fin": 26.134
+    },
+    {
+     "texto": "contra",
+     "inicio": 26.145,
+     "fin": 26.395
+    },
+    {
+     "texto": "sus",
+     "inicio": 26.406,
+     "fin": 26.591
+    },
+    {
+     "texto": "gobiernos",
+     "inicio": 26.602,
+     "fin": 27.181
+    }
+   ]
+  },
+  {
+   "texto": "Romper relaciones significa que los gobiernos se quedan sin embajadas y sin canales oficiales de diálogo.",
+   "inicio": 27.301,
+   "fin": 32.219,
+   "palabras": [
+    {
+     "texto": "Romper",
+     "inicio": 27.301,
+     "fin": 27.597
+    },
+    {
+     "texto": "relaciones",
+     "inicio": 27.607,
+     "fin": 28.064
+    },
+    {
+     "texto": "significa",
+     "inicio": 28.075,
+     "fin": 28.607
+    },
+    {
+     "texto": "que",
+     "inicio": 28.618,
+     "fin": 28.738
+    },
+    {
+     "texto": "los",
+     "inicio": 28.749,
+     "fin": 28.879
+    },
+    {
+     "texto": "gobiernos",
+     "inicio": 28.89,
+     "fin": 29.325
+    },
+    {
+     "texto": "se",
+     "inicio": 29.336,
+     "fin": 29.434
+    },
+    {
+     "texto": "quedan",
+     "inicio": 29.444,
+     "fin": 29.738
+    },
+    {
+     "texto": "sin",
+     "inicio": 29.749,
+     "fin": 29.912
+    },
+    {
+     "texto": "embajadas",
+     "inicio": 29.923,
+     "fin": 30.455
+    },
+    {
+     "texto": "y",
+     "inicio": 30.466,
+     "fin": 30.52
+    },
+    {
+     "texto": "sin",
+     "inicio": 30.531,
+     "fin": 30.716
+    },
+    {
+     "texto": "canales",
+     "inicio": 30.727,
+     "fin": 31.129
+    },
+    {
+     "texto": "oficiales",
+     "inicio": 31.14,
+     "fin": 31.651
+    },
+    {
+     "texto": "de",
+     "inicio": 31.662,
+     "fin": 31.727
+    },
+    {
+     "texto": "diálogo",
+     "inicio": 31.738,
+     "fin": 32.216
+    }
+   ]
+  },
+  {
+   "texto": "Pero no prohíbe viajar: los vuelos comerciales siguen, y las visas ya aprobadas siguen siendo válidas.",
+   "inicio": 32.339,
+   "fin": 37.452,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 32.339,
+     "fin": 32.435
+    },
+    {
+     "texto": "no",
+     "inicio": 32.446,
+     "fin": 32.587
+    },
+    {
+     "texto": "prohíbe",
+     "inicio": 32.598,
+     "fin": 32.924
+    },
+    {
+     "texto": "viajar",
+     "inicio": 32.935,
+     "fin": 33.272
+    },
+    {
+     "texto": "los",
+     "inicio": 33.566,
+     "fin": 33.685
+    },
+    {
+     "texto": "vuelos",
+     "inicio": 33.696,
+     "fin": 33.946
+    },
+    {
+     "texto": "comerciales",
+     "inicio": 33.957,
+     "fin": 34.479
+    },
+    {
+     "texto": "siguen",
+     "inicio": 34.49,
+     "fin": 34.805
+    },
+    {
+     "texto": "y",
+     "inicio": 35.055,
+     "fin": 35.098
+    },
+    {
+     "texto": "las",
+     "inicio": 35.109,
+     "fin": 35.283
+    },
+    {
+     "texto": "visas",
+     "inicio": 35.294,
+     "fin": 35.62
+    },
+    {
+     "texto": "ya",
+     "inicio": 35.631,
+     "fin": 35.761
+    },
+    {
+     "texto": "aprobadas",
+     "inicio": 35.772,
+     "fin": 36.229
+    },
+    {
+     "texto": "siguen",
+     "inicio": 36.24,
+     "fin": 36.555
+    },
+    {
+     "texto": "siendo",
+     "inicio": 36.566,
+     "fin": 36.881
+    },
+    {
+     "texto": "válidas",
+     "inicio": 36.892,
+     "fin": 37.424
+    }
+   ]
+  },
+  {
+   "texto": "Lo que aún no está claro es cómo quedarán los trámites consulares, por ejemplo, para los colombianos que estudian medicina en Cuba.",
+   "inicio": 37.572,
+   "fin": 43.651,
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 37.572,
+     "fin": 37.661
+    },
+    {
+     "texto": "que",
+     "inicio": 37.672,
+     "fin": 37.769
+    },
+    {
+     "texto": "aún",
+     "inicio": 37.78,
+     "fin": 37.943
+    },
+    {
+     "texto": "no",
+     "inicio": 37.954,
+     "fin": 38.019
+    },
+    {
+     "texto": "está",
+     "inicio": 38.03,
+     "fin": 38.226
+    },
+    {
+     "texto": "claro",
+     "inicio": 38.237,
+     "fin": 38.519
+    },
+    {
+     "texto": "es",
+     "inicio": 38.53,
+     "fin": 38.639
+    },
+    {
+     "texto": "cómo",
+     "inicio": 38.65,
+     "fin": 38.867
+    },
+    {
+     "texto": "quedarán",
+     "inicio": 38.878,
+     "fin": 39.226
+    },
+    {
+     "texto": "los",
+     "inicio": 39.237,
+     "fin": 39.389
+    },
+    {
+     "texto": "trámites",
+     "inicio": 39.4,
+     "fin": 39.813
+    },
+    {
+     "texto": "consulares",
+     "inicio": 39.824,
+     "fin": 40.4
+    },
+    {
+     "texto": "por",
+     "inicio": 40.596,
+     "fin": 40.726
+    },
+    {
+     "texto": "ejemplo",
+     "inicio": 40.737,
+     "fin": 41.139
+    },
+    {
+     "texto": "para",
+     "inicio": 41.367,
+     "fin": 41.552
+    },
+    {
+     "texto": "los",
+     "inicio": 41.563,
+     "fin": 41.704
+    },
+    {
+     "texto": "colombianos",
+     "inicio": 41.715,
+     "fin": 42.259
+    },
+    {
+     "texto": "que",
+     "inicio": 42.269,
+     "fin": 42.356
+    },
+    {
+     "texto": "estudian",
+     "inicio": 42.367,
+     "fin": 42.759
+    },
+    {
+     "texto": "medicina",
+     "inicio": 42.769,
+     "fin": 43.215
+    },
+    {
+     "texto": "en",
+     "inicio": 43.226,
+     "fin": 43.302
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 43.313,
+     "fin": 43.651
+    }
+   ]
+  },
+  {
+   "texto": "Y con Nicaragua, además, Colombia tiene un viejo pleito en La Haya por el mar de San Andrés.",
+   "inicio": 43.771,
+   "fin": 48.367,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 43.771,
+     "fin": 43.808
+    },
+    {
+     "texto": "con",
+     "inicio": 43.819,
+     "fin": 43.95
+    },
+    {
+     "texto": "Nicaragua",
+     "inicio": 43.96,
+     "fin": 44.45
+    },
+    {
+     "texto": "además",
+     "inicio": 44.667,
+     "fin": 45.145
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 45.352,
+     "fin": 45.743
+    },
+    {
+     "texto": "tiene",
+     "inicio": 45.754,
+     "fin": 45.993
+    },
+    {
+     "texto": "un",
+     "inicio": 46.004,
+     "fin": 46.113
+    },
+    {
+     "texto": "viejo",
+     "inicio": 46.123,
+     "fin": 46.406
+    },
+    {
+     "texto": "pleito",
+     "inicio": 46.417,
+     "fin": 46.721
+    },
+    {
+     "texto": "en",
+     "inicio": 46.732,
+     "fin": 46.797
+    },
+    {
+     "texto": "La",
+     "inicio": 46.808,
+     "fin": 46.928
+    },
+    {
+     "texto": "Haya",
+     "inicio": 46.939,
+     "fin": 47.134
+    },
+    {
+     "texto": "por",
+     "inicio": 47.145,
+     "fin": 47.297
+    },
+    {
+     "texto": "el",
+     "inicio": 47.308,
+     "fin": 47.395
+    },
+    {
+     "texto": "mar",
+     "inicio": 47.406,
+     "fin": 47.602
+    },
+    {
+     "texto": "de",
+     "inicio": 47.613,
+     "fin": 47.7
+    },
+    {
+     "texto": "San",
+     "inicio": 47.71,
+     "fin": 47.884
+    },
+    {
+     "texto": "Andrés",
+     "inicio": 47.895,
+     "fin": 48.363
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 48.487,
+   "fin": 54.083,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 48.487,
+     "fin": 48.677
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 48.688,
+     "fin": 49.112
+    },
+    {
+     "texto": "Natural",
+     "inicio": 49.123,
+     "fin": 49.58
+    },
+    {
+     "texto": "Y",
+     "inicio": 50.323,
+     "fin": 50.453
+    },
+    {
+     "texto": "tú",
+     "inicio": 50.464,
+     "fin": 50.693
+    },
+    {
+     "texto": "qué",
+     "inicio": 50.943,
+     "fin": 51.051
+    },
+    {
+     "texto": "tan",
+     "inicio": 51.062,
+     "fin": 51.203
+    },
+    {
+     "texto": "curioso",
+     "inicio": 51.214,
+     "fin": 51.66
+    },
+    {
+     "texto": "eres",
+     "inicio": 51.671,
+     "fin": 52.062
+    },
+    {
+     "texto": "Te",
+     "inicio": 52.812,
+     "fin": 52.91
+    },
+    {
+     "texto": "leo",
+     "inicio": 52.921,
+     "fin": 53.138
+    },
+    {
+     "texto": "en",
+     "inicio": 53.149,
+     "fin": 53.203
+    },
+    {
+     "texto": "los",
+     "inicio": 53.214,
+     "fin": 53.323
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 53.334,
+     "fin": 54.051
+    }
+   ]
+  }
+ ],
+ "duracion": 55.283
+}

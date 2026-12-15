@@ -4,7 +4,7 @@ import { Cabecera } from "./Cabecera";
 import { Fondo, TEMAS } from "./Fondo";
 import { Rayo } from "./Rayo";
 import { Subtitulos } from "./Subtitulos";
-import { clamp, FPS } from "./estilo";
+import { clamp, FPS, suave } from "./estilo";
 import type { Tiempos } from "./tipos";
 
 export type PropsVideo = { carpeta: string; tiempos: Tiempos | null; boca: number[] };
@@ -13,7 +13,9 @@ export type PropsVideo = { carpeta: string; tiempos: Tiempos | null; boca: numbe
 export const Escena: React.FC<{ dur: number; children: React.ReactNode; z?: number }> = ({ dur, children, z }) => {
   const f = useCurrentFrame();
   const a = interpolate(f, [0, 8, dur - 8, dur], [0, 1, 1, 0], clamp);
-  return <AbsoluteFill style={{ opacity: a, zIndex: z }}>{children}</AbsoluteFill>;
+  // entra con un leve acercamiento y sale alejándose: transición más cinematográfica
+  const s = interpolate(f, [0, 12, dur - 8, dur], [1.05, 1, 1, 0.97], { ...clamp, easing: suave });
+  return <AbsoluteFill style={{ opacity: a, zIndex: z, scale: `${s}` }}>{children}</AbsoluteFill>;
 };
 
 /** Zona central para gráficos (entre la cabecera y Rayo/subtítulos). */
