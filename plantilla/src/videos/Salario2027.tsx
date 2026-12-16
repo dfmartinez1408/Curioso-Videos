@@ -180,15 +180,15 @@ const Acuerdo: React.FC<WF> = ({ w }) => {
   };
   const ok = w("acuerdo");
   return (
-    <Centro gap={30}>
+    <Centro gap={20} top={370}>
       <div style={{ textAlign: "center", scale: `${salta(f, w("curioso"), FPS, 12)}` }}>
-        <div style={{ fontFamily: bebas, fontSize: 130, lineHeight: 1, color: "#fff" }}>PRIMERA VEZ</div>
-        <div style={{ fontFamily: bebas, fontSize: 80, color: C.oro }}>EN <span style={{ fontSize: 110 }}>3</span> AÑOS</div>
+        <div style={{ fontFamily: bebas, fontSize: 108, lineHeight: 1, color: "#fff" }}>PRIMERA VEZ</div>
+        <div style={{ fontFamily: bebas, fontSize: 68, color: C.oro }}>EN <span style={{ fontSize: 92 }}>3</span> AÑOS</div>
       </div>
       <div style={{ display: "flex", position: "relative" }}>
         {actor("GOBIERNO", <Columnas s={140} />, w("Gobierno"), -50, C.cielo)}
         {actor("EMPRESARIOS", <Maleta s={130} />, w("empresarios"), 0, "#6c8cff")}
-        {actor("SINDICATOS", <div style={{ display: "flex", alignItems: "flex-end" }}><Persona s={70} /><Persona s={95} c={C.oro} /><Persona s={70} /></div>, w("sindicatos"), 50, C.rojo)}
+        {actor("LA MAYORÍA DE SINDICATOS", <div style={{ display: "flex", alignItems: "flex-end" }}><Persona s={70} /><Persona s={95} c={C.oro} /><Persona s={70} /></div>, w("mayoría"), 50, C.rojo)}
       </div>
       <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
         <Marca si at={ok} s={110} />
@@ -219,9 +219,9 @@ const Decreto: React.FC<WF> = ({ w }) => {
     <Centro gap={20}>
       <div style={{ fontFamily: bebas, fontSize: 90, color: "#fff", opacity: entra(f, 2) }}>AUMENTO <span style={{ color: C.oro }}>2026 VS. 2027</span></div>
       <div style={{ position: "relative" }}>
-        <Barras max={23.7} alto={400} ancho={260}
+        <Barras max={23} alto={400} ancho={260}
           barras={[
-            { etiqueta: "2026", sub: "por decreto", valor: 23.7, texto: "23,7 %", color: C.naranja, at: w("veintitrés") - 4 },
+            { etiqueta: "2026", sub: "por decreto", valor: 23, texto: "23 %", color: C.naranja, at: w("veintitrés") - 4 },
             { etiqueta: "2027", sub: "por acuerdo", valor: 10.1, texto: "10,1 %", color: C.verde, at: w("veintitrés") + 22 },
           ]} />
         <div style={{ position: "absolute", top: 140, left: 0, right: 0, display: "flex", justifyContent: "center",

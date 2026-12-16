@@ -461,405 +461,425 @@
    ]
   },
   {
-   "texto": "Lo curioso: es la primera vez en tres años que Gobierno, empresarios y sindicatos se ponen de acuerdo.",
+   "texto": "Lo curioso: es la primera vez en tres años que el Gobierno, los empresarios y la mayoría de los sindicatos se ponen de acuerdo.",
    "inicio": 26.111,
-   "fin": 31.28,
+   "fin": 32.256,
    "palabras": [
     {
      "texto": "Lo",
      "inicio": 26.111,
-     "fin": 26.198
+     "fin": 26.209
     },
     {
      "texto": "curioso",
-     "inicio": 26.209,
-     "fin": 26.666
+     "inicio": 26.22,
+     "fin": 26.687
     },
     {
      "texto": "es",
-     "inicio": 26.927,
-     "fin": 27.079
+     "inicio": 26.948,
+     "fin": 27.111
     },
     {
      "texto": "la",
-     "inicio": 27.09,
-     "fin": 27.166
+     "inicio": 27.122,
+     "fin": 27.198
     },
     {
      "texto": "primera",
-     "inicio": 27.177,
-     "fin": 27.492
+     "inicio": 27.209,
+     "fin": 27.524
     },
     {
      "texto": "vez",
-     "inicio": 27.503,
-     "fin": 27.698
+     "inicio": 27.535,
+     "fin": 27.731
     },
     {
      "texto": "en",
-     "inicio": 27.709,
-     "fin": 27.84
+     "inicio": 27.742,
+     "fin": 27.861
     },
     {
      "texto": "tres",
-     "inicio": 27.851,
-     "fin": 28.09
+     "inicio": 27.872,
+     "fin": 28.111
     },
     {
      "texto": "años",
-     "inicio": 28.101,
-     "fin": 28.361
+     "inicio": 28.122,
+     "fin": 28.383
     },
     {
      "texto": "que",
-     "inicio": 28.372,
-     "fin": 28.459
+     "inicio": 28.394,
+     "fin": 28.481
+    },
+    {
+     "texto": "el",
+     "inicio": 28.492,
+     "fin": 28.557
     },
     {
      "texto": "Gobierno",
-     "inicio": 28.47,
-     "fin": 28.927
+     "inicio": 28.568,
+     "fin": 29.013
+    },
+    {
+     "texto": "los",
+     "inicio": 29.296,
+     "fin": 29.416
     },
     {
      "texto": "empresarios",
-     "inicio": 29.122,
-     "fin": 29.742
+     "inicio": 29.426,
+     "fin": 30.057
     },
     {
      "texto": "y",
-     "inicio": 29.753,
-     "fin": 29.796
+     "inicio": 30.068,
+     "fin": 30.111
     },
     {
-     "texto": "sindicatos",
-     "inicio": 29.807,
-     "fin": 30.361
+     "texto": "la",
+     "inicio": 30.122,
+     "fin": 30.209
     },
     {
-     "texto": "se",
-     "inicio": 30.372,
-     "fin": 30.47
-    },
-    {
-     "texto": "ponen",
-     "inicio": 30.481,
-     "fin": 30.785
+     "texto": "mayoría",
+     "inicio": 30.22,
+     "fin": 30.611
     },
     {
      "texto": "de",
-     "inicio": 30.796,
-     "fin": 30.851
+     "inicio": 30.622,
+     "fin": 30.72
+    },
+    {
+     "texto": "los",
+     "inicio": 30.731,
+     "fin": 30.829
+    },
+    {
+     "texto": "sindicatos",
+     "inicio": 30.84,
+     "fin": 31.35
+    },
+    {
+     "texto": "se",
+     "inicio": 31.361,
+     "fin": 31.459
+    },
+    {
+     "texto": "ponen",
+     "inicio": 31.47,
+     "fin": 31.763
+    },
+    {
+     "texto": "de",
+     "inicio": 31.774,
+     "fin": 31.829
     },
     {
      "texto": "acuerdo",
-     "inicio": 30.861,
-     "fin": 31.28
+     "inicio": 31.84,
+     "fin": 32.256
     }
    ]
   },
   {
    "texto": "Los empresarios pedían seis coma setenta y siete por ciento, y los sindicatos, dieciséis.",
-   "inicio": 31.4,
-   "fin": 36.206,
+   "inicio": 32.376,
+   "fin": 37.183,
    "palabras": [
     {
      "texto": "Los",
-     "inicio": 31.4,
-     "fin": 31.531
+     "inicio": 32.376,
+     "fin": 32.507
     },
     {
      "texto": "empresarios",
-     "inicio": 31.542,
-     "fin": 32.107
+     "inicio": 32.518,
+     "fin": 33.083
     },
     {
      "texto": "pedían",
-     "inicio": 32.118,
-     "fin": 32.455
+     "inicio": 33.094,
+     "fin": 33.431
     },
     {
      "texto": "seis",
-     "inicio": 32.466,
-     "fin": 32.737
+     "inicio": 33.442,
+     "fin": 33.714
     },
     {
      "texto": "coma",
-     "inicio": 32.748,
-     "fin": 32.976
+     "inicio": 33.725,
+     "fin": 33.953
     },
     {
      "texto": "setenta",
-     "inicio": 32.987,
-     "fin": 33.357
+     "inicio": 33.964,
+     "fin": 34.333
     },
     {
      "texto": "y",
-     "inicio": 33.368,
-     "fin": 33.411
+     "inicio": 34.344,
+     "fin": 34.388
     },
     {
      "texto": "siete",
-     "inicio": 33.422,
-     "fin": 33.716
+     "inicio": 34.398,
+     "fin": 34.692
     },
     {
      "texto": "por",
-     "inicio": 33.726,
-     "fin": 33.879
+     "inicio": 34.703,
+     "fin": 34.855
     },
     {
      "texto": "ciento",
-     "inicio": 33.889,
-     "fin": 34.27
+     "inicio": 34.866,
+     "fin": 35.246
     },
     {
      "texto": "y",
-     "inicio": 34.487,
-     "fin": 34.563
+     "inicio": 35.464,
+     "fin": 35.54
     },
     {
      "texto": "los",
-     "inicio": 34.574,
-     "fin": 34.694
+     "inicio": 35.551,
+     "fin": 35.67
     },
     {
      "texto": "sindicatos",
-     "inicio": 34.705,
-     "fin": 35.302
+     "inicio": 35.681,
+     "fin": 36.279
     },
     {
      "texto": "dieciséis",
-     "inicio": 35.509,
-     "fin": 36.161
+     "inicio": 36.485,
+     "fin": 37.138
     }
    ]
   },
   {
-   "texto": "El año pasado no hubo acuerdo, y el aumento fue por decreto: veintitrés coma siete por ciento.",
-   "inicio": 36.326,
-   "fin": 41.224,
+   "texto": "El año pasado no hubo acuerdo, y el aumento fue por decreto: veintitrés por ciento.",
+   "inicio": 37.303,
+   "fin": 41.631,
    "palabras": [
     {
      "texto": "El",
-     "inicio": 36.326,
-     "fin": 36.424
+     "inicio": 37.303,
+     "fin": 37.4
     },
     {
      "texto": "año",
-     "inicio": 36.435,
-     "fin": 36.62
+     "inicio": 37.411,
+     "fin": 37.595
     },
     {
      "texto": "pasado",
-     "inicio": 36.631,
-     "fin": 36.99
+     "inicio": 37.606,
+     "fin": 37.965
     },
     {
      "texto": "no",
-     "inicio": 37.001,
-     "fin": 37.164
+     "inicio": 37.976,
+     "fin": 38.139
     },
     {
      "texto": "hubo",
-     "inicio": 37.174,
-     "fin": 37.348
+     "inicio": 38.15,
+     "fin": 38.324
     },
     {
      "texto": "acuerdo",
-     "inicio": 37.359,
-     "fin": 37.772
+     "inicio": 38.335,
+     "fin": 38.748
     },
     {
      "texto": "y",
-     "inicio": 38.001,
-     "fin": 38.087
+     "inicio": 38.976,
+     "fin": 39.063
     },
     {
      "texto": "el",
-     "inicio": 38.098,
-     "fin": 38.196
+     "inicio": 39.074,
+     "fin": 39.172
     },
     {
      "texto": "aumento",
-     "inicio": 38.207,
-     "fin": 38.598
+     "inicio": 39.182,
+     "fin": 39.574
     },
     {
      "texto": "fue",
-     "inicio": 38.609,
-     "fin": 38.761
+     "inicio": 39.585,
+     "fin": 39.737
     },
     {
      "texto": "por",
-     "inicio": 38.772,
-     "fin": 38.924
+     "inicio": 39.748,
+     "fin": 39.9
     },
     {
      "texto": "decreto",
-     "inicio": 38.935,
-     "fin": 39.348
+     "inicio": 39.911,
+     "fin": 40.324
     },
     {
      "texto": "veintitrés",
-     "inicio": 39.587,
-     "fin": 40.098
-    },
-    {
-     "texto": "coma",
-     "inicio": 40.109,
-     "fin": 40.327
-    },
-    {
-     "texto": "siete",
-     "inicio": 40.337,
-     "fin": 40.653
+     "inicio": 40.552,
+     "fin": 41.063
     },
     {
      "texto": "por",
-     "inicio": 40.664,
-     "fin": 40.816
+     "inicio": 41.074,
+     "fin": 41.226
     },
     {
      "texto": "ciento",
-     "inicio": 40.827,
-     "fin": 41.218
+     "inicio": 41.237,
+     "fin": 41.628
     }
    ]
   },
   {
    "texto": "El nuevo salario empieza a regir el primero de enero.",
-   "inicio": 41.344,
-   "fin": 43.759,
+   "inicio": 41.751,
+   "fin": 44.166,
    "palabras": [
     {
      "texto": "El",
-     "inicio": 41.344,
-     "fin": 41.435
+     "inicio": 41.751,
+     "fin": 41.842
     },
     {
      "texto": "nuevo",
-     "inicio": 41.446,
-     "fin": 41.664
+     "inicio": 41.853,
+     "fin": 42.07
     },
     {
      "texto": "salario",
-     "inicio": 41.675,
-     "fin": 42.044
+     "inicio": 42.081,
+     "fin": 42.451
     },
     {
      "texto": "empieza",
-     "inicio": 42.055,
-     "fin": 42.446
+     "inicio": 42.462,
+     "fin": 42.853
     },
     {
      "texto": "a",
-     "inicio": 42.457,
-     "fin": 42.49
+     "inicio": 42.864,
+     "fin": 42.896
     },
     {
      "texto": "regir",
-     "inicio": 42.501,
-     "fin": 42.816
+     "inicio": 42.907,
+     "fin": 43.223
     },
     {
      "texto": "el",
-     "inicio": 42.827,
-     "fin": 42.925
+     "inicio": 43.233,
+     "fin": 43.331
     },
     {
      "texto": "primero",
-     "inicio": 42.935,
-     "fin": 43.283
+     "inicio": 43.342,
+     "fin": 43.69
     },
     {
      "texto": "de",
-     "inicio": 43.294,
-     "fin": 43.392
+     "inicio": 43.701,
+     "fin": 43.799
     },
     {
      "texto": "enero",
-     "inicio": 43.403,
-     "fin": 43.759
+     "inicio": 43.81,
+     "fin": 44.166
     }
    ]
   },
   {
    "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
-   "inicio": 43.879,
-   "fin": 49.476,
+   "inicio": 44.286,
+   "fin": 49.882,
    "palabras": [
     {
      "texto": "Soy",
-     "inicio": 43.879,
-     "fin": 44.07
+     "inicio": 44.286,
+     "fin": 44.477
     },
     {
      "texto": "Curioso",
-     "inicio": 44.081,
-     "fin": 44.505
+     "inicio": 44.487,
+     "fin": 44.911
     },
     {
      "texto": "Natural",
-     "inicio": 44.516,
-     "fin": 44.972
+     "inicio": 44.922,
+     "fin": 45.379
     },
     {
      "texto": "Y",
-     "inicio": 45.716,
-     "fin": 45.846
+     "inicio": 46.122,
+     "fin": 46.253
     },
     {
      "texto": "tú",
-     "inicio": 45.857,
-     "fin": 46.085
+     "inicio": 46.264,
+     "fin": 46.492
     },
     {
      "texto": "qué",
-     "inicio": 46.335,
-     "fin": 46.444
+     "inicio": 46.742,
+     "fin": 46.851
     },
     {
      "texto": "tan",
-     "inicio": 46.455,
-     "fin": 46.596
+     "inicio": 46.861,
+     "fin": 47.003
     },
     {
      "texto": "curioso",
-     "inicio": 46.607,
-     "fin": 47.053
+     "inicio": 47.014,
+     "fin": 47.459
     },
     {
      "texto": "eres",
-     "inicio": 47.063,
-     "fin": 47.455
+     "inicio": 47.47,
+     "fin": 47.861
     },
     {
      "texto": "Te",
-     "inicio": 48.205,
-     "fin": 48.303
+     "inicio": 48.611,
+     "fin": 48.709
     },
     {
      "texto": "leo",
-     "inicio": 48.313,
-     "fin": 48.531
+     "inicio": 48.72,
+     "fin": 48.937
     },
     {
      "texto": "en",
-     "inicio": 48.542,
-     "fin": 48.596
+     "inicio": 48.948,
+     "fin": 49.003
     },
     {
      "texto": "los",
-     "inicio": 48.607,
-     "fin": 48.716
+     "inicio": 49.014,
+     "fin": 49.122
     },
     {
      "texto": "comentarios",
-     "inicio": 48.726,
-     "fin": 49.444
+     "inicio": 49.133,
+     "fin": 49.851
     }
    ]
   }
  ],
- "duracion": 50.676
+ "duracion": 51.082
 }
