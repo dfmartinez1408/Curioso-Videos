@@ -1,0 +1,865 @@
+{
+ "lineas": [
+  {
+   "texto": "Ya es oficial: el salario mínimo de dos mil veintisiete sube diez coma uno por ciento. Te explico cuánto queda.",
+   "inicio": 0.0,
+   "fin": 6.398,
+   "palabras": [
+    {
+     "texto": "Ya",
+     "inicio": 0.0,
+     "fin": 0.139
+    },
+    {
+     "texto": "es",
+     "inicio": 0.15,
+     "fin": 0.27
+    },
+    {
+     "texto": "oficial",
+     "inicio": 0.28,
+     "fin": 0.704
+    },
+    {
+     "texto": "el",
+     "inicio": 0.998,
+     "fin": 1.096
+    },
+    {
+     "texto": "salario",
+     "inicio": 1.106,
+     "fin": 1.487
+    },
+    {
+     "texto": "mínimo",
+     "inicio": 1.498,
+     "fin": 1.857
+    },
+    {
+     "texto": "de",
+     "inicio": 1.867,
+     "fin": 1.943
+    },
+    {
+     "texto": "dos",
+     "inicio": 1.954,
+     "fin": 2.139
+    },
+    {
+     "texto": "mil",
+     "inicio": 2.15,
+     "fin": 2.291
+    },
+    {
+     "texto": "veintisiete",
+     "inicio": 2.302,
+     "fin": 2.867
+    },
+    {
+     "texto": "sube",
+     "inicio": 2.878,
+     "fin": 3.128
+    },
+    {
+     "texto": "diez",
+     "inicio": 3.139,
+     "fin": 3.4
+    },
+    {
+     "texto": "coma",
+     "inicio": 3.411,
+     "fin": 3.65
+    },
+    {
+     "texto": "uno",
+     "inicio": 3.661,
+     "fin": 3.9
+    },
+    {
+     "texto": "por",
+     "inicio": 3.911,
+     "fin": 4.063
+    },
+    {
+     "texto": "ciento",
+     "inicio": 4.074,
+     "fin": 4.465
+    },
+    {
+     "texto": "Te",
+     "inicio": 5.209,
+     "fin": 5.307
+    },
+    {
+     "texto": "explico",
+     "inicio": 5.317,
+     "fin": 5.774
+    },
+    {
+     "texto": "cuánto",
+     "inicio": 5.785,
+     "fin": 6.067
+    },
+    {
+     "texto": "queda",
+     "inicio": 6.078,
+     "fin": 6.398
+    }
+   ]
+  },
+  {
+   "texto": "Queda en un millón novecientos veintisiete mil setecientos cuarenta y seis pesos.",
+   "inicio": 6.518,
+   "fin": 10.117,
+   "palabras": [
+    {
+     "texto": "Queda",
+     "inicio": 6.518,
+     "fin": 6.655
+    },
+    {
+     "texto": "en",
+     "inicio": 6.666,
+     "fin": 6.742
+    },
+    {
+     "texto": "un",
+     "inicio": 6.753,
+     "fin": 6.85
+    },
+    {
+     "texto": "millón",
+     "inicio": 6.861,
+     "fin": 7.122
+    },
+    {
+     "texto": "novecientos",
+     "inicio": 7.133,
+     "fin": 7.687
+    },
+    {
+     "texto": "veintisiete",
+     "inicio": 7.698,
+     "fin": 8.187
+    },
+    {
+     "texto": "mil",
+     "inicio": 8.198,
+     "fin": 8.372
+    },
+    {
+     "texto": "setecientos",
+     "inicio": 8.383,
+     "fin": 9.003
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 9.013,
+     "fin": 9.329
+    },
+    {
+     "texto": "y",
+     "inicio": 9.34,
+     "fin": 9.383
+    },
+    {
+     "texto": "seis",
+     "inicio": 9.394,
+     "fin": 9.666
+    },
+    {
+     "texto": "pesos",
+     "inicio": 9.676,
+     "fin": 10.117
+    }
+   ]
+  },
+  {
+   "texto": "Son ciento setenta y seis mil ochocientos cuarenta y un pesos más al mes.",
+   "inicio": 10.237,
+   "fin": 13.73,
+   "palabras": [
+    {
+     "texto": "Son",
+     "inicio": 10.237,
+     "fin": 10.416
+    },
+    {
+     "texto": "ciento",
+     "inicio": 10.427,
+     "fin": 10.721
+    },
+    {
+     "texto": "setenta",
+     "inicio": 10.732,
+     "fin": 11.09
+    },
+    {
+     "texto": "y",
+     "inicio": 11.101,
+     "fin": 11.145
+    },
+    {
+     "texto": "seis",
+     "inicio": 11.155,
+     "fin": 11.405
+    },
+    {
+     "texto": "mil",
+     "inicio": 11.416,
+     "fin": 11.558
+    },
+    {
+     "texto": "ochocientos",
+     "inicio": 11.569,
+     "fin": 12.123
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 12.134,
+     "fin": 12.449
+    },
+    {
+     "texto": "y",
+     "inicio": 12.46,
+     "fin": 12.525
+    },
+    {
+     "texto": "un",
+     "inicio": 12.536,
+     "fin": 12.656
+    },
+    {
+     "texto": "pesos",
+     "inicio": 12.666,
+     "fin": 13.036
+    },
+    {
+     "texto": "más",
+     "inicio": 13.047,
+     "fin": 13.264
+    },
+    {
+     "texto": "al",
+     "inicio": 13.275,
+     "fin": 13.373
+    },
+    {
+     "texto": "mes",
+     "inicio": 13.384,
+     "fin": 13.73
+    }
+   ]
+  },
+  {
+   "texto": "Y el auxilio de transporte sube todavía más: dieciocho por ciento, hasta doscientos noventa y cuatro mil doscientos cincuenta y cuatro pesos.",
+   "inicio": 13.85,
+   "fin": 20.78,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 13.85,
+     "fin": 13.937
+    },
+    {
+     "texto": "el",
+     "inicio": 13.948,
+     "fin": 14.045
+    },
+    {
+     "texto": "auxilio",
+     "inicio": 14.056,
+     "fin": 14.48
+    },
+    {
+     "texto": "de",
+     "inicio": 14.491,
+     "fin": 14.589
+    },
+    {
+     "texto": "transporte",
+     "inicio": 14.6,
+     "fin": 15.121
+    },
+    {
+     "texto": "sube",
+     "inicio": 15.132,
+     "fin": 15.404
+    },
+    {
+     "texto": "todavía",
+     "inicio": 15.415,
+     "fin": 15.85
+    },
+    {
+     "texto": "más",
+     "inicio": 15.861,
+     "fin": 16.143
+    },
+    {
+     "texto": "dieciocho",
+     "inicio": 16.371,
+     "fin": 16.828
+    },
+    {
+     "texto": "por",
+     "inicio": 16.839,
+     "fin": 16.98
+    },
+    {
+     "texto": "ciento",
+     "inicio": 16.991,
+     "fin": 17.371
+    },
+    {
+     "texto": "hasta",
+     "inicio": 17.589,
+     "fin": 17.828
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 17.839,
+     "fin": 18.328
+    },
+    {
+     "texto": "noventa",
+     "inicio": 18.339,
+     "fin": 18.621
+    },
+    {
+     "texto": "y",
+     "inicio": 18.632,
+     "fin": 18.676
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 18.687,
+     "fin": 18.948
+    },
+    {
+     "texto": "mil",
+     "inicio": 18.958,
+     "fin": 19.121
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 19.132,
+     "fin": 19.589
+    },
+    {
+     "texto": "cincuenta",
+     "inicio": 19.6,
+     "fin": 19.969
+    },
+    {
+     "texto": "y",
+     "inicio": 19.98,
+     "fin": 20.024
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 20.034,
+     "fin": 20.328
+    },
+    {
+     "texto": "pesos",
+     "inicio": 20.339,
+     "fin": 20.78
+    }
+   ]
+  },
+  {
+   "texto": "Sumando los dos, quien gana el mínimo recibirá unos dos millones doscientos veintidós mil pesos al mes.",
+   "inicio": 20.9,
+   "fin": 25.991,
+   "palabras": [
+    {
+     "texto": "Sumando",
+     "inicio": 20.9,
+     "fin": 21.282
+    },
+    {
+     "texto": "los",
+     "inicio": 21.293,
+     "fin": 21.434
+    },
+    {
+     "texto": "dos",
+     "inicio": 21.445,
+     "fin": 21.695
+    },
+    {
+     "texto": "quien",
+     "inicio": 21.902,
+     "fin": 22.097
+    },
+    {
+     "texto": "gana",
+     "inicio": 22.108,
+     "fin": 22.315
+    },
+    {
+     "texto": "el",
+     "inicio": 22.326,
+     "fin": 22.402
+    },
+    {
+     "texto": "mínimo",
+     "inicio": 22.413,
+     "fin": 22.771
+    },
+    {
+     "texto": "recibirá",
+     "inicio": 22.782,
+     "fin": 23.195
+    },
+    {
+     "texto": "unos",
+     "inicio": 23.206,
+     "fin": 23.456
+    },
+    {
+     "texto": "dos",
+     "inicio": 23.467,
+     "fin": 23.641
+    },
+    {
+     "texto": "millones",
+     "inicio": 23.652,
+     "fin": 24.021
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 24.032,
+     "fin": 24.489
+    },
+    {
+     "texto": "veintidós",
+     "inicio": 24.5,
+     "fin": 24.945
+    },
+    {
+     "texto": "mil",
+     "inicio": 24.956,
+     "fin": 25.119
+    },
+    {
+     "texto": "pesos",
+     "inicio": 25.13,
+     "fin": 25.489
+    },
+    {
+     "texto": "al",
+     "inicio": 25.5,
+     "fin": 25.597
+    },
+    {
+     "texto": "mes",
+     "inicio": 25.608,
+     "fin": 25.978
+    }
+   ]
+  },
+  {
+   "texto": "Lo curioso: es la primera vez en tres años que Gobierno, empresarios y sindicatos se ponen de acuerdo.",
+   "inicio": 26.111,
+   "fin": 31.28,
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 26.111,
+     "fin": 26.198
+    },
+    {
+     "texto": "curioso",
+     "inicio": 26.209,
+     "fin": 26.666
+    },
+    {
+     "texto": "es",
+     "inicio": 26.927,
+     "fin": 27.079
+    },
+    {
+     "texto": "la",
+     "inicio": 27.09,
+     "fin": 27.166
+    },
+    {
+     "texto": "primera",
+     "inicio": 27.177,
+     "fin": 27.492
+    },
+    {
+     "texto": "vez",
+     "inicio": 27.503,
+     "fin": 27.698
+    },
+    {
+     "texto": "en",
+     "inicio": 27.709,
+     "fin": 27.84
+    },
+    {
+     "texto": "tres",
+     "inicio": 27.851,
+     "fin": 28.09
+    },
+    {
+     "texto": "años",
+     "inicio": 28.101,
+     "fin": 28.361
+    },
+    {
+     "texto": "que",
+     "inicio": 28.372,
+     "fin": 28.459
+    },
+    {
+     "texto": "Gobierno",
+     "inicio": 28.47,
+     "fin": 28.927
+    },
+    {
+     "texto": "empresarios",
+     "inicio": 29.122,
+     "fin": 29.742
+    },
+    {
+     "texto": "y",
+     "inicio": 29.753,
+     "fin": 29.796
+    },
+    {
+     "texto": "sindicatos",
+     "inicio": 29.807,
+     "fin": 30.361
+    },
+    {
+     "texto": "se",
+     "inicio": 30.372,
+     "fin": 30.47
+    },
+    {
+     "texto": "ponen",
+     "inicio": 30.481,
+     "fin": 30.785
+    },
+    {
+     "texto": "de",
+     "inicio": 30.796,
+     "fin": 30.851
+    },
+    {
+     "texto": "acuerdo",
+     "inicio": 30.861,
+     "fin": 31.28
+    }
+   ]
+  },
+  {
+   "texto": "Los empresarios pedían seis coma setenta y siete por ciento, y los sindicatos, dieciséis.",
+   "inicio": 31.4,
+   "fin": 36.206,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 31.4,
+     "fin": 31.531
+    },
+    {
+     "texto": "empresarios",
+     "inicio": 31.542,
+     "fin": 32.107
+    },
+    {
+     "texto": "pedían",
+     "inicio": 32.118,
+     "fin": 32.455
+    },
+    {
+     "texto": "seis",
+     "inicio": 32.466,
+     "fin": 32.737
+    },
+    {
+     "texto": "coma",
+     "inicio": 32.748,
+     "fin": 32.976
+    },
+    {
+     "texto": "setenta",
+     "inicio": 32.987,
+     "fin": 33.357
+    },
+    {
+     "texto": "y",
+     "inicio": 33.368,
+     "fin": 33.411
+    },
+    {
+     "texto": "siete",
+     "inicio": 33.422,
+     "fin": 33.716
+    },
+    {
+     "texto": "por",
+     "inicio": 33.726,
+     "fin": 33.879
+    },
+    {
+     "texto": "ciento",
+     "inicio": 33.889,
+     "fin": 34.27
+    },
+    {
+     "texto": "y",
+     "inicio": 34.487,
+     "fin": 34.563
+    },
+    {
+     "texto": "los",
+     "inicio": 34.574,
+     "fin": 34.694
+    },
+    {
+     "texto": "sindicatos",
+     "inicio": 34.705,
+     "fin": 35.302
+    },
+    {
+     "texto": "dieciséis",
+     "inicio": 35.509,
+     "fin": 36.161
+    }
+   ]
+  },
+  {
+   "texto": "El año pasado no hubo acuerdo, y el aumento fue por decreto: veintitrés coma siete por ciento.",
+   "inicio": 36.326,
+   "fin": 41.224,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 36.326,
+     "fin": 36.424
+    },
+    {
+     "texto": "año",
+     "inicio": 36.435,
+     "fin": 36.62
+    },
+    {
+     "texto": "pasado",
+     "inicio": 36.631,
+     "fin": 36.99
+    },
+    {
+     "texto": "no",
+     "inicio": 37.001,
+     "fin": 37.164
+    },
+    {
+     "texto": "hubo",
+     "inicio": 37.174,
+     "fin": 37.348
+    },
+    {
+     "texto": "acuerdo",
+     "inicio": 37.359,
+     "fin": 37.772
+    },
+    {
+     "texto": "y",
+     "inicio": 38.001,
+     "fin": 38.087
+    },
+    {
+     "texto": "el",
+     "inicio": 38.098,
+     "fin": 38.196
+    },
+    {
+     "texto": "aumento",
+     "inicio": 38.207,
+     "fin": 38.598
+    },
+    {
+     "texto": "fue",
+     "inicio": 38.609,
+     "fin": 38.761
+    },
+    {
+     "texto": "por",
+     "inicio": 38.772,
+     "fin": 38.924
+    },
+    {
+     "texto": "decreto",
+     "inicio": 38.935,
+     "fin": 39.348
+    },
+    {
+     "texto": "veintitrés",
+     "inicio": 39.587,
+     "fin": 40.098
+    },
+    {
+     "texto": "coma",
+     "inicio": 40.109,
+     "fin": 40.327
+    },
+    {
+     "texto": "siete",
+     "inicio": 40.337,
+     "fin": 40.653
+    },
+    {
+     "texto": "por",
+     "inicio": 40.664,
+     "fin": 40.816
+    },
+    {
+     "texto": "ciento",
+     "inicio": 40.827,
+     "fin": 41.218
+    }
+   ]
+  },
+  {
+   "texto": "El nuevo salario empieza a regir el primero de enero.",
+   "inicio": 41.344,
+   "fin": 43.759,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 41.344,
+     "fin": 41.435
+    },
+    {
+     "texto": "nuevo",
+     "inicio": 41.446,
+     "fin": 41.664
+    },
+    {
+     "texto": "salario",
+     "inicio": 41.675,
+     "fin": 42.044
+    },
+    {
+     "texto": "empieza",
+     "inicio": 42.055,
+     "fin": 42.446
+    },
+    {
+     "texto": "a",
+     "inicio": 42.457,
+     "fin": 42.49
+    },
+    {
+     "texto": "regir",
+     "inicio": 42.501,
+     "fin": 42.816
+    },
+    {
+     "texto": "el",
+     "inicio": 42.827,
+     "fin": 42.925
+    },
+    {
+     "texto": "primero",
+     "inicio": 42.935,
+     "fin": 43.283
+    },
+    {
+     "texto": "de",
+     "inicio": 43.294,
+     "fin": 43.392
+    },
+    {
+     "texto": "enero",
+     "inicio": 43.403,
+     "fin": 43.759
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 43.879,
+   "fin": 49.476,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 43.879,
+     "fin": 44.07
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 44.081,
+     "fin": 44.505
+    },
+    {
+     "texto": "Natural",
+     "inicio": 44.516,
+     "fin": 44.972
+    },
+    {
+     "texto": "Y",
+     "inicio": 45.716,
+     "fin": 45.846
+    },
+    {
+     "texto": "tú",
+     "inicio": 45.857,
+     "fin": 46.085
+    },
+    {
+     "texto": "qué",
+     "inicio": 46.335,
+     "fin": 46.444
+    },
+    {
+     "texto": "tan",
+     "inicio": 46.455,
+     "fin": 46.596
+    },
+    {
+     "texto": "curioso",
+     "inicio": 46.607,
+     "fin": 47.053
+    },
+    {
+     "texto": "eres",
+     "inicio": 47.063,
+     "fin": 47.455
+    },
+    {
+     "texto": "Te",
+     "inicio": 48.205,
+     "fin": 48.303
+    },
+    {
+     "texto": "leo",
+     "inicio": 48.313,
+     "fin": 48.531
+    },
+    {
+     "texto": "en",
+     "inicio": 48.542,
+     "fin": 48.596
+    },
+    {
+     "texto": "los",
+     "inicio": 48.607,
+     "fin": 48.716
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 48.726,
+     "fin": 49.444
+    }
+   ]
+  }
+ ],
+ "duracion": 50.676
+}

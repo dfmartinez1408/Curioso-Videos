@@ -6,6 +6,7 @@ import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
 import { Leticia, meta as metaLeticia } from "./videos/Leticia";
 import { Natilla, meta as metaNatilla } from "./videos/Natilla";
 import { Relaciones, meta as metaRelaciones } from "./videos/Relaciones";
+import { Salario2027, meta as metaSalario2027 } from "./videos/Salario2027";
 
 /** Lee tiempos.json y boca.json de la carpeta del video y fija la duración. */
 const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -22,6 +23,7 @@ const videos = [
   { id: "Leticia", carpeta: "leticia", Escenas: Leticia, meta: metaLeticia },
   { id: "Natilla", carpeta: "natilla", Escenas: Natilla, meta: metaNatilla },
   { id: "Relaciones", carpeta: "relaciones", Escenas: Relaciones, meta: metaRelaciones },
+  { id: "Salario2027", carpeta: "salario2027", Escenas: Salario2027, meta: metaSalario2027 },
 ];
 
 export const RemotionRoot: React.FC = () => (

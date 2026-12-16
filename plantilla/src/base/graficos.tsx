@@ -484,3 +484,102 @@ export const Pasaporte: React.FC<Ico> = ({ s = 160, c = "#7a1f3d" }) => (
       <text x="71" y="77" textAnchor="middle" fontSize="12" fontWeight="900" fill={C.verde} fontFamily="Inter">VISA</text></g>
   </svg>
 );
+
+// ---------- Economía ----------
+
+/** Formato colombiano: miles con punto y decimales con coma. */
+export const cifra = (v: number, dec = 0) => {
+  const [e, d] = v.toFixed(dec).split(".");
+  return e.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (d ? "," + d : "");
+};
+
+/** Cifra grande que cuenta de `desde` a `hasta` (con decimales, prefijo y sufijo). */
+export const Cifra: React.FC<{
+  hasta: number; desde?: number; at: number; dur?: number; dec?: number; prefijo?: string; sufijo?: string; color?: string; tam?: number;
+}> = ({ hasta, desde = 0, at, dur = 36, dec = 0, prefijo = "", sufijo = "", color = C.oro, tam = 200 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const v = interpolate(f, [at, at + dur], [desde, hasta], { ...clamp, easing: suave });
+  const s = salta(f, at, fps, 12);
+  const brillo = interpolate(f, [at + dur - 4, at + dur + 6, at + dur + 20], [0, 1, 0.35], clamp);
+  return (
+    <div style={{ fontFamily: bebas, fontSize: tam, lineHeight: 1, color, scale: `${s}`, opacity: Math.min(1, s * 2), whiteSpace: "nowrap",
+      fontVariantNumeric: "tabular-nums", textShadow: `0 10px 40px ${color}${Math.round(0x40 + brillo * 0x60).toString(16)}` }}>
+      {prefijo}{cifra(v, dec)}{sufijo}
+    </div>
+  );
+};
+
+/** Gráfica de barras verticales que crecen una a una, con valor encima y etiqueta debajo. */
+export const Barras: React.FC<{
+  barras: { etiqueta: string; sub?: string; valor: number; texto: string; color: string; at: number }[];
+  max: number; alto?: number; ancho?: number; nota?: string; notaAt?: number;
+}> = ({ barras, max, alto = 560, ancho = 210, nota, notaAt = 0 }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
+      <div style={{ display: "flex", alignItems: "flex-end", gap: 46, height: alto + 110, borderBottom: "6px solid #ffffff55", padding: "0 30px" }}>
+        {barras.map((b, i) => {
+          const k = interpolate(f, [b.at, b.at + 22], [0, 1], { ...clamp, easing: suave });
+          const s = salta(f, b.at + 10, fps, 12);
+          const h = (b.valor / max) * alto * k;
+          return (
+            <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", width: ancho }}>
+              <div style={{ fontFamily: bebas, fontSize: 96, lineHeight: 1, color: b.color, scale: `${s}`, opacity: Math.min(1, s * 2),
+                marginBottom: 10, textShadow: `0 0 30px ${b.color}66`, whiteSpace: "nowrap" }}>{b.texto}</div>
+              <div style={{ width: ancho, height: h, borderRadius: "18px 18px 0 0", position: "relative", overflow: "hidden",
+                background: `linear-gradient(180deg, ${b.color}, ${b.color}aa)`, boxShadow: `0 0 40px ${b.color}55` }}>
+                <div style={{ position: "absolute", inset: 0, background: "linear-gradient(90deg, rgba(255,255,255,.25), transparent 40%)" }} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <div style={{ display: "flex", gap: 46, padding: "0 30px", marginTop: 16 }}>
+        {barras.map((b, i) => (
+          <div key={i} style={{ width: ancho, textAlign: "center", opacity: entra(f, b.at) }}>
+            <div style={{ fontFamily: inter, fontWeight: 900, fontSize: 34, color: "#fff", letterSpacing: 1 }}>{b.etiqueta}</div>
+            {b.sub && <div style={{ fontFamily: inter, fontWeight: 700, fontSize: 26, color: C.gris }}>{b.sub}</div>}
+          </div>
+        ))}
+      </div>
+      {nota && <div style={{ marginTop: 20, fontFamily: inter, fontWeight: 700, fontSize: 30, color: C.gris, opacity: entra(f, notaAt) }}>{nota}</div>}
+    </div>
+  );
+};
+
+/** Billete de pesos. */
+export const Billete: React.FC<Ico & { giro?: number }> = ({ s = 240, c = "#3ecf8e", giro = 0 }) => (
+  <svg width={s} height={s * 0.6} viewBox="0 0 100 60" style={{ rotate: `${giro}deg`, overflow: "visible" }}>
+    <rect x="3" y="3" width="94" height="54" rx="6" fill={c} {...sw} />
+    <rect x="11" y="11" width="78" height="38" rx="4" fill="none" stroke={T} strokeWidth="2.5" strokeOpacity={0.5} />
+    <circle cx="50" cy="30" r="13" fill="#bff5da" {...sw} strokeWidth={3.5} />
+    <text x="50" y="37" textAnchor="middle" fontSize="20" fontWeight="900" fill={T} fontFamily="Inter">$</text>
+    <circle cx="20" cy="30" r="3.5" fill={T} opacity={0.5} /><circle cx="80" cy="30" r="3.5" fill={T} opacity={0.5} />
+  </svg>
+);
+
+/** Bus urbano (auxilio de transporte). */
+export const Bus: React.FC<Ico & { f?: number }> = ({ s = 240, c = C.oro, f = 0 }) => (
+  <svg width={s} height={s * 0.75} viewBox="0 0 120 90">
+    <rect x="8" y="10" width="104" height="58" rx="12" fill={c} {...sw} />
+    {[16, 40, 64].map((x) => <rect key={x} x={x} y="20" width="20" height="20" rx="3" fill="#bfe7ff" {...sw} strokeWidth={4} />)}
+    <rect x="88" y="20" width="16" height="38" rx="3" fill="#bfe7ff" {...sw} strokeWidth={4} />
+    <path d="M8 48 H86" stroke={T} strokeWidth="4" />
+    {[30, 90].map((x) => (
+      <g key={x} transform={`translate(${x} 70) rotate(${f * 12})`}>
+        <circle r="11" fill="#3a3550" {...sw} /><path d="M-6 0 H6 M0 -6 V6" stroke="#9aa6c8" strokeWidth="3" />
+      </g>
+    ))}
+  </svg>
+);
+
+/** Hoja de calendario con mes y día. */
+export const Calendario: React.FC<{ mes: string; dia: string; s?: number }> = ({ mes, dia, s = 300 }) => (
+  <div style={{ width: s, borderRadius: s * 0.1, overflow: "hidden", border: `6px solid ${T}`, boxShadow: "0 24px 60px rgba(0,0,0,.55)", background: "#fff" }}>
+    <div style={{ background: C.rojo, color: "#fff", fontFamily: bebas, fontSize: s * 0.2, textAlign: "center", padding: "6px 0", letterSpacing: 4,
+      borderBottom: `6px solid ${T}` }}>{mes}</div>
+    <div style={{ fontFamily: bebas, fontSize: s * 0.56, lineHeight: 1.1, color: T, textAlign: "center" }}>{dia}</div>
+  </div>
+);
