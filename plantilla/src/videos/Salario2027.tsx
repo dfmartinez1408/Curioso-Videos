@@ -1,11 +1,12 @@
 import { interpolate, useCurrentFrame } from "remotion";
 import { Centro, Linea } from "../base/VideoCN";
+import { Sfxs } from "../base/Sfx";
 import { Barras, Billete, Bolsa, Bus, Calendario, Cifra, Columnas, Maleta, Marca, Persona, Rotulo, Sello, cifra } from "../base/graficos";
 import { C, FPS, bebas, clamp, entra, inter, salta, suave } from "../base/estilo";
 import { enLinea, type Tiempos } from "../base/tipos";
 import { Cierre, type WF } from "./Catatumbo";
 
-export const meta = { tag: "Noticia explicada", titulo: "SALARIO MÍNIMO 2027", subtitulo: "Ya es oficial: +10,1 %", tema: "sabias" as const };
+export const meta = { tag: "Noticia explicada", titulo: "SALARIO MÍNIMO 2027", subtitulo: "Ya es oficial: +10,1 %", tema: "sabias" as const, musica: true };
 
 const S26 = 1750905, S27 = 1927746, AUX = 294254;
 
@@ -67,6 +68,7 @@ const Gancho: React.FC<WF> = ({ w }) => {
       </div>
       <Cifra hasta={10.1} dec={1} prefijo="+" sufijo=" %" at={sube} dur={26} color={C.verde} tam={250} />
       <Rotulo at={w("oficial")} tam={44} color={C.oro}>SALARIO MÍNIMO 2027 · YA ES OFICIAL</Rotulo>
+      <Sfxs cues={[[50, "pop"], [sube - 18, "subida"], [sube + 24, "ding"]]} />
     </Centro>
   );
 };
@@ -76,6 +78,7 @@ const Queda: React.FC<WF> = ({ w }) => {
   return (
     <>
       <Lluvia desde={w("millón")} />
+      <Sfxs cues={[[w("millón") - 16, "subida"], [w("millón"), "pop"], [w("millón") + 5, "pop"], [w("millón") + 10, "pop"], [w("millón") + 48, "ding"]]} />
       <Centro gap={26}>
         <div style={{ fontFamily: inter, fontWeight: 800, fontSize: 40, letterSpacing: 3, color: C.gris, opacity: entra(f, 2) }}>SALARIO MÍNIMO MENSUAL 2027</div>
         <Cifra hasta={S27} desde={S26} prefijo="$" at={w("millón")} dur={50} color={C.verde} tam={210} />
@@ -104,6 +107,7 @@ const Aumento: React.FC<WF> = ({ w }) => {
   };
   return (
     <Centro gap={28}>
+      <Sfxs cues={[[4, "pop"], [12, "pop"], [w("ciento") + 38, "ding"]]} />
       <Cifra hasta={S27 - S26} prefijo="+$" at={w("ciento")} dur={40} color={C.verde} tam={200} />
       <Rotulo at={w("más")} tam={44} color={C.oro}>MÁS AL MES</Rotulo>
       <div style={{ display: "flex", flexDirection: "column", gap: 18, marginTop: 20 }}>
@@ -126,7 +130,8 @@ const Transporte: React.FC<WF> = ({ w }) => {
           boxShadow: `0 0 40px ${C.rojo}88` }}>+18 %</div>
       </div>
       <Rotulo at={w("auxilio")} tam={42} color={C.gris}>AUXILIO DE TRANSPORTE 2027</Rotulo>
-      <Cifra hasta={AUX} prefijo="$" at={w("doscientos")} dur={50} color={C.oro} tam={200} />
+      <Cifra hasta={AUX} prefijo="$" at={w("hasta")} dur={Math.max(30, w("cuatro", 1) - w("hasta"))} color={C.oro} tam={200} />
+      <Sfxs cues={[[w("dieciocho"), "golpe"], [w("cuatro", 1), "ding"]]} />
       <Rotulo at={w("todavía")} tam={40} color={C.oro}>SUBE MÁS QUE EL SALARIO</Rotulo>
     </Centro>
   );
@@ -150,6 +155,7 @@ const Suma: React.FC<WF> = ({ w }) => {
   const tot = w("millones");
   return (
     <Centro gap={14}>
+      <Sfxs cues={[[w("Sumando"), "pop"], [w("Sumando") + 8, "pop"], [tot - 14, "subida"], [tot + 38, "ding"]]} />
       {fila(`$${cifra(S27)}`, "SALARIO MÍNIMO", "#fff", w("Sumando"))}
       {fila(`$${cifra(AUX)}`, "AUXILIO DE TRANSPORTE", "#fff", w("Sumando") + 8, "+")}
       <div style={{ width: 760, height: 6, background: C.oro, borderRadius: 3, scale: `${entra(f, tot - 6)} 1` }} />
@@ -193,6 +199,7 @@ const Acuerdo: React.FC<WF> = ({ w }) => {
       <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
         <Marca si at={ok} s={110} />
         <Sello at={ok + 4} texto="HUBO ACUERDO" color={C.verde} giro={-4} />
+        <Sfxs cues={[[w("Gobierno"), "pop"], [w("empresarios"), "pop"], [w("mayoría"), "pop"], [ok, "ding", 0.8], [ok + 4, "golpe"]]} />
       </div>
     </Centro>
   );
@@ -203,7 +210,8 @@ const Pedidos: React.FC<WF> = ({ w }) => {
   return (
     <Centro gap={20}>
       <div style={{ fontFamily: bebas, fontSize: 90, color: "#fff", opacity: entra(f, 2) }}>¿CUÁNTO PEDÍA <span style={{ color: C.oro }}>CADA LADO</span>?</div>
-      <Barras max={16} alto={400}
+      <Sfxs cues={[[w("seis") + 10, "pop"], [w("seis") + 32, "pop"], [w("dieciséis") + 10, "pop"]]} />
+      <Barras max={16} alto={400} guias
         barras={[
           { etiqueta: "EMPRESARIOS", sub: "pedían", valor: 6.77, texto: "6,77 %", color: "#5b8cff", at: w("seis") },
           { etiqueta: "ACUERDO", sub: "quedó", valor: 10.1, texto: "10,1 %", color: C.verde, at: w("seis") + 22 },
@@ -219,7 +227,8 @@ const Decreto: React.FC<WF> = ({ w }) => {
     <Centro gap={20}>
       <div style={{ fontFamily: bebas, fontSize: 90, color: "#fff", opacity: entra(f, 2) }}>AUMENTO <span style={{ color: C.oro }}>2026 VS. 2027</span></div>
       <div style={{ position: "relative" }}>
-        <Barras max={23} alto={400} ancho={260}
+        <Sfxs cues={[[w("hubo"), "golpe"], [w("decreto"), "golpe"], [w("veintitrés") + 6, "pop"], [w("veintitrés") + 32, "pop"]]} />
+        <Barras max={23} alto={400} ancho={260} guias
           barras={[
             { etiqueta: "2026", sub: "por decreto", valor: 23, texto: "23 %", color: C.naranja, at: w("veintitrés") - 4 },
             { etiqueta: "2027", sub: "por acuerdo", valor: 10.1, texto: "10,1 %", color: C.verde, at: w("veintitrés") + 22 },
@@ -238,13 +247,16 @@ const Decreto: React.FC<WF> = ({ w }) => {
 
 const Enero: React.FC<WF> = ({ w }) => {
   const f = useCurrentFrame();
-  const voltea = interpolate(f, [w("primero") - 4, w("primero") + 10], [90, 0], { ...clamp, easing: suave });
+  const p = w("regir");
+  const sale = interpolate(f, [p - 10, p], [0, -90], { ...clamp, easing: suave });
+  const entraHoja = interpolate(f, [p, p + 12], [90, 0], { ...clamp, easing: suave });
   return (
     <Centro gap={30}>
-      <div style={{ perspective: 1200 }}>
-        <div style={{ rotate: `x ${voltea}deg`, transformOrigin: "top center", opacity: f > w("primero") - 4 ? 1 : 0 }}>
-          <Calendario mes="ENERO 2027" dia="1" s={380} />
-        </div>
+      <Sfxs cues={[[p - 8, "whoosh", 0.7], [p + 4, "pop"], [p + 10, "ding"]]} />
+      <div style={{ perspective: 1400, height: 420, display: "flex", alignItems: "center", scale: `${salta(f, 2, FPS, 12)}` }}>
+        {f < p
+          ? <div style={{ rotate: `x ${sale}deg`, transformOrigin: "center bottom" }}><Calendario mes="DICIEMBRE" dia="31" s={380} /></div>
+          : <div style={{ rotate: `x ${entraHoja}deg`, transformOrigin: "center top" }}><Calendario mes="ENERO 2027" dia="1" s={380} /></div>}
       </div>
       <div style={{ fontFamily: bebas, fontSize: 110, color: "#fff", opacity: entra(f, 4) }}>EMPIEZA A <span style={{ color: C.verde }}>REGIR</span></div>
     </Centro>

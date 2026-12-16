@@ -502,10 +502,15 @@ export const Cifra: React.FC<{
   const v = interpolate(f, [at, at + dur], [desde, hasta], { ...clamp, easing: suave });
   const s = salta(f, at, fps, 12);
   const brillo = interpolate(f, [at + dur - 4, at + dur + 6, at + dur + 20], [0, 1, 0.35], clamp);
+  // destello que recorre la cifra cuando termina de contar
+  const barrido = interpolate(f, [at + dur - 6, at + dur + 18], [130, -30], clamp);
   return (
-    <div style={{ fontFamily: bebas, fontSize: tam, lineHeight: 1, color, scale: `${s}`, opacity: Math.min(1, s * 2), whiteSpace: "nowrap",
-      fontVariantNumeric: "tabular-nums", textShadow: `0 10px 40px ${color}${Math.round(0x40 + brillo * 0x60).toString(16)}` }}>
-      {prefijo}{cifra(v, dec)}{sufijo}
+    <div style={{ scale: `${s}`, opacity: Math.min(1, s * 2), filter: `drop-shadow(0 10px 36px ${color}${Math.round(0x40 + brillo * 0x70).toString(16)})` }}>
+      <div style={{ fontFamily: bebas, fontSize: tam, lineHeight: 1, whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums", color: "transparent",
+        backgroundImage: `linear-gradient(100deg, ${color} 0%, ${color} ${barrido - 12}%, #ffffff ${barrido}%, ${color} ${barrido + 12}%, ${color} 100%)`,
+        WebkitBackgroundClip: "text", backgroundClip: "text" }}>
+        {prefijo}{cifra(v, dec)}{sufijo}
+      </div>
     </div>
   );
 };
@@ -513,8 +518,8 @@ export const Cifra: React.FC<{
 /** Gráfica de barras verticales que crecen una a una, con valor encima y etiqueta debajo. */
 export const Barras: React.FC<{
   barras: { etiqueta: string; sub?: string; valor: number; texto: string; color: string; at: number }[];
-  max: number; alto?: number; ancho?: number; nota?: string; notaAt?: number;
-}> = ({ barras, max, alto = 560, ancho = 210, nota, notaAt = 0 }) => {
+  max: number; alto?: number; ancho?: number; nota?: string; notaAt?: number; guias?: boolean;
+}> = ({ barras, max, alto = 560, ancho = 210, nota, notaAt = 0, guias = false }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   return (
@@ -525,9 +530,11 @@ export const Barras: React.FC<{
           const s = salta(f, b.at + 10, fps, 12);
           const h = (b.valor / max) * alto * k;
           return (
-            <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", width: ancho }}>
+            <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "flex-end", width: ancho, height: "100%", position: "relative" }}>
               <div style={{ fontFamily: bebas, fontSize: 96, lineHeight: 1, color: b.color, scale: `${s}`, opacity: Math.min(1, s * 2),
                 marginBottom: 10, textShadow: `0 0 30px ${b.color}66`, whiteSpace: "nowrap" }}>{b.texto}</div>
+              {guias && <div style={{ position: "absolute", bottom: 0, width: ancho, height: (b.valor / max) * alto, borderRadius: "18px 18px 0 0",
+                border: "4px dashed #ffffff66", borderBottom: "none", background: "rgba(255,255,255,0.05)", opacity: entra(f, 4) * (1 - k) }} />}
               <div style={{ width: ancho, height: h, borderRadius: "18px 18px 0 0", position: "relative", overflow: "hidden",
                 background: `linear-gradient(180deg, ${b.color}, ${b.color}aa)`, boxShadow: `0 0 40px ${b.color}55` }}>
                 <div style={{ position: "absolute", inset: 0, background: "linear-gradient(90deg, rgba(255,255,255,.25), transparent 40%)" }} />

@@ -10,7 +10,7 @@ export const TEMAS: Record<string, Tema> = {
   tradicion: { fondo1: "#140a06", fondo2: "#3d1f12", lineas: "#ff8a3d" },
 };
 
-export const Fondo: React.FC<{ tema?: Tema }> = ({ tema = TEMAS.noticia }) => {
+export const Fondo: React.FC<{ tema?: Tema; particulas?: boolean }> = ({ tema = TEMAS.noticia, particulas = false }) => {
   const f = useCurrentFrame();
   const curvas = Array.from({ length: 14 }, (_, i) => {
     const r = 120 + i * 95;
@@ -27,6 +27,7 @@ export const Fondo: React.FC<{ tema?: Tema }> = ({ tema = TEMAS.noticia }) => {
       <svg width={1080} height={1920} style={{ position: "absolute" }}>
         <g style={{ translate: `0px ${interpolate(f, [0, 3000], [0, -200])}px` }}>{curvas}</g>
       </svg>
+      {particulas && <Particulas color={tema.lineas} />}
       <AbsoluteFill
         style={{
           background:
@@ -34,5 +35,23 @@ export const Fondo: React.FC<{ tema?: Tema }> = ({ tema = TEMAS.noticia }) => {
         }}
       />
     </AbsoluteFill>
+  );
+};
+
+/** Motas de luz desenfocadas que suben despacio (profundidad de campo). */
+const Particulas: React.FC<{ color: string }> = ({ color }) => {
+  const f = useCurrentFrame();
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute" }}>
+      <defs><filter id="bokeh"><feGaussianBlur stdDeviation="6" /></filter></defs>
+      {Array.from({ length: 26 }, (_, i) => {
+        const x = (i * 397) % 1080 + Math.sin(f / 60 + i) * 30;
+        const vel = 0.35 + (i % 5) * 0.15;
+        const y = 1980 - ((f * vel + i * 211) % 2100);
+        const r = 6 + (i % 4) * 5;
+        const a = 0.08 + 0.1 * (0.5 + 0.5 * Math.sin(f / 25 + i * 2));
+        return <circle key={i} cx={x} cy={y} r={r} fill={color} opacity={a} filter="url(#bokeh)" />;
+      })}
+    </svg>
   );
 };

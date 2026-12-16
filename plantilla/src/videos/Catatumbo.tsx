@@ -1,5 +1,6 @@
 import { interpolate, useCurrentFrame } from "remotion";
 import { Mapa } from "../base/Mapa";
+import { Sfxs } from "../base/Sfx";
 import { Centro, Linea } from "../base/VideoCN";
 import { Avion, Burbuja, Casa, Casco, Contador, Dron, Escudo, HojaCoca, Persona, Rejilla, Rotulo, Sello, Tarjeta } from "../base/graficos";
 import { C, FPS, bebas, clamp, entra, inter, salta, suave } from "../base/estilo";
@@ -263,6 +264,7 @@ export const Cierre: React.FC<WF> = ({ w }) => {
         <Burbuja s={110} />
         <div style={{ fontFamily: inter, fontWeight: 800, fontSize: 40, color: "#fff" }}>TE LEO EN LOS COMENTARIOS</div>
       </div>
+      <Sfxs cues={[[w("tú"), "pop"], [w("leo"), "pop"]]} />
     </>
   );
 };
