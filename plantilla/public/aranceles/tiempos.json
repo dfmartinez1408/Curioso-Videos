@@ -1,0 +1,968 @@
+{
+ "lineas": [
+  {
+   "texto": "Colombia y Estados Unidos firmaron un acuerdo para quitar aranceles. ¿Qué productos ganan, y qué da Colombia a cambio? Te lo explico.",
+   "inicio": 0.0,
+   "fin": 7.841,
+   "palabras": [
+    {
+     "texto": "Colombia",
+     "inicio": 0.0,
+     "fin": 0.368
+    },
+    {
+     "texto": "y",
+     "inicio": 0.379,
+     "fin": 0.466
+    },
+    {
+     "texto": "Estados",
+     "inicio": 0.477,
+     "fin": 0.857
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 0.868,
+     "fin": 1.205
+    },
+    {
+     "texto": "firmaron",
+     "inicio": 1.216,
+     "fin": 1.651
+    },
+    {
+     "texto": "un",
+     "inicio": 1.662,
+     "fin": 1.759
+    },
+    {
+     "texto": "acuerdo",
+     "inicio": 1.77,
+     "fin": 2.118
+    },
+    {
+     "texto": "para",
+     "inicio": 2.129,
+     "fin": 2.314
+    },
+    {
+     "texto": "quitar",
+     "inicio": 2.325,
+     "fin": 2.64
+    },
+    {
+     "texto": "aranceles",
+     "inicio": 2.651,
+     "fin": 3.314
+    },
+    {
+     "texto": "Qué",
+     "inicio": 4.057,
+     "fin": 4.177
+    },
+    {
+     "texto": "productos",
+     "inicio": 4.188,
+     "fin": 4.612
+    },
+    {
+     "texto": "ganan",
+     "inicio": 4.622,
+     "fin": 4.938
+    },
+    {
+     "texto": "y",
+     "inicio": 5.177,
+     "fin": 5.242
+    },
+    {
+     "texto": "qué",
+     "inicio": 5.253,
+     "fin": 5.351
+    },
+    {
+     "texto": "da",
+     "inicio": 5.362,
+     "fin": 5.47
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 5.481,
+     "fin": 5.905
+    },
+    {
+     "texto": "a",
+     "inicio": 5.916,
+     "fin": 5.959
+    },
+    {
+     "texto": "cambio",
+     "inicio": 5.97,
+     "fin": 6.383
+    },
+    {
+     "texto": "Te",
+     "inicio": 7.144,
+     "fin": 7.253
+    },
+    {
+     "texto": "lo",
+     "inicio": 7.264,
+     "fin": 7.329
+    },
+    {
+     "texto": "explico",
+     "inicio": 7.34,
+     "fin": 7.829
+    }
+   ]
+  },
+  {
+   "texto": "Hasta ahora, muchos productos colombianos pagaban un arancel extra del doce coma cinco por ciento para entrar a Estados Unidos.",
+   "inicio": 7.961,
+   "fin": 14.129,
+   "palabras": [
+    {
+     "texto": "Hasta",
+     "inicio": 7.961,
+     "fin": 8.149
+    },
+    {
+     "texto": "ahora",
+     "inicio": 8.16,
+     "fin": 8.475
+    },
+    {
+     "texto": "muchos",
+     "inicio": 8.791,
+     "fin": 9.062
+    },
+    {
+     "texto": "productos",
+     "inicio": 9.073,
+     "fin": 9.475
+    },
+    {
+     "texto": "colombianos",
+     "inicio": 9.486,
+     "fin": 10.03
+    },
+    {
+     "texto": "pagaban",
+     "inicio": 10.041,
+     "fin": 10.41
+    },
+    {
+     "texto": "un",
+     "inicio": 10.421,
+     "fin": 10.53
+    },
+    {
+     "texto": "arancel",
+     "inicio": 10.541,
+     "fin": 10.932
+    },
+    {
+     "texto": "extra",
+     "inicio": 10.943,
+     "fin": 11.193
+    },
+    {
+     "texto": "del",
+     "inicio": 11.204,
+     "fin": 11.367
+    },
+    {
+     "texto": "doce",
+     "inicio": 11.378,
+     "fin": 11.638
+    },
+    {
+     "texto": "coma",
+     "inicio": 11.649,
+     "fin": 11.878
+    },
+    {
+     "texto": "cinco",
+     "inicio": 11.888,
+     "fin": 12.225
+    },
+    {
+     "texto": "por",
+     "inicio": 12.236,
+     "fin": 12.388
+    },
+    {
+     "texto": "ciento",
+     "inicio": 12.399,
+     "fin": 12.704
+    },
+    {
+     "texto": "para",
+     "inicio": 12.715,
+     "fin": 12.878
+    },
+    {
+     "texto": "entrar",
+     "inicio": 12.888,
+     "fin": 13.225
+    },
+    {
+     "texto": "a",
+     "inicio": 13.236,
+     "fin": 13.258
+    },
+    {
+     "texto": "Estados",
+     "inicio": 13.269,
+     "fin": 13.671
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 13.682,
+     "fin": 14.129
+    }
+   ]
+  },
+  {
+   "texto": "Con el acuerdo, las flores, la ropa, el aceite de palma, las esmeraldas y las artesanías quedan en cero.",
+   "inicio": 14.249,
+   "fin": 20.247,
+   "palabras": [
+    {
+     "texto": "Con",
+     "inicio": 14.249,
+     "fin": 14.325
+    },
+    {
+     "texto": "el",
+     "inicio": 14.336,
+     "fin": 14.433
+    },
+    {
+     "texto": "acuerdo",
+     "inicio": 14.444,
+     "fin": 14.846
+    },
+    {
+     "texto": "las",
+     "inicio": 15.107,
+     "fin": 15.238
+    },
+    {
+     "texto": "flores",
+     "inicio": 15.249,
+     "fin": 15.662
+    },
+    {
+     "texto": "la",
+     "inicio": 15.89,
+     "fin": 15.999
+    },
+    {
+     "texto": "ropa",
+     "inicio": 16.009,
+     "fin": 16.379
+    },
+    {
+     "texto": "el",
+     "inicio": 16.596,
+     "fin": 16.749
+    },
+    {
+     "texto": "aceite",
+     "inicio": 16.759,
+     "fin": 17.096
+    },
+    {
+     "texto": "de",
+     "inicio": 17.107,
+     "fin": 17.205
+    },
+    {
+     "texto": "palma",
+     "inicio": 17.216,
+     "fin": 17.575
+    },
+    {
+     "texto": "las",
+     "inicio": 17.836,
+     "fin": 17.977
+    },
+    {
+     "texto": "esmeraldas",
+     "inicio": 17.988,
+     "fin": 18.564
+    },
+    {
+     "texto": "y",
+     "inicio": 18.575,
+     "fin": 18.629
+    },
+    {
+     "texto": "las",
+     "inicio": 18.64,
+     "fin": 18.803
+    },
+    {
+     "texto": "artesanías",
+     "inicio": 18.814,
+     "fin": 19.466
+    },
+    {
+     "texto": "quedan",
+     "inicio": 19.477,
+     "fin": 19.77
+    },
+    {
+     "texto": "en",
+     "inicio": 19.781,
+     "fin": 19.89
+    },
+    {
+     "texto": "cero",
+     "inicio": 19.901,
+     "fin": 20.247
+    }
+   ]
+  },
+  {
+   "texto": "Otros, como el azúcar, los chocolates, el cemento y las pulpas de fruta, bajan al diez por ciento.",
+   "inicio": 20.367,
+   "fin": 25.772,
+   "palabras": [
+    {
+     "texto": "Otros",
+     "inicio": 20.367,
+     "fin": 20.718
+    },
+    {
+     "texto": "como",
+     "inicio": 20.924,
+     "fin": 21.12
+    },
+    {
+     "texto": "el",
+     "inicio": 21.131,
+     "fin": 21.196
+    },
+    {
+     "texto": "azúcar",
+     "inicio": 21.207,
+     "fin": 21.62
+    },
+    {
+     "texto": "los",
+     "inicio": 21.903,
+     "fin": 22.011
+    },
+    {
+     "texto": "chocolates",
+     "inicio": 22.022,
+     "fin": 22.598
+    },
+    {
+     "texto": "el",
+     "inicio": 22.837,
+     "fin": 22.968
+    },
+    {
+     "texto": "cemento",
+     "inicio": 22.979,
+     "fin": 23.348
+    },
+    {
+     "texto": "y",
+     "inicio": 23.359,
+     "fin": 23.392
+    },
+    {
+     "texto": "las",
+     "inicio": 23.403,
+     "fin": 23.566
+    },
+    {
+     "texto": "pulpas",
+     "inicio": 23.576,
+     "fin": 23.881
+    },
+    {
+     "texto": "de",
+     "inicio": 23.892,
+     "fin": 23.968
+    },
+    {
+     "texto": "fruta",
+     "inicio": 23.979,
+     "fin": 24.316
+    },
+    {
+     "texto": "bajan",
+     "inicio": 24.587,
+     "fin": 24.859
+    },
+    {
+     "texto": "al",
+     "inicio": 24.87,
+     "fin": 24.979
+    },
+    {
+     "texto": "diez",
+     "inicio": 24.99,
+     "fin": 25.229
+    },
+    {
+     "texto": "por",
+     "inicio": 25.24,
+     "fin": 25.392
+    },
+    {
+     "texto": "ciento",
+     "inicio": 25.403,
+     "fin": 25.772
+    }
+   ]
+  },
+  {
+   "texto": "En total, de cada cien dólares que Colombia le vende a Estados Unidos, ochenta y uno entrarían sin ese arancel. Antes eran sesenta y nueve.",
+   "inicio": 25.892,
+   "fin": 33.403,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 25.892,
+     "fin": 25.97
+    },
+    {
+     "texto": "total",
+     "inicio": 25.981,
+     "fin": 26.339
+    },
+    {
+     "texto": "de",
+     "inicio": 26.6,
+     "fin": 26.676
+    },
+    {
+     "texto": "cada",
+     "inicio": 26.687,
+     "fin": 26.915
+    },
+    {
+     "texto": "cien",
+     "inicio": 26.926,
+     "fin": 27.176
+    },
+    {
+     "texto": "dólares",
+     "inicio": 27.187,
+     "fin": 27.557
+    },
+    {
+     "texto": "que",
+     "inicio": 27.568,
+     "fin": 27.665
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 27.676,
+     "fin": 28.079
+    },
+    {
+     "texto": "le",
+     "inicio": 28.089,
+     "fin": 28.176
+    },
+    {
+     "texto": "vende",
+     "inicio": 28.187,
+     "fin": 28.437
+    },
+    {
+     "texto": "a",
+     "inicio": 28.448,
+     "fin": 28.47
+    },
+    {
+     "texto": "Estados",
+     "inicio": 28.481,
+     "fin": 28.85
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 28.861,
+     "fin": 29.231
+    },
+    {
+     "texto": "ochenta",
+     "inicio": 29.459,
+     "fin": 29.785
+    },
+    {
+     "texto": "y",
+     "inicio": 29.796,
+     "fin": 29.861
+    },
+    {
+     "texto": "uno",
+     "inicio": 29.872,
+     "fin": 29.992
+    },
+    {
+     "texto": "entrarían",
+     "inicio": 30.002,
+     "fin": 30.47
+    },
+    {
+     "texto": "sin",
+     "inicio": 30.481,
+     "fin": 30.676
+    },
+    {
+     "texto": "ese",
+     "inicio": 30.687,
+     "fin": 30.872
+    },
+    {
+     "texto": "arancel",
+     "inicio": 30.883,
+     "fin": 31.339
+    },
+    {
+     "texto": "Antes",
+     "inicio": 32.083,
+     "fin": 32.463
+    },
+    {
+     "texto": "eran",
+     "inicio": 32.474,
+     "fin": 32.659
+    },
+    {
+     "texto": "sesenta",
+     "inicio": 32.67,
+     "fin": 33.029
+    },
+    {
+     "texto": "y",
+     "inicio": 33.039,
+     "fin": 33.072
+    },
+    {
+     "texto": "nueve",
+     "inicio": 33.083,
+     "fin": 33.398
+    }
+   ]
+  },
+  {
+   "texto": "Ojo con lo que circula: el café no es nuevo en la lista. El café, el petróleo y el oro nunca pagaron esta sobretasa.",
+   "inicio": 33.523,
+   "fin": 40.404,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 33.523,
+     "fin": 33.709
+    },
+    {
+     "texto": "con",
+     "inicio": 33.72,
+     "fin": 33.85
+    },
+    {
+     "texto": "lo",
+     "inicio": 33.861,
+     "fin": 33.937
+    },
+    {
+     "texto": "que",
+     "inicio": 33.948,
+     "fin": 34.035
+    },
+    {
+     "texto": "circula",
+     "inicio": 34.046,
+     "fin": 34.535
+    },
+    {
+     "texto": "el",
+     "inicio": 34.774,
+     "fin": 34.916
+    },
+    {
+     "texto": "café",
+     "inicio": 34.926,
+     "fin": 35.187
+    },
+    {
+     "texto": "no",
+     "inicio": 35.198,
+     "fin": 35.361
+    },
+    {
+     "texto": "es",
+     "inicio": 35.372,
+     "fin": 35.513
+    },
+    {
+     "texto": "nuevo",
+     "inicio": 35.524,
+     "fin": 35.742
+    },
+    {
+     "texto": "en",
+     "inicio": 35.753,
+     "fin": 35.807
+    },
+    {
+     "texto": "la",
+     "inicio": 35.818,
+     "fin": 35.883
+    },
+    {
+     "texto": "lista",
+     "inicio": 35.894,
+     "fin": 36.263
+    },
+    {
+     "texto": "El",
+     "inicio": 37.007,
+     "fin": 37.17
+    },
+    {
+     "texto": "café",
+     "inicio": 37.181,
+     "fin": 37.474
+    },
+    {
+     "texto": "el",
+     "inicio": 37.724,
+     "fin": 37.866
+    },
+    {
+     "texto": "petróleo",
+     "inicio": 37.876,
+     "fin": 38.398
+    },
+    {
+     "texto": "y",
+     "inicio": 38.409,
+     "fin": 38.529
+    },
+    {
+     "texto": "el",
+     "inicio": 38.54,
+     "fin": 38.648
+    },
+    {
+     "texto": "oro",
+     "inicio": 38.659,
+     "fin": 38.822
+    },
+    {
+     "texto": "nunca",
+     "inicio": 38.833,
+     "fin": 39.17
+    },
+    {
+     "texto": "pagaron",
+     "inicio": 39.181,
+     "fin": 39.572
+    },
+    {
+     "texto": "esta",
+     "inicio": 39.583,
+     "fin": 39.79
+    },
+    {
+     "texto": "sobretasa",
+     "inicio": 39.8,
+     "fin": 40.398
+    }
+   ]
+  },
+  {
+   "texto": "¿Y qué da Colombia a cambio? Según la Casa Blanca, Colombia eliminará los aranceles y cupos que quedaban a productos agrícolas de Estados Unidos.",
+   "inicio": 40.524,
+   "fin": 48.258,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 40.524,
+     "fin": 40.563
+    },
+    {
+     "texto": "qué",
+     "inicio": 40.574,
+     "fin": 40.672
+    },
+    {
+     "texto": "da",
+     "inicio": 40.683,
+     "fin": 40.792
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 40.802,
+     "fin": 41.205
+    },
+    {
+     "texto": "a",
+     "inicio": 41.215,
+     "fin": 41.259
+    },
+    {
+     "texto": "cambio",
+     "inicio": 41.27,
+     "fin": 41.683
+    },
+    {
+     "texto": "Según",
+     "inicio": 42.426,
+     "fin": 42.774
+    },
+    {
+     "texto": "la",
+     "inicio": 42.785,
+     "fin": 42.861
+    },
+    {
+     "texto": "Casa",
+     "inicio": 42.872,
+     "fin": 43.111
+    },
+    {
+     "texto": "Blanca",
+     "inicio": 43.122,
+     "fin": 43.513
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 43.741,
+     "fin": 44.1
+    },
+    {
+     "texto": "eliminará",
+     "inicio": 44.111,
+     "fin": 44.557
+    },
+    {
+     "texto": "los",
+     "inicio": 44.568,
+     "fin": 44.741
+    },
+    {
+     "texto": "aranceles",
+     "inicio": 44.752,
+     "fin": 45.318
+    },
+    {
+     "texto": "y",
+     "inicio": 45.328,
+     "fin": 45.383
+    },
+    {
+     "texto": "cupos",
+     "inicio": 45.394,
+     "fin": 45.72
+    },
+    {
+     "texto": "que",
+     "inicio": 45.731,
+     "fin": 45.839
+    },
+    {
+     "texto": "quedaban",
+     "inicio": 45.85,
+     "fin": 46.209
+    },
+    {
+     "texto": "a",
+     "inicio": 46.22,
+     "fin": 46.263
+    },
+    {
+     "texto": "productos",
+     "inicio": 46.274,
+     "fin": 46.741
+    },
+    {
+     "texto": "agrícolas",
+     "inicio": 46.752,
+     "fin": 47.241
+    },
+    {
+     "texto": "de",
+     "inicio": 47.252,
+     "fin": 47.328
+    },
+    {
+     "texto": "Estados",
+     "inicio": 47.339,
+     "fin": 47.741
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 47.752,
+     "fin": 48.22
+    }
+   ]
+  },
+  {
+   "texto": "Los productos beneficiados suman exportaciones por cerca de dos mil cien millones de dólares.",
+   "inicio": 48.378,
+   "fin": 52.695,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 48.378,
+     "fin": 48.507
+    },
+    {
+     "texto": "productos",
+     "inicio": 48.518,
+     "fin": 48.942
+    },
+    {
+     "texto": "beneficiados",
+     "inicio": 48.952,
+     "fin": 49.539
+    },
+    {
+     "texto": "suman",
+     "inicio": 49.55,
+     "fin": 49.811
+    },
+    {
+     "texto": "exportaciones",
+     "inicio": 49.822,
+     "fin": 50.518
+    },
+    {
+     "texto": "por",
+     "inicio": 50.528,
+     "fin": 50.67
+    },
+    {
+     "texto": "cerca",
+     "inicio": 50.681,
+     "fin": 50.963
+    },
+    {
+     "texto": "de",
+     "inicio": 50.974,
+     "fin": 51.061
+    },
+    {
+     "texto": "dos",
+     "inicio": 51.072,
+     "fin": 51.257
+    },
+    {
+     "texto": "mil",
+     "inicio": 51.268,
+     "fin": 51.42
+    },
+    {
+     "texto": "cien",
+     "inicio": 51.431,
+     "fin": 51.648
+    },
+    {
+     "texto": "millones",
+     "inicio": 51.659,
+     "fin": 52.072
+    },
+    {
+     "texto": "de",
+     "inicio": 52.083,
+     "fin": 52.137
+    },
+    {
+     "texto": "dólares",
+     "inicio": 52.148,
+     "fin": 52.695
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 52.815,
+   "fin": 58.412,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 52.815,
+     "fin": 53.006
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 53.017,
+     "fin": 53.441
+    },
+    {
+     "texto": "Natural",
+     "inicio": 53.452,
+     "fin": 53.908
+    },
+    {
+     "texto": "Y",
+     "inicio": 54.652,
+     "fin": 54.782
+    },
+    {
+     "texto": "tú",
+     "inicio": 54.793,
+     "fin": 55.021
+    },
+    {
+     "texto": "qué",
+     "inicio": 55.271,
+     "fin": 55.38
+    },
+    {
+     "texto": "tan",
+     "inicio": 55.391,
+     "fin": 55.532
+    },
+    {
+     "texto": "curioso",
+     "inicio": 55.543,
+     "fin": 55.989
+    },
+    {
+     "texto": "eres",
+     "inicio": 56.0,
+     "fin": 56.391
+    },
+    {
+     "texto": "Te",
+     "inicio": 57.141,
+     "fin": 57.239
+    },
+    {
+     "texto": "leo",
+     "inicio": 57.25,
+     "fin": 57.467
+    },
+    {
+     "texto": "en",
+     "inicio": 57.478,
+     "fin": 57.532
+    },
+    {
+     "texto": "los",
+     "inicio": 57.543,
+     "fin": 57.652
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 57.663,
+     "fin": 58.38
+    }
+   ]
+  }
+ ],
+ "duracion": 59.612
+}

@@ -378,7 +378,7 @@ const estrella = (cx: number, cy: number, r: number) =>
   }).join("") + "Z";
 
 /** Bandera ondeando suavemente (COL, CUB, NIC, PER, VEN). */
-export const Bandera: React.FC<{ pais: "COL" | "CUB" | "NIC" | "PER" | "VEN"; s?: number; f?: number }> = ({ pais, s = 220, f = 0 }) => {
+export const Bandera: React.FC<{ pais: "COL" | "CUB" | "NIC" | "PER" | "VEN" | "USA"; s?: number; f?: number }> = ({ pais, s = 220, f = 0 }) => {
   const id = `b${pais}${s}`;
   const contenido = {
     COL: <><rect width="150" height="50" fill="#fcd116" /><rect y="50" width="150" height="25" fill="#003893" /><rect y="75" width="150" height="25" fill="#ce1126" /></>,
@@ -387,6 +387,9 @@ export const Bandera: React.FC<{ pais: "COL" | "CUB" | "NIC" | "PER" | "VEN"; s?
     NIC: <><rect width="150" height="100" fill="#0067c6" /><rect y="33.3" width="150" height="33.4" fill="#fff" />
       <path d="M75 39 L86 58 L64 58 Z" fill="#7fc15a" stroke="#c8a000" strokeWidth="1.5" /><circle cx="75" cy="50" r="13" fill="none" stroke="#c8a000" strokeWidth="1.5" /></>,
     PER: <><rect width="150" height="100" fill="#d91023" /><rect x="50" width="50" height="100" fill="#fff" /></>,
+    USA: <>{Array.from({ length: 13 }, (_, i) => <rect key={i} y={i * 100 / 13} width="150" height={100 / 13 + 0.3} fill={i % 2 ? "#fff" : "#b22234"} />)}
+      <rect width="62" height={700 / 13} fill="#3c3b6e" />
+      {Array.from({ length: 20 }, (_, i) => <circle key={i} cx={6 + (i % 5) * 12.5 + (Math.floor(i / 5) % 2) * 6} cy={7 + Math.floor(i / 5) * 12.5} r="2.3" fill="#fff" />)}</>,
     VEN: <><rect width="150" height="33.3" fill="#ffcc00" /><rect y="33.3" width="150" height="33.4" fill="#00247d" /><rect y="66.6" width="150" height="33.4" fill="#cf142b" /></>,
   }[pais];
   // onda: desplaza verticalmente franjas finas
@@ -589,4 +592,121 @@ export const Calendario: React.FC<{ mes: string; dia: string; s?: number }> = ({
       borderBottom: `6px solid ${T}` }}>{mes}</div>
     <div style={{ fontFamily: bebas, fontSize: s * 0.56, lineHeight: 1.1, color: T, textAlign: "center" }}>{dia}</div>
   </div>
+);
+
+// ---------- Productos de exportación ----------
+
+export const Flor: React.FC<Ico> = ({ s = 150, c = "#ff5fa2" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 52 V92" stroke="#2e9c5a" strokeWidth="7" strokeLinecap="round" />
+    <path d="M50 78 Q30 70 26 56 Q42 58 50 72" fill="#3fbf6f" {...sw} strokeWidth={4} />
+    <path d="M50 74 Q68 64 74 52 Q58 54 50 68" fill="#3fbf6f" {...sw} strokeWidth={4} />
+    <path d="M30 22 Q32 50 50 54 Q68 50 70 22 L60 32 L50 14 L40 32 Z" fill={c} {...sw} />
+  </svg>
+);
+
+export const Camiseta: React.FC<Ico> = ({ s = 150, c = "#3ecf8e" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M36 14 Q50 24 64 14 L90 28 L80 46 L70 40 V88 H30 V40 L20 46 L10 28 Z" fill={c} {...sw} />
+    <path d="M36 14 Q50 30 64 14" fill="none" {...sw} strokeWidth={4} />
+  </svg>
+);
+
+/** Palma con gota de aceite. */
+export const Palma: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M44 92 Q42 60 48 36" fill="none" stroke="#8a5a3a" strokeWidth="8" strokeLinecap="round" />
+    {[[-1, 20], [-1, 40], [1, 20], [1, 40], [0, 0]].map(([d, k], i) => (
+      <path key={i} d={`M48 36 Q${48 + d * (20 + k / 2)} ${16 - (k ? 0 : 6)} ${48 + d * (38 + k / 4) + (d === 0 ? 0 : 0)} ${30 + k / 2}`} fill="none" stroke="#3fbf6f" strokeWidth="9" strokeLinecap="round" />
+    ))}
+    <path d="M76 58 Q86 72 80 80 Q70 84 68 74 Q68 66 76 58 Z" fill="#f5a524" {...sw} strokeWidth={4} />
+  </svg>
+);
+
+export const Esmeralda: React.FC<Ico> = ({ s = 150, c = "#19c77b" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M28 14 H72 L90 36 L50 90 L10 36 Z" fill={c} {...sw} />
+    <path d="M10 36 H90 M28 14 L38 36 L50 90 L62 36 L72 14 M38 36 L50 14 L62 36" fill="none" stroke={T} strokeWidth="3" strokeLinejoin="round" />
+    <path d="M30 20 L36 32" stroke="#d9ffe9" strokeWidth="5" strokeLinecap="round" />
+  </svg>
+);
+
+/** Mochila tejida (artesanías). */
+export const Mochila: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M30 34 Q30 8 50 8 Q70 8 70 34" fill="none" stroke="#c0392b" strokeWidth="6" />
+    <path d="M22 34 H78 L74 88 H26 Z" fill="#ffb03a" {...sw} />
+    {[44, 58, 72].map((y, i) => <path key={y} d={`M24 ${y} l8 -6 l8 6 l8 -6 l8 6 l8 -6 l8 6 l8 -6`} fill="none" stroke={["#c0392b", "#2b6cb0", "#2e9c5a"][i]} strokeWidth="4" />)}
+  </svg>
+);
+
+export const Azucar: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    {[[18, 50], [50, 50], [34, 20]].map(([x, y], i) => (
+      <g key={i}><path d={`M${x} ${y + 10} L${x + 16} ${y} L${x + 32} ${y + 10} L${x + 32} ${y + 34} L${x + 16} ${y + 44} L${x} ${y + 34} Z`} fill="#fff" {...sw} strokeWidth={4} />
+        <path d={`M${x} ${y + 10} L${x + 16} ${y + 20} L${x + 32} ${y + 10} M${x + 16} ${y + 20} V${y + 44}`} fill="none" stroke={T} strokeWidth="3" /></g>
+    ))}
+  </svg>
+);
+
+export const Chocolate: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <g transform="rotate(-12 50 50)">
+      <rect x="22" y="10" width="56" height="80" rx="6" fill="#6b3a1e" {...sw} />
+      {[0, 1, 2].map((r) => [0, 1].map((c) => <rect key={`${r}${c}`} x={28 + c * 24} y={16 + r * 18} width="20" height="14" rx="3" fill="#8a4f2a" stroke={T} strokeWidth="2.5" />))}
+      <path d="M22 66 H78 V84 Q78 90 72 90 H28 Q22 90 22 84 Z" fill={C.rojo} {...sw} strokeWidth={4} />
+    </g>
+  </svg>
+);
+
+export const Cemento: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M20 22 Q50 14 80 22 L84 84 Q50 92 16 84 Z" fill="#b9bfcc" {...sw} />
+    <rect x="30" y="42" width="40" height="22" rx="3" fill="#7f8db3" stroke={T} strokeWidth="3" />
+    <path d="M36 53 H64" stroke="#fff" strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
+
+/** Vaso de pulpa/jugo con fruta. */
+export const Pulpa: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M24 26 H70 L64 90 H30 Z" fill="#ff9f43" {...sw} />
+    <path d="M27 40 H67" stroke="#fff" strokeOpacity={0.6} strokeWidth="4" />
+    <path d="M56 26 L66 6" stroke={C.rojo} strokeWidth="5" strokeLinecap="round" />
+    <circle cx="76" cy="30" r="14" fill="#ffd23f" {...sw} strokeWidth={4} />
+    <path d="M76 16 Q82 8 88 12" fill="none" stroke="#2e9c5a" strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
+
+export const Cafe: React.FC<Ico & { f?: number }> = ({ s = 150, f = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    {[38, 52, 66].map((x, i) => <path key={x} d={`M${x} ${30 - (f + i * 7) % 14} q-5 -8 0 -14`} fill="none" stroke="#fff" strokeOpacity={0.6} strokeWidth="4" strokeLinecap="round" />)}
+    <path d="M22 36 H78 V64 Q78 86 50 86 Q22 86 22 64 Z" fill="#fff" {...sw} />
+    <path d="M78 44 Q94 44 92 58 Q90 70 76 68" fill="none" {...sw} strokeWidth={6} />
+    <ellipse cx="50" cy="38" rx="26" ry="5" fill="#6b3a1e" />
+    <path d="M14 90 H86" {...sw} />
+  </svg>
+);
+
+export const Barril: React.FC<Ico> = ({ s = 150, c = "#2d3a5c" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M24 14 H76 Q82 50 76 86 H24 Q18 50 24 14 Z" fill={c} {...sw} />
+    <path d="M21 36 H79 M21 64 H79" stroke={T} strokeWidth="5" />
+    <path d="M50 42 Q58 52 54 58 Q50 62 46 58 Q42 52 50 42 Z" fill="#f5b82e" />
+  </svg>
+);
+
+export const Lingote: React.FC<Ico> = ({ s = 150 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M14 70 L26 44 H74 L86 70 Z" fill="#f5b82e" {...sw} />
+    <path d="M26 44 L32 30 H68 L74 44" fill="#ffd66b" {...sw} />
+    <path d="M34 54 H50" stroke="#fff" strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
+
+export const Contenedor: React.FC<Ico> = ({ s = 200, c = "#e8603c" }) => (
+  <svg width={s} height={s * 0.6} viewBox="0 0 100 60">
+    <rect x="4" y="6" width="92" height="48" rx="3" fill={c} {...sw} />
+    {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${14 + i * 9} 12 V48`} stroke={T} strokeWidth="2.5" strokeOpacity={0.5} />)}
+  </svg>
 );

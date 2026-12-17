@@ -29,7 +29,7 @@ export const Salario2027: React.FC<{ t: Tiempos }> = ({ t }) => {
 };
 
 /** Lluvia de billetes que caen detrás de las cifras. */
-const Lluvia: React.FC<{ desde: number; n?: number }> = ({ desde, n = 9 }) => {
+export const Lluvia: React.FC<{ desde: number; n?: number }> = ({ desde, n = 9 }) => {
   const f = useCurrentFrame();
   return (
     <>
