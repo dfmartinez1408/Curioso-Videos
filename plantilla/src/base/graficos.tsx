@@ -842,3 +842,65 @@ export const NinoDios: React.FC<Ico> = ({ s = 200 }) => (
     <path d="M45 41 Q47 43 49 41 M51 41 Q53 43 55 41" fill="none" stroke={T} strokeWidth="2" strokeLinecap="round" />
   </svg>
 );
+
+// ---------- Noche de Paz / Festivos ----------
+/** Paloma de la paz con ramita de olivo. */
+export const Paloma: React.FC<Ico & { f?: number }> = ({ s = 220, c = "#f4f6fb", f = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d={`M44 50 Q30 ${26 - 8 * Math.sin(f / 6)} 12 ${22 - 10 * Math.sin(f / 6)} Q22 44 40 58 Z`} fill="#dfe5f2" {...sw} />
+    <path d="M20 60 Q34 44 56 46 Q70 36 80 40 L90 42 L82 47 Q80 66 60 72 Q40 76 20 60 Z" fill={c} {...sw} />
+    <circle cx="78" cy="43" r="2.4" fill={T} />
+    <path d="M20 60 L8 70 L22 68 Z" fill={c} {...sw} strokeWidth={4} />
+    <path d="M88 46 Q94 54 92 62" fill="none" stroke="#3e8e41" strokeWidth="3.5" strokeLinecap="round" />
+    <ellipse cx="95" cy="54" rx="3.4" ry="2" fill="#5fbf55" stroke={T} strokeWidth="1.5" />
+    <ellipse cx="91" cy="60" rx="3.4" ry="2" fill="#5fbf55" stroke={T} strokeWidth="1.5" />
+  </svg>
+);
+
+/** Guitarra acústica. */
+export const Guitarra: React.FC<Ico> = ({ s = 220, c = "#d08a4a" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100" style={{ rotate: "-30deg" }}>
+    <rect x="46" y="4" width="8" height="10" rx="2" fill="#6b3f22" {...sw} strokeWidth={3.5} />
+    <rect x="47" y="12" width="6" height="40" fill="#8a5a3a" {...sw} strokeWidth={3.5} />
+    <path d="M50 44 C30 44 30 60 36 66 C24 72 28 96 50 96 C72 96 76 72 64 66 C70 60 70 44 50 44 Z" fill={c} {...sw} />
+    <circle cx="50" cy="66" r="7" fill={T} />
+    <rect x="42" y="82" width="16" height="4" rx="2" fill={T} />
+    {[47, 49, 51, 53].map((x) => <line key={x} x1={x} y1="14" x2={x} y2="84" stroke="#f4efe4" strokeWidth="0.8" />)}
+  </svg>
+);
+
+/** Nota musical (corchea doble). */
+export const Nota: React.FC<Ico> = ({ s = 90, c = C.oro }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M36 74 V22 L84 12 V64" fill="none" stroke={c} strokeWidth="9" strokeLinejoin="round" />
+    <path d="M36 22 L84 12 V26 L36 36 Z" fill={c} />
+    <ellipse cx="26" cy="76" rx="13" ry="10" fill={c} />
+    <ellipse cx="74" cy="66" rx="13" ry="10" fill={c} />
+  </svg>
+);
+
+/** Apretón de manos. */
+export const Manos: React.FC<Ico> = ({ s = 180 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M4 40 L22 34 L34 62 L16 70 Z" fill="#5c7a3a" {...sw} />
+    <path d="M96 40 L78 34 L66 62 L84 70 Z" fill="#a0522d" {...sw} />
+    <path d="M24 40 L44 32 Q52 30 58 36 L74 38 L66 62 Q58 72 48 70 L32 62 Z" fill="#f1c27d" {...sw} />
+    <path d="M46 40 L60 50 M42 48 L56 58 M38 54 L50 63" stroke={T} strokeWidth="3.5" strokeLinecap="round" />
+  </svg>
+);
+
+/** Chincheta (para "guárdalo"). */
+export const Alfiler: React.FC<Ico> = ({ s = 180, c = C.rojo }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 64 L36 94" stroke="#c9cfdc" strokeWidth="5" strokeLinecap="round" />
+    <path d="M38 10 L70 26 L64 36 L72 52 L30 62 L36 44 L28 26 Z" fill={c} {...sw} />
+    <path d="M40 16 L44 26" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity={0.6} />
+  </svg>
+);
+
+/** Marcador de "guardar". */
+export const Guardar: React.FC<Ico> = ({ s = 120, c = C.oro }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M24 8 H76 V92 L50 72 L24 92 Z" fill={c} {...sw} />
+  </svg>
+);

@@ -10,6 +10,8 @@ import { Salario2027, meta as metaSalario2027 } from "./videos/Salario2027";
 import { Aranceles, meta as metaAranceles } from "./videos/Aranceles";
 import { ColMayor, meta as metaColMayor } from "./videos/ColMayor";
 import { PapaNoelVideo, meta as metaPapaNoel } from "./videos/PapaNoel";
+import { Festivos2027, meta as metaFestivos } from "./videos/Festivos2027";
+import { NocheDePaz, meta as metaNocheDePaz } from "./videos/NocheDePaz";
 
 /** Lee tiempos.json y boca.json de la carpeta del video y fija la duración. */
 const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -30,6 +32,8 @@ const videos = [
   { id: "Aranceles", carpeta: "aranceles", Escenas: Aranceles, meta: metaAranceles },
   { id: "ColMayor", carpeta: "colmayor", Escenas: ColMayor, meta: metaColMayor },
   { id: "PapaNoel", carpeta: "papanoel", Escenas: PapaNoelVideo, meta: metaPapaNoel },
+  { id: "Festivos2027", carpeta: "festivos2027", Escenas: Festivos2027, meta: metaFestivos },
+  { id: "NocheDePaz", carpeta: "nochedepaz", Escenas: NocheDePaz, meta: metaNocheDePaz },
 ];
 
 export const RemotionRoot: React.FC = () => (

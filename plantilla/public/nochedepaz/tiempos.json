@@ -1,0 +1,812 @@
+{
+ "lineas": [
+  {
+   "texto": "En plena guerra, una canción hizo que enemigos salieran de las trincheras a darse la mano. Es Noche de Paz.",
+   "inicio": 0.0,
+   "fin": 5.964,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 0.0,
+     "fin": 0.103
+    },
+    {
+     "texto": "plena",
+     "inicio": 0.114,
+     "fin": 0.353
+    },
+    {
+     "texto": "guerra",
+     "inicio": 0.364,
+     "fin": 0.679
+    },
+    {
+     "texto": "una",
+     "inicio": 0.994,
+     "fin": 1.135
+    },
+    {
+     "texto": "canción",
+     "inicio": 1.146,
+     "fin": 1.527
+    },
+    {
+     "texto": "hizo",
+     "inicio": 1.537,
+     "fin": 1.755
+    },
+    {
+     "texto": "que",
+     "inicio": 1.766,
+     "fin": 1.874
+    },
+    {
+     "texto": "enemigos",
+     "inicio": 1.885,
+     "fin": 2.298
+    },
+    {
+     "texto": "salieran",
+     "inicio": 2.309,
+     "fin": 2.69
+    },
+    {
+     "texto": "de",
+     "inicio": 2.7,
+     "fin": 2.787
+    },
+    {
+     "texto": "las",
+     "inicio": 2.798,
+     "fin": 2.94
+    },
+    {
+     "texto": "trincheras",
+     "inicio": 2.95,
+     "fin": 3.472
+    },
+    {
+     "texto": "a",
+     "inicio": 3.483,
+     "fin": 3.527
+    },
+    {
+     "texto": "darse",
+     "inicio": 3.537,
+     "fin": 3.82
+    },
+    {
+     "texto": "la",
+     "inicio": 3.831,
+     "fin": 3.896
+    },
+    {
+     "texto": "mano",
+     "inicio": 3.907,
+     "fin": 4.222
+    },
+    {
+     "texto": "Es",
+     "inicio": 4.966,
+     "fin": 5.172
+    },
+    {
+     "texto": "Noche",
+     "inicio": 5.183,
+     "fin": 5.444
+    },
+    {
+     "texto": "de",
+     "inicio": 5.455,
+     "fin": 5.553
+    },
+    {
+     "texto": "Paz",
+     "inicio": 5.564,
+     "fin": 5.964
+    }
+   ]
+  },
+  {
+   "texto": "Nació en Oberndorf, Austria. El sacerdote Joseph Mohr escribió la letra en mil ochocientos dieciséis.",
+   "inicio": 6.084,
+   "fin": 12.006,
+   "palabras": [
+    {
+     "texto": "Nació",
+     "inicio": 6.084,
+     "fin": 6.365
+    },
+    {
+     "texto": "en",
+     "inicio": 6.376,
+     "fin": 6.463
+    },
+    {
+     "texto": "Oberndorf",
+     "inicio": 6.473,
+     "fin": 6.973
+    },
+    {
+     "texto": "Austria",
+     "inicio": 7.158,
+     "fin": 7.604
+    },
+    {
+     "texto": "El",
+     "inicio": 8.347,
+     "fin": 8.51
+    },
+    {
+     "texto": "sacerdote",
+     "inicio": 8.521,
+     "fin": 9.043
+    },
+    {
+     "texto": "Joseph",
+     "inicio": 9.054,
+     "fin": 9.434
+    },
+    {
+     "texto": "Mohr",
+     "inicio": 9.445,
+     "fin": 9.619
+    },
+    {
+     "texto": "escribió",
+     "inicio": 9.63,
+     "fin": 10.032
+    },
+    {
+     "texto": "la",
+     "inicio": 10.043,
+     "fin": 10.141
+    },
+    {
+     "texto": "letra",
+     "inicio": 10.152,
+     "fin": 10.467
+    },
+    {
+     "texto": "en",
+     "inicio": 10.478,
+     "fin": 10.565
+    },
+    {
+     "texto": "mil",
+     "inicio": 10.576,
+     "fin": 10.76
+    },
+    {
+     "texto": "ochocientos",
+     "inicio": 10.771,
+     "fin": 11.326
+    },
+    {
+     "texto": "dieciséis",
+     "inicio": 11.336,
+     "fin": 11.956
+    }
+   ]
+  },
+  {
+   "texto": "Dos años después, su amigo Franz Xaver Gruber, maestro y organista, le puso música.",
+   "inicio": 12.126,
+   "fin": 16.9,
+   "palabras": [
+    {
+     "texto": "Dos",
+     "inicio": 12.126,
+     "fin": 12.32
+    },
+    {
+     "texto": "años",
+     "inicio": 12.331,
+     "fin": 12.581
+    },
+    {
+     "texto": "después",
+     "inicio": 12.592,
+     "fin": 12.994
+    },
+    {
+     "texto": "su",
+     "inicio": 13.211,
+     "fin": 13.353
+    },
+    {
+     "texto": "amigo",
+     "inicio": 13.364,
+     "fin": 13.668
+    },
+    {
+     "texto": "Franz",
+     "inicio": 13.679,
+     "fin": 13.951
+    },
+    {
+     "texto": "Xaver",
+     "inicio": 13.961,
+     "fin": 14.222
+    },
+    {
+     "texto": "Gruber",
+     "inicio": 14.233,
+     "fin": 14.538
+    },
+    {
+     "texto": "maestro",
+     "inicio": 14.788,
+     "fin": 15.168
+    },
+    {
+     "texto": "y",
+     "inicio": 15.179,
+     "fin": 15.244
+    },
+    {
+     "texto": "organista",
+     "inicio": 15.255,
+     "fin": 15.766
+    },
+    {
+     "texto": "le",
+     "inicio": 16.038,
+     "fin": 16.125
+    },
+    {
+     "texto": "puso",
+     "inicio": 16.135,
+     "fin": 16.418
+    },
+    {
+     "texto": "música",
+     "inicio": 16.429,
+     "fin": 16.9
+    }
+   ]
+  },
+  {
+   "texto": "La cantaron por primera vez en la Nochebuena de mil ochocientos dieciocho, con guitarra.",
+   "inicio": 17.02,
+   "fin": 20.942,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 17.02,
+     "fin": 17.089
+    },
+    {
+     "texto": "cantaron",
+     "inicio": 17.1,
+     "fin": 17.513
+    },
+    {
+     "texto": "por",
+     "inicio": 17.524,
+     "fin": 17.676
+    },
+    {
+     "texto": "primera",
+     "inicio": 17.687,
+     "fin": 18.002
+    },
+    {
+     "texto": "vez",
+     "inicio": 18.013,
+     "fin": 18.219
+    },
+    {
+     "texto": "en",
+     "inicio": 18.23,
+     "fin": 18.317
+    },
+    {
+     "texto": "la",
+     "inicio": 18.328,
+     "fin": 18.382
+    },
+    {
+     "texto": "Nochebuena",
+     "inicio": 18.393,
+     "fin": 18.828
+    },
+    {
+     "texto": "de",
+     "inicio": 18.839,
+     "fin": 18.937
+    },
+    {
+     "texto": "mil",
+     "inicio": 18.947,
+     "fin": 19.132
+    },
+    {
+     "texto": "ochocientos",
+     "inicio": 19.143,
+     "fin": 19.643
+    },
+    {
+     "texto": "dieciocho",
+     "inicio": 19.654,
+     "fin": 20.154
+    },
+    {
+     "texto": "con",
+     "inicio": 20.339,
+     "fin": 20.48
+    },
+    {
+     "texto": "guitarra",
+     "inicio": 20.491,
+     "fin": 20.942
+    }
+   ]
+  },
+  {
+   "texto": "Casi un siglo después llegó la Primera Guerra Mundial.",
+   "inicio": 21.062,
+   "fin": 23.476,
+   "palabras": [
+    {
+     "texto": "Casi",
+     "inicio": 21.062,
+     "fin": 21.253
+    },
+    {
+     "texto": "un",
+     "inicio": 21.264,
+     "fin": 21.383
+    },
+    {
+     "texto": "siglo",
+     "inicio": 21.394,
+     "fin": 21.666
+    },
+    {
+     "texto": "después",
+     "inicio": 21.677,
+     "fin": 22.057
+    },
+    {
+     "texto": "llegó",
+     "inicio": 22.068,
+     "fin": 22.296
+    },
+    {
+     "texto": "la",
+     "inicio": 22.307,
+     "fin": 22.405
+    },
+    {
+     "texto": "Primera",
+     "inicio": 22.416,
+     "fin": 22.753
+    },
+    {
+     "texto": "Guerra",
+     "inicio": 22.764,
+     "fin": 23.014
+    },
+    {
+     "texto": "Mundial",
+     "inicio": 23.025,
+     "fin": 23.476
+    }
+   ]
+  },
+  {
+   "texto": "En la Navidad de mil novecientos catorce, soldados alemanes la cantaron en sus trincheras, y los británicos respondieron con villancicos.",
+   "inicio": 23.596,
+   "fin": 30.41,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 23.596,
+     "fin": 23.681
+    },
+    {
+     "texto": "la",
+     "inicio": 23.692,
+     "fin": 23.768
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 23.779,
+     "fin": 24.159
+    },
+    {
+     "texto": "de",
+     "inicio": 24.17,
+     "fin": 24.246
+    },
+    {
+     "texto": "mil",
+     "inicio": 24.257,
+     "fin": 24.409
+    },
+    {
+     "texto": "novecientos",
+     "inicio": 24.42,
+     "fin": 24.92
+    },
+    {
+     "texto": "catorce",
+     "inicio": 24.931,
+     "fin": 25.388
+    },
+    {
+     "texto": "soldados",
+     "inicio": 25.659,
+     "fin": 26.094
+    },
+    {
+     "texto": "alemanes",
+     "inicio": 26.105,
+     "fin": 26.561
+    },
+    {
+     "texto": "la",
+     "inicio": 26.572,
+     "fin": 26.638
+    },
+    {
+     "texto": "cantaron",
+     "inicio": 26.648,
+     "fin": 27.105
+    },
+    {
+     "texto": "en",
+     "inicio": 27.116,
+     "fin": 27.192
+    },
+    {
+     "texto": "sus",
+     "inicio": 27.203,
+     "fin": 27.366
+    },
+    {
+     "texto": "trincheras",
+     "inicio": 27.377,
+     "fin": 27.931
+    },
+    {
+     "texto": "y",
+     "inicio": 28.138,
+     "fin": 28.214
+    },
+    {
+     "texto": "los",
+     "inicio": 28.224,
+     "fin": 28.388
+    },
+    {
+     "texto": "británicos",
+     "inicio": 28.398,
+     "fin": 28.953
+    },
+    {
+     "texto": "respondieron",
+     "inicio": 28.964,
+     "fin": 29.507
+    },
+    {
+     "texto": "con",
+     "inicio": 29.518,
+     "fin": 29.648
+    },
+    {
+     "texto": "villancicos",
+     "inicio": 29.659,
+     "fin": 30.377
+    }
+   ]
+  },
+  {
+   "texto": "En varios puntos del frente salieron, se dieron la mano e intercambiaron regalos: la Tregua de Navidad.",
+   "inicio": 30.53,
+   "fin": 35.785,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 30.53,
+     "fin": 30.62
+    },
+    {
+     "texto": "varios",
+     "inicio": 30.631,
+     "fin": 30.957
+    },
+    {
+     "texto": "puntos",
+     "inicio": 30.968,
+     "fin": 31.283
+    },
+    {
+     "texto": "del",
+     "inicio": 31.294,
+     "fin": 31.413
+    },
+    {
+     "texto": "frente",
+     "inicio": 31.424,
+     "fin": 31.718
+    },
+    {
+     "texto": "salieron",
+     "inicio": 31.728,
+     "fin": 32.185
+    },
+    {
+     "texto": "se",
+     "inicio": 32.413,
+     "fin": 32.555
+    },
+    {
+     "texto": "dieron",
+     "inicio": 32.565,
+     "fin": 32.837
+    },
+    {
+     "texto": "la",
+     "inicio": 32.848,
+     "fin": 32.924
+    },
+    {
+     "texto": "mano",
+     "inicio": 32.935,
+     "fin": 33.261
+    },
+    {
+     "texto": "e",
+     "inicio": 33.272,
+     "fin": 33.37
+    },
+    {
+     "texto": "intercambiaron",
+     "inicio": 33.381,
+     "fin": 34.065
+    },
+    {
+     "texto": "regalos",
+     "inicio": 34.076,
+     "fin": 34.544
+    },
+    {
+     "texto": "la",
+     "inicio": 34.772,
+     "fin": 34.881
+    },
+    {
+     "texto": "Tregua",
+     "inicio": 34.892,
+     "fin": 35.185
+    },
+    {
+     "texto": "de",
+     "inicio": 35.196,
+     "fin": 35.283
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 35.294,
+     "fin": 35.785
+    }
+   ]
+  },
+  {
+   "texto": "No duró: pasadas las fiestas, la guerra siguió.",
+   "inicio": 35.905,
+   "fin": 38.649,
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 35.905,
+     "fin": 36.025
+    },
+    {
+     "texto": "duró",
+     "inicio": 36.036,
+     "fin": 36.34
+    },
+    {
+     "texto": "pasadas",
+     "inicio": 36.579,
+     "fin": 37.025
+    },
+    {
+     "texto": "las",
+     "inicio": 37.036,
+     "fin": 37.144
+    },
+    {
+     "texto": "fiestas",
+     "inicio": 37.155,
+     "fin": 37.623
+    },
+    {
+     "texto": "la",
+     "inicio": 37.84,
+     "fin": 37.949
+    },
+    {
+     "texto": "guerra",
+     "inicio": 37.959,
+     "fin": 38.22
+    },
+    {
+     "texto": "siguió",
+     "inicio": 38.231,
+     "fin": 38.644
+    }
+   ]
+  },
+  {
+   "texto": "Hoy está traducida a más de trescientos idiomas.",
+   "inicio": 38.769,
+   "fin": 41.141,
+   "palabras": [
+    {
+     "texto": "Hoy",
+     "inicio": 38.769,
+     "fin": 38.881
+    },
+    {
+     "texto": "está",
+     "inicio": 38.892,
+     "fin": 39.099
+    },
+    {
+     "texto": "traducida",
+     "inicio": 39.11,
+     "fin": 39.653
+    },
+    {
+     "texto": "a",
+     "inicio": 39.664,
+     "fin": 39.697
+    },
+    {
+     "texto": "más",
+     "inicio": 39.707,
+     "fin": 39.936
+    },
+    {
+     "texto": "de",
+     "inicio": 39.947,
+     "fin": 40.034
+    },
+    {
+     "texto": "trescientos",
+     "inicio": 40.044,
+     "fin": 40.599
+    },
+    {
+     "texto": "idiomas",
+     "inicio": 40.61,
+     "fin": 41.141
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué villancico no falta en tu casa?",
+   "inicio": 41.261,
+   "fin": 42.827,
+   "palabras": [
+    {
+     "texto": "Qué",
+     "inicio": 41.261,
+     "fin": 41.272
+    },
+    {
+     "texto": "villancico",
+     "inicio": 41.282,
+     "fin": 41.815
+    },
+    {
+     "texto": "no",
+     "inicio": 41.826,
+     "fin": 41.978
+    },
+    {
+     "texto": "falta",
+     "inicio": 41.989,
+     "fin": 42.272
+    },
+    {
+     "texto": "en",
+     "inicio": 42.282,
+     "fin": 42.348
+    },
+    {
+     "texto": "tu",
+     "inicio": 42.359,
+     "fin": 42.456
+    },
+    {
+     "texto": "casa",
+     "inicio": 42.467,
+     "fin": 42.827
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 42.947,
+   "fin": 48.544,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 42.947,
+     "fin": 43.138
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 43.149,
+     "fin": 43.573
+    },
+    {
+     "texto": "Natural",
+     "inicio": 43.583,
+     "fin": 44.04
+    },
+    {
+     "texto": "Y",
+     "inicio": 44.783,
+     "fin": 44.914
+    },
+    {
+     "texto": "tú",
+     "inicio": 44.925,
+     "fin": 45.153
+    },
+    {
+     "texto": "qué",
+     "inicio": 45.403,
+     "fin": 45.512
+    },
+    {
+     "texto": "tan",
+     "inicio": 45.523,
+     "fin": 45.664
+    },
+    {
+     "texto": "curioso",
+     "inicio": 45.675,
+     "fin": 46.12
+    },
+    {
+     "texto": "eres",
+     "inicio": 46.131,
+     "fin": 46.523
+    },
+    {
+     "texto": "Te",
+     "inicio": 47.273,
+     "fin": 47.37
+    },
+    {
+     "texto": "leo",
+     "inicio": 47.381,
+     "fin": 47.599
+    },
+    {
+     "texto": "en",
+     "inicio": 47.609,
+     "fin": 47.664
+    },
+    {
+     "texto": "los",
+     "inicio": 47.675,
+     "fin": 47.783
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 47.794,
+     "fin": 48.512
+    }
+   ]
+  }
+ ],
+ "duracion": 49.744
+}

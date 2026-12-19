@@ -1,0 +1,802 @@
+{
+ "lineas": [
+  {
+   "texto": "En dos mil veintisiete Colombia estrena un festivo… y pierde tres en sábado.",
+   "inicio": 0.0,
+   "fin": 3.84,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 0.0,
+     "fin": 0.082
+    },
+    {
+     "texto": "dos",
+     "inicio": 0.093,
+     "fin": 0.267
+    },
+    {
+     "texto": "mil",
+     "inicio": 0.278,
+     "fin": 0.408
+    },
+    {
+     "texto": "veintisiete",
+     "inicio": 0.419,
+     "fin": 0.963
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 0.974,
+     "fin": 1.376
+    },
+    {
+     "texto": "estrena",
+     "inicio": 1.387,
+     "fin": 1.756
+    },
+    {
+     "texto": "un",
+     "inicio": 1.767,
+     "fin": 1.876
+    },
+    {
+     "texto": "festivo",
+     "inicio": 1.887,
+     "fin": 2.354
+    },
+    {
+     "texto": "y",
+     "inicio": 2.561,
+     "fin": 2.648
+    },
+    {
+     "texto": "pierde",
+     "inicio": 2.658,
+     "fin": 3.017
+    },
+    {
+     "texto": "tres",
+     "inicio": 3.028,
+     "fin": 3.278
+    },
+    {
+     "texto": "en",
+     "inicio": 3.289,
+     "fin": 3.398
+    },
+    {
+     "texto": "sábado",
+     "inicio": 3.408,
+     "fin": 3.84
+    }
+   ]
+  },
+  {
+   "texto": "El nuevo es el de la Virgen de Chiquinquirá, creado por la Ley 2578 de 2026. Es el 9 de julio, pero se corre al lunes 12.",
+   "inicio": 3.96,
+   "fin": 12.805,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 3.96,
+     "fin": 4.055
+    },
+    {
+     "texto": "nuevo",
+     "inicio": 4.066,
+     "fin": 4.316
+    },
+    {
+     "texto": "es",
+     "inicio": 4.327,
+     "fin": 4.457
+    },
+    {
+     "texto": "el",
+     "inicio": 4.468,
+     "fin": 4.555
+    },
+    {
+     "texto": "de",
+     "inicio": 4.566,
+     "fin": 4.642
+    },
+    {
+     "texto": "la",
+     "inicio": 4.653,
+     "fin": 4.729
+    },
+    {
+     "texto": "Virgen",
+     "inicio": 4.74,
+     "fin": 5.066
+    },
+    {
+     "texto": "de",
+     "inicio": 5.077,
+     "fin": 5.164
+    },
+    {
+     "texto": "Chiquinquirá",
+     "inicio": 5.175,
+     "fin": 5.772
+    },
+    {
+     "texto": "creado",
+     "inicio": 6.033,
+     "fin": 6.381
+    },
+    {
+     "texto": "por",
+     "inicio": 6.392,
+     "fin": 6.555
+    },
+    {
+     "texto": "la",
+     "inicio": 6.566,
+     "fin": 6.653
+    },
+    {
+     "texto": "Ley",
+     "inicio": 6.664,
+     "fin": 6.849
+    },
+    {
+     "texto": "2578",
+     "inicio": 6.859,
+     "fin": 8.359
+    },
+    {
+     "texto": "de",
+     "inicio": 8.37,
+     "fin": 8.446
+    },
+    {
+     "texto": "2026",
+     "inicio": 8.457,
+     "fin": 9.468
+    },
+    {
+     "texto": "Es",
+     "inicio": 10.222,
+     "fin": 10.407
+    },
+    {
+     "texto": "el",
+     "inicio": 10.418,
+     "fin": 10.505
+    },
+    {
+     "texto": "9",
+     "inicio": 10.516,
+     "fin": 10.741
+    },
+    {
+     "texto": "de",
+     "inicio": 10.741,
+     "fin": 10.965
+    },
+    {
+     "texto": "julio",
+     "inicio": 10.965,
+     "fin": 11.19
+    },
+    {
+     "texto": "pero",
+     "inicio": 11.44,
+     "fin": 11.614
+    },
+    {
+     "texto": "se",
+     "inicio": 11.625,
+     "fin": 11.755
+    },
+    {
+     "texto": "corre",
+     "inicio": 11.766,
+     "fin": 12.038
+    },
+    {
+     "texto": "al",
+     "inicio": 12.049,
+     "fin": 12.135
+    },
+    {
+     "texto": "lunes",
+     "inicio": 12.146,
+     "fin": 12.451
+    },
+    {
+     "texto": "12",
+     "inicio": 12.462,
+     "fin": 12.777
+    }
+   ]
+  },
+  {
+   "texto": "Así, el año queda con diecinueve festivos.",
+   "inicio": 12.925,
+   "fin": 15.379,
+   "palabras": [
+    {
+     "texto": "Así",
+     "inicio": 12.925,
+     "fin": 13.231
+    },
+    {
+     "texto": "el",
+     "inicio": 13.513,
+     "fin": 13.633
+    },
+    {
+     "texto": "año",
+     "inicio": 13.644,
+     "fin": 13.861
+    },
+    {
+     "texto": "queda",
+     "inicio": 13.872,
+     "fin": 14.122
+    },
+    {
+     "texto": "con",
+     "inicio": 14.133,
+     "fin": 14.285
+    },
+    {
+     "texto": "diecinueve",
+     "inicio": 14.296,
+     "fin": 14.774
+    },
+    {
+     "texto": "festivos",
+     "inicio": 14.785,
+     "fin": 15.379
+    }
+   ]
+  },
+  {
+   "texto": "La mala: el Día del Trabajo, el 7 de agosto y Navidad caen sábado, y no se corren.",
+   "inicio": 15.499,
+   "fin": 20.3,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 15.499,
+     "fin": 15.562
+    },
+    {
+     "texto": "mala",
+     "inicio": 15.573,
+     "fin": 15.899
+    },
+    {
+     "texto": "el",
+     "inicio": 16.127,
+     "fin": 16.28
+    },
+    {
+     "texto": "Día",
+     "inicio": 16.291,
+     "fin": 16.454
+    },
+    {
+     "texto": "del",
+     "inicio": 16.464,
+     "fin": 16.617
+    },
+    {
+     "texto": "Trabajo",
+     "inicio": 16.627,
+     "fin": 17.041
+    },
+    {
+     "texto": "el",
+     "inicio": 17.291,
+     "fin": 17.443
+    },
+    {
+     "texto": "7",
+     "inicio": 17.454,
+     "fin": 17.689
+    },
+    {
+     "texto": "de",
+     "inicio": 17.689,
+     "fin": 17.925
+    },
+    {
+     "texto": "agosto",
+     "inicio": 17.925,
+     "fin": 18.16
+    },
+    {
+     "texto": "y",
+     "inicio": 18.171,
+     "fin": 18.204
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 18.214,
+     "fin": 18.606
+    },
+    {
+     "texto": "caen",
+     "inicio": 18.617,
+     "fin": 18.856
+    },
+    {
+     "texto": "sábado",
+     "inicio": 18.867,
+     "fin": 19.28
+    },
+    {
+     "texto": "y",
+     "inicio": 19.475,
+     "fin": 19.551
+    },
+    {
+     "texto": "no",
+     "inicio": 19.562,
+     "fin": 19.714
+    },
+    {
+     "texto": "se",
+     "inicio": 19.725,
+     "fin": 19.856
+    },
+    {
+     "texto": "corren",
+     "inicio": 19.867,
+     "fin": 20.28
+    }
+   ]
+  },
+  {
+   "texto": "Aun así hay trece fines de semana largos.",
+   "inicio": 20.42,
+   "fin": 22.462,
+   "palabras": [
+    {
+     "texto": "Aun",
+     "inicio": 20.42,
+     "fin": 20.589
+    },
+    {
+     "texto": "así",
+     "inicio": 20.599,
+     "fin": 20.817
+    },
+    {
+     "texto": "hay",
+     "inicio": 20.828,
+     "fin": 20.936
+    },
+    {
+     "texto": "trece",
+     "inicio": 20.947,
+     "fin": 21.241
+    },
+    {
+     "texto": "fines",
+     "inicio": 21.252,
+     "fin": 21.556
+    },
+    {
+     "texto": "de",
+     "inicio": 21.567,
+     "fin": 21.632
+    },
+    {
+     "texto": "semana",
+     "inicio": 21.643,
+     "fin": 21.98
+    },
+    {
+     "texto": "largos",
+     "inicio": 21.991,
+     "fin": 22.462
+    }
+   ]
+  },
+  {
+   "texto": "El primero llega ya: Año Nuevo cae viernes y Reyes pasa al lunes 11 de enero.",
+   "inicio": 22.582,
+   "fin": 26.947,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 22.582,
+     "fin": 22.666
+    },
+    {
+     "texto": "primero",
+     "inicio": 22.677,
+     "fin": 22.992
+    },
+    {
+     "texto": "llega",
+     "inicio": 23.003,
+     "fin": 23.253
+    },
+    {
+     "texto": "ya",
+     "inicio": 23.264,
+     "fin": 23.481
+    },
+    {
+     "texto": "Año",
+     "inicio": 23.72,
+     "fin": 23.949
+    },
+    {
+     "texto": "Nuevo",
+     "inicio": 23.96,
+     "fin": 24.231
+    },
+    {
+     "texto": "cae",
+     "inicio": 24.242,
+     "fin": 24.481
+    },
+    {
+     "texto": "viernes",
+     "inicio": 24.492,
+     "fin": 24.894
+    },
+    {
+     "texto": "y",
+     "inicio": 24.905,
+     "fin": 24.96
+    },
+    {
+     "texto": "Reyes",
+     "inicio": 24.97,
+     "fin": 25.318
+    },
+    {
+     "texto": "pasa",
+     "inicio": 25.329,
+     "fin": 25.601
+    },
+    {
+     "texto": "al",
+     "inicio": 25.612,
+     "fin": 25.677
+    },
+    {
+     "texto": "lunes",
+     "inicio": 25.688,
+     "fin": 26.003
+    },
+    {
+     "texto": "11",
+     "inicio": 26.003,
+     "fin": 26.318
+    },
+    {
+     "texto": "de",
+     "inicio": 26.318,
+     "fin": 26.633
+    },
+    {
+     "texto": "enero",
+     "inicio": 26.633,
+     "fin": 26.947
+    }
+   ]
+  },
+  {
+   "texto": "El más largo es Semana Santa: jueves 25 y viernes 26 de marzo.",
+   "inicio": 27.067,
+   "fin": 31.223,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 27.067,
+     "fin": 27.142
+    },
+    {
+     "texto": "más",
+     "inicio": 27.153,
+     "fin": 27.381
+    },
+    {
+     "texto": "largo",
+     "inicio": 27.392,
+     "fin": 27.663
+    },
+    {
+     "texto": "es",
+     "inicio": 27.674,
+     "fin": 27.739
+    },
+    {
+     "texto": "Semana",
+     "inicio": 27.75,
+     "fin": 28.044
+    },
+    {
+     "texto": "Santa",
+     "inicio": 28.055,
+     "fin": 28.435
+    },
+    {
+     "texto": "jueves",
+     "inicio": 28.696,
+     "fin": 29.0
+    },
+    {
+     "texto": "25",
+     "inicio": 29.011,
+     "fin": 29.533
+    },
+    {
+     "texto": "y",
+     "inicio": 29.544,
+     "fin": 29.587
+    },
+    {
+     "texto": "viernes",
+     "inicio": 29.598,
+     "fin": 30.003
+    },
+    {
+     "texto": "26",
+     "inicio": 30.003,
+     "fin": 30.408
+    },
+    {
+     "texto": "de",
+     "inicio": 30.408,
+     "fin": 30.813
+    },
+    {
+     "texto": "marzo",
+     "inicio": 30.813,
+     "fin": 31.218
+    }
+   ]
+  },
+  {
+   "texto": "Julio es el mes estrella: lunes 5, lunes 12 y martes 20.",
+   "inicio": 31.343,
+   "fin": 35.022,
+   "palabras": [
+    {
+     "texto": "Julio",
+     "inicio": 31.343,
+     "fin": 31.633
+    },
+    {
+     "texto": "es",
+     "inicio": 31.644,
+     "fin": 31.764
+    },
+    {
+     "texto": "el",
+     "inicio": 31.774,
+     "fin": 31.861
+    },
+    {
+     "texto": "mes",
+     "inicio": 31.872,
+     "fin": 32.057
+    },
+    {
+     "texto": "estrella",
+     "inicio": 32.068,
+     "fin": 32.481
+    },
+    {
+     "texto": "lunes",
+     "inicio": 32.774,
+     "fin": 32.992
+    },
+    {
+     "texto": "5",
+     "inicio": 33.003,
+     "fin": 33.34
+    },
+    {
+     "texto": "lunes",
+     "inicio": 33.611,
+     "fin": 33.894
+    },
+    {
+     "texto": "12",
+     "inicio": 33.905,
+     "fin": 34.177
+    },
+    {
+     "texto": "y",
+     "inicio": 34.187,
+     "fin": 34.253
+    },
+    {
+     "texto": "martes",
+     "inicio": 34.264,
+     "fin": 34.644
+    },
+    {
+     "texto": "20",
+     "inicio": 34.655,
+     "fin": 35.003
+    }
+   ]
+  },
+  {
+   "texto": "Y febrero, abril y septiembre no tienen ni un festivo.",
+   "inicio": 35.142,
+   "fin": 37.964,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 35.142,
+     "fin": 35.161
+    },
+    {
+     "texto": "febrero",
+     "inicio": 35.172,
+     "fin": 35.607
+    },
+    {
+     "texto": "abril",
+     "inicio": 35.824,
+     "fin": 36.14
+    },
+    {
+     "texto": "y",
+     "inicio": 36.15,
+     "fin": 36.183
+    },
+    {
+     "texto": "septiembre",
+     "inicio": 36.194,
+     "fin": 36.694
+    },
+    {
+     "texto": "no",
+     "inicio": 36.705,
+     "fin": 36.879
+    },
+    {
+     "texto": "tienen",
+     "inicio": 36.89,
+     "fin": 37.216
+    },
+    {
+     "texto": "ni",
+     "inicio": 37.227,
+     "fin": 37.346
+    },
+    {
+     "texto": "un",
+     "inicio": 37.357,
+     "fin": 37.477
+    },
+    {
+     "texto": "festivo",
+     "inicio": 37.487,
+     "fin": 37.964
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué puente vas a aprovechar? Guárdalo.",
+   "inicio": 38.084,
+   "fin": 40.592,
+   "palabras": [
+    {
+     "texto": "Qué",
+     "inicio": 38.084,
+     "fin": 38.12
+    },
+    {
+     "texto": "puente",
+     "inicio": 38.131,
+     "fin": 38.413
+    },
+    {
+     "texto": "vas",
+     "inicio": 38.424,
+     "fin": 38.642
+    },
+    {
+     "texto": "a",
+     "inicio": 38.652,
+     "fin": 38.696
+    },
+    {
+     "texto": "aprovechar",
+     "inicio": 38.707,
+     "fin": 39.305
+    },
+    {
+     "texto": "Guárdalo",
+     "inicio": 40.048,
+     "fin": 40.581
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 40.712,
+   "fin": 46.308,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 40.712,
+     "fin": 40.902
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 40.913,
+     "fin": 41.337
+    },
+    {
+     "texto": "Natural",
+     "inicio": 41.348,
+     "fin": 41.805
+    },
+    {
+     "texto": "Y",
+     "inicio": 42.548,
+     "fin": 42.678
+    },
+    {
+     "texto": "tú",
+     "inicio": 42.689,
+     "fin": 42.918
+    },
+    {
+     "texto": "qué",
+     "inicio": 43.168,
+     "fin": 43.276
+    },
+    {
+     "texto": "tan",
+     "inicio": 43.287,
+     "fin": 43.428
+    },
+    {
+     "texto": "curioso",
+     "inicio": 43.439,
+     "fin": 43.885
+    },
+    {
+     "texto": "eres",
+     "inicio": 43.896,
+     "fin": 44.287
+    },
+    {
+     "texto": "Te",
+     "inicio": 45.037,
+     "fin": 45.135
+    },
+    {
+     "texto": "leo",
+     "inicio": 45.146,
+     "fin": 45.363
+    },
+    {
+     "texto": "en",
+     "inicio": 45.374,
+     "fin": 45.428
+    },
+    {
+     "texto": "los",
+     "inicio": 45.439,
+     "fin": 45.548
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 45.559,
+     "fin": 46.276
+    }
+   ]
+  }
+ ],
+ "duracion": 47.508
+}
