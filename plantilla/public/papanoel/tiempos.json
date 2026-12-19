@@ -1,0 +1,950 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Papá Noel se viste de rojo por culpa de Coca-Cola? Es uno de los mitos más repetidos de la Navidad. ¿Falso o verdadero?",
+   "inicio": 0.0,
+   "fin": 7.298,
+   "palabras": [
+    {
+     "texto": "Papá",
+     "inicio": 0.0,
+     "fin": 0.167
+    },
+    {
+     "texto": "Noel",
+     "inicio": 0.178,
+     "fin": 0.428
+    },
+    {
+     "texto": "se",
+     "inicio": 0.439,
+     "fin": 0.548
+    },
+    {
+     "texto": "viste",
+     "inicio": 0.559,
+     "fin": 0.83
+    },
+    {
+     "texto": "de",
+     "inicio": 0.841,
+     "fin": 0.939
+    },
+    {
+     "texto": "rojo",
+     "inicio": 0.95,
+     "fin": 1.254
+    },
+    {
+     "texto": "por",
+     "inicio": 1.265,
+     "fin": 1.428
+    },
+    {
+     "texto": "culpa",
+     "inicio": 1.439,
+     "fin": 1.711
+    },
+    {
+     "texto": "de",
+     "inicio": 1.722,
+     "fin": 1.83
+    },
+    {
+     "texto": "Coca-Cola",
+     "inicio": 1.841,
+     "fin": 2.45
+    },
+    {
+     "texto": "Es",
+     "inicio": 3.194,
+     "fin": 3.367
+    },
+    {
+     "texto": "uno",
+     "inicio": 3.378,
+     "fin": 3.53
+    },
+    {
+     "texto": "de",
+     "inicio": 3.541,
+     "fin": 3.628
+    },
+    {
+     "texto": "los",
+     "inicio": 3.639,
+     "fin": 3.791
+    },
+    {
+     "texto": "mitos",
+     "inicio": 3.802,
+     "fin": 4.107
+    },
+    {
+     "texto": "más",
+     "inicio": 4.117,
+     "fin": 4.313
+    },
+    {
+     "texto": "repetidos",
+     "inicio": 4.324,
+     "fin": 4.813
+    },
+    {
+     "texto": "de",
+     "inicio": 4.824,
+     "fin": 4.889
+    },
+    {
+     "texto": "la",
+     "inicio": 4.9,
+     "fin": 4.965
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 4.976,
+     "fin": 5.465
+    },
+    {
+     "texto": "Falso",
+     "inicio": 6.215,
+     "fin": 6.639
+    },
+    {
+     "texto": "o",
+     "inicio": 6.65,
+     "fin": 6.726
+    },
+    {
+     "texto": "verdadero",
+     "inicio": 6.737,
+     "fin": 7.291
+    }
+   ]
+  },
+  {
+   "texto": "Papá Noel viene de San Nicolás de Bari, un obispo famoso por dar regalos.",
+   "inicio": 7.418,
+   "fin": 11.154,
+   "palabras": [
+    {
+     "texto": "Papá",
+     "inicio": 7.418,
+     "fin": 7.584
+    },
+    {
+     "texto": "Noel",
+     "inicio": 7.595,
+     "fin": 7.834
+    },
+    {
+     "texto": "viene",
+     "inicio": 7.845,
+     "fin": 8.062
+    },
+    {
+     "texto": "de",
+     "inicio": 8.073,
+     "fin": 8.171
+    },
+    {
+     "texto": "San",
+     "inicio": 8.182,
+     "fin": 8.334
+    },
+    {
+     "texto": "Nicolás",
+     "inicio": 8.345,
+     "fin": 8.725
+    },
+    {
+     "texto": "de",
+     "inicio": 8.736,
+     "fin": 8.802
+    },
+    {
+     "texto": "Bari",
+     "inicio": 8.812,
+     "fin": 9.084
+    },
+    {
+     "texto": "un",
+     "inicio": 9.378,
+     "fin": 9.454
+    },
+    {
+     "texto": "obispo",
+     "inicio": 9.465,
+     "fin": 9.823
+    },
+    {
+     "texto": "famoso",
+     "inicio": 9.834,
+     "fin": 10.236
+    },
+    {
+     "texto": "por",
+     "inicio": 10.247,
+     "fin": 10.421
+    },
+    {
+     "texto": "dar",
+     "inicio": 10.432,
+     "fin": 10.595
+    },
+    {
+     "texto": "regalos",
+     "inicio": 10.606,
+     "fin": 11.128
+    }
+   ]
+  },
+  {
+   "texto": "En el siglo diecinueve, el dibujante Thomas Nast lo hizo famoso en la revista Harper's Weekly. Su primer dibujo es de mil ochocientos sesenta y tres.",
+   "inicio": 11.274,
+   "fin": 19.304,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 11.274,
+     "fin": 11.341
+    },
+    {
+     "texto": "el",
+     "inicio": 11.352,
+     "fin": 11.461
+    },
+    {
+     "texto": "siglo",
+     "inicio": 11.472,
+     "fin": 11.754
+    },
+    {
+     "texto": "diecinueve",
+     "inicio": 11.765,
+     "fin": 12.298
+    },
+    {
+     "texto": "el",
+     "inicio": 12.559,
+     "fin": 12.678
+    },
+    {
+     "texto": "dibujante",
+     "inicio": 12.689,
+     "fin": 13.178
+    },
+    {
+     "texto": "Thomas",
+     "inicio": 13.189,
+     "fin": 13.504
+    },
+    {
+     "texto": "Nast",
+     "inicio": 13.515,
+     "fin": 13.787
+    },
+    {
+     "texto": "lo",
+     "inicio": 13.798,
+     "fin": 13.895
+    },
+    {
+     "texto": "hizo",
+     "inicio": 13.906,
+     "fin": 14.135
+    },
+    {
+     "texto": "famoso",
+     "inicio": 14.145,
+     "fin": 14.526
+    },
+    {
+     "texto": "en",
+     "inicio": 14.537,
+     "fin": 14.602
+    },
+    {
+     "texto": "la",
+     "inicio": 14.613,
+     "fin": 14.689
+    },
+    {
+     "texto": "revista",
+     "inicio": 14.7,
+     "fin": 15.102
+    },
+    {
+     "texto": "Harper's",
+     "inicio": 15.113,
+     "fin": 15.493
+    },
+    {
+     "texto": "Weekly",
+     "inicio": 15.504,
+     "fin": 15.874
+    },
+    {
+     "texto": "Su",
+     "inicio": 16.617,
+     "fin": 16.813
+    },
+    {
+     "texto": "primer",
+     "inicio": 16.824,
+     "fin": 17.117
+    },
+    {
+     "texto": "dibujo",
+     "inicio": 17.128,
+     "fin": 17.487
+    },
+    {
+     "texto": "es",
+     "inicio": 17.498,
+     "fin": 17.606
+    },
+    {
+     "texto": "de",
+     "inicio": 17.617,
+     "fin": 17.682
+    },
+    {
+     "texto": "mil",
+     "inicio": 17.693,
+     "fin": 17.878
+    },
+    {
+     "texto": "ochocientos",
+     "inicio": 17.889,
+     "fin": 18.432
+    },
+    {
+     "texto": "sesenta",
+     "inicio": 18.443,
+     "fin": 18.791
+    },
+    {
+     "texto": "y",
+     "inicio": 18.802,
+     "fin": 18.856
+    },
+    {
+     "texto": "tres",
+     "inicio": 18.867,
+     "fin": 19.269
+    }
+   ]
+  },
+  {
+   "texto": "Y Nast ya lo dibujaba con traje rojo, detalles blancos, gorro y cinturón negro.",
+   "inicio": 19.424,
+   "fin": 23.747,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 19.424,
+     "fin": 19.483
+    },
+    {
+     "texto": "Nast",
+     "inicio": 19.494,
+     "fin": 19.766
+    },
+    {
+     "texto": "ya",
+     "inicio": 19.777,
+     "fin": 19.907
+    },
+    {
+     "texto": "lo",
+     "inicio": 19.918,
+     "fin": 20.005
+    },
+    {
+     "texto": "dibujaba",
+     "inicio": 20.016,
+     "fin": 20.45
+    },
+    {
+     "texto": "con",
+     "inicio": 20.461,
+     "fin": 20.635
+    },
+    {
+     "texto": "traje",
+     "inicio": 20.646,
+     "fin": 20.929
+    },
+    {
+     "texto": "rojo",
+     "inicio": 20.94,
+     "fin": 21.266
+    },
+    {
+     "texto": "detalles",
+     "inicio": 21.516,
+     "fin": 21.918
+    },
+    {
+     "texto": "blancos",
+     "inicio": 21.929,
+     "fin": 22.353
+    },
+    {
+     "texto": "gorro",
+     "inicio": 22.581,
+     "fin": 22.853
+    },
+    {
+     "texto": "y",
+     "inicio": 22.863,
+     "fin": 22.907
+    },
+    {
+     "texto": "cinturón",
+     "inicio": 22.918,
+     "fin": 23.396
+    },
+    {
+     "texto": "negro",
+     "inicio": 23.407,
+     "fin": 23.747
+    }
+   ]
+  },
+  {
+   "texto": "Antes de Coca-Cola, Papá Noel ya aparecía vestido de rojo en postales y en publicidad.",
+   "inicio": 23.867,
+   "fin": 28.445,
+   "palabras": [
+    {
+     "texto": "Antes",
+     "inicio": 23.867,
+     "fin": 24.121
+    },
+    {
+     "texto": "de",
+     "inicio": 24.132,
+     "fin": 24.208
+    },
+    {
+     "texto": "Coca-Cola",
+     "inicio": 24.219,
+     "fin": 24.806
+    },
+    {
+     "texto": "Papá",
+     "inicio": 25.056,
+     "fin": 25.306
+    },
+    {
+     "texto": "Noel",
+     "inicio": 25.316,
+     "fin": 25.599
+    },
+    {
+     "texto": "ya",
+     "inicio": 25.61,
+     "fin": 25.762
+    },
+    {
+     "texto": "aparecía",
+     "inicio": 25.773,
+     "fin": 26.229
+    },
+    {
+     "texto": "vestido",
+     "inicio": 26.24,
+     "fin": 26.599
+    },
+    {
+     "texto": "de",
+     "inicio": 26.61,
+     "fin": 26.697
+    },
+    {
+     "texto": "rojo",
+     "inicio": 26.708,
+     "fin": 26.99
+    },
+    {
+     "texto": "en",
+     "inicio": 27.001,
+     "fin": 27.077
+    },
+    {
+     "texto": "postales",
+     "inicio": 27.088,
+     "fin": 27.632
+    },
+    {
+     "texto": "y",
+     "inicio": 27.642,
+     "fin": 27.719
+    },
+    {
+     "texto": "en",
+     "inicio": 27.729,
+     "fin": 27.816
+    },
+    {
+     "texto": "publicidad",
+     "inicio": 27.827,
+     "fin": 28.445
+    }
+   ]
+  },
+  {
+   "texto": "Coca-Cola llegó en mil novecientos treinta y uno, cuando le encargó al ilustrador Haddon Sundblom un Papá Noel cálido y sonriente.",
+   "inicio": 28.565,
+   "fin": 34.555,
+   "palabras": [
+    {
+     "texto": "Coca-Cola",
+     "inicio": 28.565,
+     "fin": 28.963
+    },
+    {
+     "texto": "llegó",
+     "inicio": 28.974,
+     "fin": 29.234
+    },
+    {
+     "texto": "en",
+     "inicio": 29.245,
+     "fin": 29.332
+    },
+    {
+     "texto": "mil",
+     "inicio": 29.343,
+     "fin": 29.506
+    },
+    {
+     "texto": "novecientos",
+     "inicio": 29.517,
+     "fin": 30.039
+    },
+    {
+     "texto": "treinta",
+     "inicio": 30.05,
+     "fin": 30.311
+    },
+    {
+     "texto": "y",
+     "inicio": 30.321,
+     "fin": 30.387
+    },
+    {
+     "texto": "uno",
+     "inicio": 30.398,
+     "fin": 30.637
+    },
+    {
+     "texto": "cuando",
+     "inicio": 30.887,
+     "fin": 31.115
+    },
+    {
+     "texto": "le",
+     "inicio": 31.126,
+     "fin": 31.191
+    },
+    {
+     "texto": "encargó",
+     "inicio": 31.202,
+     "fin": 31.571
+    },
+    {
+     "texto": "al",
+     "inicio": 31.582,
+     "fin": 31.669
+    },
+    {
+     "texto": "ilustrador",
+     "inicio": 31.68,
+     "fin": 32.169
+    },
+    {
+     "texto": "Haddon",
+     "inicio": 32.18,
+     "fin": 32.463
+    },
+    {
+     "texto": "Sundblom",
+     "inicio": 32.474,
+     "fin": 32.865
+    },
+    {
+     "texto": "un",
+     "inicio": 32.876,
+     "fin": 32.984
+    },
+    {
+     "texto": "Papá",
+     "inicio": 32.995,
+     "fin": 33.245
+    },
+    {
+     "texto": "Noel",
+     "inicio": 33.256,
+     "fin": 33.528
+    },
+    {
+     "texto": "cálido",
+     "inicio": 33.539,
+     "fin": 33.898
+    },
+    {
+     "texto": "y",
+     "inicio": 33.908,
+     "fin": 33.952
+    },
+    {
+     "texto": "sonriente",
+     "inicio": 33.963,
+     "fin": 34.555
+    }
+   ]
+  },
+  {
+   "texto": "Sundblom lo pintó para la marca durante treinta y tres años.",
+   "inicio": 34.675,
+   "fin": 37.49,
+   "palabras": [
+    {
+     "texto": "Sundblom",
+     "inicio": 34.675,
+     "fin": 35.056
+    },
+    {
+     "texto": "lo",
+     "inicio": 35.066,
+     "fin": 35.164
+    },
+    {
+     "texto": "pintó",
+     "inicio": 35.175,
+     "fin": 35.479
+    },
+    {
+     "texto": "para",
+     "inicio": 35.49,
+     "fin": 35.675
+    },
+    {
+     "texto": "la",
+     "inicio": 35.686,
+     "fin": 35.773
+    },
+    {
+     "texto": "marca",
+     "inicio": 35.784,
+     "fin": 36.077
+    },
+    {
+     "texto": "durante",
+     "inicio": 36.088,
+     "fin": 36.447
+    },
+    {
+     "texto": "treinta",
+     "inicio": 36.458,
+     "fin": 36.708
+    },
+    {
+     "texto": "y",
+     "inicio": 36.719,
+     "fin": 36.773
+    },
+    {
+     "texto": "tres",
+     "inicio": 36.784,
+     "fin": 37.034
+    },
+    {
+     "texto": "años",
+     "inicio": 37.045,
+     "fin": 37.458
+    }
+   ]
+  },
+  {
+   "texto": "Veredicto: falso. Coca-Cola no inventó a Papá Noel ni lo vistió de rojo. Pero sí hizo famosa su imagen en todo el mundo.",
+   "inicio": 37.61,
+   "fin": 45.145,
+   "palabras": [
+    {
+     "texto": "Veredicto",
+     "inicio": 37.61,
+     "fin": 38.129
+    },
+    {
+     "texto": "falso",
+     "inicio": 38.39,
+     "fin": 38.814
+    },
+    {
+     "texto": "Coca-Cola",
+     "inicio": 39.558,
+     "fin": 40.047
+    },
+    {
+     "texto": "no",
+     "inicio": 40.058,
+     "fin": 40.188
+    },
+    {
+     "texto": "inventó",
+     "inicio": 40.199,
+     "fin": 40.579
+    },
+    {
+     "texto": "a",
+     "inicio": 40.59,
+     "fin": 40.634
+    },
+    {
+     "texto": "Papá",
+     "inicio": 40.645,
+     "fin": 40.884
+    },
+    {
+     "texto": "Noel",
+     "inicio": 40.895,
+     "fin": 41.177
+    },
+    {
+     "texto": "ni",
+     "inicio": 41.188,
+     "fin": 41.286
+    },
+    {
+     "texto": "lo",
+     "inicio": 41.297,
+     "fin": 41.395
+    },
+    {
+     "texto": "vistió",
+     "inicio": 41.405,
+     "fin": 41.71
+    },
+    {
+     "texto": "de",
+     "inicio": 41.721,
+     "fin": 41.808
+    },
+    {
+     "texto": "rojo",
+     "inicio": 41.819,
+     "fin": 42.166
+    },
+    {
+     "texto": "Pero",
+     "inicio": 42.916,
+     "fin": 43.09
+    },
+    {
+     "texto": "sí",
+     "inicio": 43.101,
+     "fin": 43.253
+    },
+    {
+     "texto": "hizo",
+     "inicio": 43.264,
+     "fin": 43.482
+    },
+    {
+     "texto": "famosa",
+     "inicio": 43.492,
+     "fin": 43.851
+    },
+    {
+     "texto": "su",
+     "inicio": 43.862,
+     "fin": 43.96
+    },
+    {
+     "texto": "imagen",
+     "inicio": 43.971,
+     "fin": 44.329
+    },
+    {
+     "texto": "en",
+     "inicio": 44.34,
+     "fin": 44.471
+    },
+    {
+     "texto": "todo",
+     "inicio": 44.482,
+     "fin": 44.699
+    },
+    {
+     "texto": "el",
+     "inicio": 44.71,
+     "fin": 44.775
+    },
+    {
+     "texto": "mundo",
+     "inicio": 44.786,
+     "fin": 45.145
+    }
+   ]
+  },
+  {
+   "texto": "Y en tu casa, ¿quién trae los regalos: el Niño Dios o Papá Noel?",
+   "inicio": 45.265,
+   "fin": 48.87,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 45.265,
+     "fin": 45.317
+    },
+    {
+     "texto": "en",
+     "inicio": 45.328,
+     "fin": 45.415
+    },
+    {
+     "texto": "tu",
+     "inicio": 45.426,
+     "fin": 45.524
+    },
+    {
+     "texto": "casa",
+     "inicio": 45.535,
+     "fin": 45.893
+    },
+    {
+     "texto": "quién",
+     "inicio": 46.154,
+     "fin": 46.371
+    },
+    {
+     "texto": "trae",
+     "inicio": 46.382,
+     "fin": 46.621
+    },
+    {
+     "texto": "los",
+     "inicio": 46.632,
+     "fin": 46.785
+    },
+    {
+     "texto": "regalos",
+     "inicio": 46.795,
+     "fin": 47.241
+    },
+    {
+     "texto": "el",
+     "inicio": 47.448,
+     "fin": 47.6
+    },
+    {
+     "texto": "Niño",
+     "inicio": 47.611,
+     "fin": 47.861
+    },
+    {
+     "texto": "Dios",
+     "inicio": 47.871,
+     "fin": 48.154
+    },
+    {
+     "texto": "o",
+     "inicio": 48.165,
+     "fin": 48.219
+    },
+    {
+     "texto": "Papá",
+     "inicio": 48.23,
+     "fin": 48.48
+    },
+    {
+     "texto": "Noel",
+     "inicio": 48.491,
+     "fin": 48.85
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 48.99,
+   "fin": 54.586,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 48.99,
+     "fin": 49.181
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 49.192,
+     "fin": 49.615
+    },
+    {
+     "texto": "Natural",
+     "inicio": 49.626,
+     "fin": 50.083
+    },
+    {
+     "texto": "Y",
+     "inicio": 50.826,
+     "fin": 50.957
+    },
+    {
+     "texto": "tú",
+     "inicio": 50.968,
+     "fin": 51.196
+    },
+    {
+     "texto": "qué",
+     "inicio": 51.446,
+     "fin": 51.555
+    },
+    {
+     "texto": "tan",
+     "inicio": 51.565,
+     "fin": 51.707
+    },
+    {
+     "texto": "curioso",
+     "inicio": 51.718,
+     "fin": 52.163
+    },
+    {
+     "texto": "eres",
+     "inicio": 52.174,
+     "fin": 52.565
+    },
+    {
+     "texto": "Te",
+     "inicio": 53.315,
+     "fin": 53.413
+    },
+    {
+     "texto": "leo",
+     "inicio": 53.424,
+     "fin": 53.642
+    },
+    {
+     "texto": "en",
+     "inicio": 53.652,
+     "fin": 53.707
+    },
+    {
+     "texto": "los",
+     "inicio": 53.718,
+     "fin": 53.826
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 53.837,
+     "fin": 54.555
+    }
+   ]
+  }
+ ],
+ "duracion": 55.786
+}

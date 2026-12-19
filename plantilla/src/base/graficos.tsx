@@ -499,7 +499,9 @@ export const cifra = (v: number, dec = 0) => {
 /** Cifra grande que cuenta de `desde` a `hasta` (con decimales, prefijo y sufijo). */
 export const Cifra: React.FC<{
   hasta: number; desde?: number; at: number; dur?: number; dec?: number; prefijo?: string; sufijo?: string; color?: string; tam?: number;
-}> = ({ hasta, desde = 0, at, dur = 36, dec = 0, prefijo = "", sufijo = "", color = C.oro, tam = 200 }) => {
+  /** false para años (1863 y no 1.863). */
+  miles?: boolean;
+}> = ({ hasta, desde = 0, at, dur = 36, dec = 0, prefijo = "", sufijo = "", color = C.oro, tam = 200, miles = true }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const v = interpolate(f, [at, at + dur], [desde, hasta], { ...clamp, easing: suave });
@@ -512,7 +514,7 @@ export const Cifra: React.FC<{
       <div style={{ fontFamily: bebas, fontSize: tam, lineHeight: 1, whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums", color: "transparent",
         backgroundImage: `linear-gradient(100deg, ${color} 0%, ${color} ${barrido - 12}%, #ffffff ${barrido}%, ${color} ${barrido + 12}%, ${color} 100%)`,
         WebkitBackgroundClip: "text", backgroundClip: "text" }}>
-        {prefijo}{cifra(v, dec)}{sufijo}
+        {prefijo}{miles ? cifra(v, dec) : v.toFixed(dec).replace(".", ",")}{sufijo}
       </div>
     </div>
   );
@@ -708,5 +710,135 @@ export const Contenedor: React.FC<Ico> = ({ s = 200, c = "#e8603c" }) => (
   <svg width={s} height={s * 0.6} viewBox="0 0 100 60">
     <rect x="4" y="6" width="92" height="48" rx="3" fill={c} {...sw} />
     {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${14 + i * 9} 12 V48`} stroke={T} strokeWidth="2.5" strokeOpacity={0.5} />)}
+  </svg>
+);
+
+// ---------- Personas y Navidad ----------
+
+/** Pareja de abuelos. */
+export const Abuelos: React.FC<Ico> = ({ s = 220 }) => (
+  <svg width={s} height={s * 0.8} viewBox="0 0 125 100">
+    {/* abuela */}
+    <circle cx="36" cy="40" r="22" fill="#f2c6a0" {...sw} />
+    <path d="M14 38 Q16 14 36 14 Q56 14 58 38 Q50 26 36 26 Q22 26 14 38 Z" fill="#e9e9f2" {...sw} strokeWidth={4} />
+    <circle cx="36" cy="12" r="8" fill="#e9e9f2" {...sw} strokeWidth={4} />
+    <circle cx="28" cy="42" r="6" fill="none" stroke={T} strokeWidth="3" /><circle cx="44" cy="42" r="6" fill="none" stroke={T} strokeWidth="3" />
+    <path d="M30 52 Q36 57 42 52" fill="none" stroke={T} strokeWidth="3" strokeLinecap="round" />
+    <path d="M12 98 Q14 66 36 66 Q58 66 60 98 Z" fill="#c45a8a" {...sw} />
+    {/* abuelo */}
+    <circle cx="88" cy="42" r="22" fill="#e8b48a" {...sw} />
+    <path d="M68 36 Q70 26 76 24 M108 36 Q106 26 100 24" fill="none" stroke="#e9e9f2" strokeWidth="7" strokeLinecap="round" />
+    <path d="M78 54 Q88 64 98 54 Q96 66 88 66 Q80 66 78 54 Z" fill="#e9e9f2" {...sw} strokeWidth={3} />
+    <circle cx="81" cy="42" r="3" fill={T} /><circle cx="95" cy="42" r="3" fill={T} />
+    <path d="M64 98 Q66 68 88 68 Q110 68 112 98 Z" fill="#3d6fb0" {...sw} />
+  </svg>
+);
+
+export const Lupa: React.FC<Ico> = ({ s = 160 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M62 62 L90 90" stroke="#8a5a3a" strokeWidth="12" strokeLinecap="round" />
+    <path d="M62 62 L90 90" stroke={T} strokeWidth="16" strokeLinecap="round" opacity={0.25} />
+    <circle cx="40" cy="40" r="28" fill="#bfe7ff" fillOpacity={0.35} {...sw} strokeWidth={7} />
+    <path d="M26 30 Q30 20 40 18" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" />
+  </svg>
+);
+
+/** Cara de Papá Noel genérica (personaje tradicional). */
+export const PapaNoel: React.FC<Ico & { guino?: boolean }> = ({ s = 220, guino = false }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M22 42 Q30 8 64 12 Q84 16 88 40 Z" fill="#d62839" {...sw} />
+    <circle cx="90" cy="44" r="8" fill="#fff" {...sw} strokeWidth={4} />
+    <circle cx="50" cy="58" r="24" fill="#f6c9a4" {...sw} />
+    <path d="M20 58 Q22 96 50 96 Q78 96 80 58 Q70 74 50 74 Q30 74 20 58 Z" fill="#fff" {...sw} />
+    <path d="M36 72 Q50 64 64 72 Q56 78 50 74 Q44 78 36 72 Z" fill="#fff" {...sw} strokeWidth={3} />
+    <rect x="18" y="38" width="66" height="12" rx="6" fill="#fff" {...sw} strokeWidth={4} />
+    {guino ? <path d="M38 58 Q42 55 46 58" fill="none" stroke={T} strokeWidth="3.5" strokeLinecap="round" /> : <circle cx="42" cy="58" r="3.5" fill={T} />}
+    <circle cx="58" cy="58" r="3.5" fill={T} />
+    <circle cx="50" cy="66" r="4.5" fill="#f08c8c" {...sw} strokeWidth={2.5} />
+  </svg>
+);
+
+export const Iglesia: React.FC<Ico> = ({ s = 180, c = "#e9dcc0" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 4 V16 M45 9 H55" stroke={T} strokeWidth="4" strokeLinecap="round" />
+    <path d="M36 34 L50 16 L64 34 Z" fill="#c0392b" {...sw} />
+    <rect x="38" y="34" width="24" height="56" fill={c} {...sw} />
+    <path d="M10 56 L38 40 V90 H10 Z M90 56 L62 40 V90 H90 Z" fill={c} {...sw} />
+    <path d="M44 90 V70 Q50 62 56 70 V90" fill="#8a5a3a" {...sw} strokeWidth={4} />
+    <circle cx="50" cy="48" r="5" fill="#bfe7ff" {...sw} strokeWidth={3} />
+  </svg>
+);
+
+export const Regalo: React.FC<Ico> = ({ s = 170, c = "#d62839" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="14" y="40" width="72" height="50" rx="4" fill={c} {...sw} />
+    <rect x="10" y="28" width="80" height="16" rx="4" fill={c} {...sw} />
+    <path d="M50 28 V90" stroke="#ffd36b" strokeWidth="10" /><path d="M50 28 V90" stroke={T} strokeWidth="0" />
+    <path d="M50 28 Q34 6 26 18 Q22 28 50 28 Q78 28 74 18 Q66 6 50 28 Z" fill="#ffd36b" {...sw} strokeWidth={4} />
+  </svg>
+);
+
+export const Abrigo: React.FC<Ico> = ({ s = 160, c = "#d62839" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M34 12 L50 22 L66 12 L88 26 L84 62 L74 58 V92 H26 V58 L16 62 L12 26 Z" fill={c} {...sw} />
+    <path d="M50 22 V92" stroke="#fff" strokeWidth="9" /><path d="M26 86 H74" stroke="#fff" strokeWidth="9" />
+    <rect x="26" y="54" width="48" height="9" fill="#222" />
+  </svg>
+);
+
+export const Gorro: React.FC<Ico> = ({ s = 160 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M18 70 Q26 18 60 16 Q80 18 84 50 L72 46 Q64 30 54 34 Q40 40 38 70 Z" fill="#d62839" {...sw} />
+    <circle cx="84" cy="54" r="9" fill="#fff" {...sw} strokeWidth={4} />
+    <rect x="12" y="66" width="72" height="18" rx="9" fill="#fff" {...sw} />
+  </svg>
+);
+
+export const Cinturon: React.FC<Ico> = ({ s = 160 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="6" y="38" width="88" height="24" rx="5" fill="#1d1d24" {...sw} />
+    <rect x="36" y="32" width="28" height="36" rx="4" fill="none" stroke="#ffd36b" strokeWidth="7" />
+    <path d="M50 42 V58" stroke="#ffd36b" strokeWidth="5" />
+  </svg>
+);
+
+/** Postal antigua. */
+export const Postal: React.FC<Ico> = ({ s = 170 }) => (
+  <svg width={s} height={s * 0.75} viewBox="0 0 100 75">
+    <rect x="4" y="4" width="92" height="67" rx="4" fill="#f4ead2" {...sw} />
+    <rect x="10" y="10" width="40" height="55" rx="3" fill="#d62839" stroke={T} strokeWidth="3" />
+    <circle cx="30" cy="30" r="8" fill="#f6c9a4" /><path d="M20 50 Q30 38 40 50 V60 H20 Z" fill="#fff" />
+    <path d="M58 30 H88 M58 42 H88 M58 54 H80" stroke="#9b8d6e" strokeWidth="3" />
+    <rect x="76" y="10" width="14" height="14" fill="#2e9c5a" stroke={T} strokeWidth="2" />
+  </svg>
+);
+
+export const Periodico: React.FC<Ico> = ({ s = 170 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="10" y="14" width="80" height="72" rx="4" fill="#f4ead2" {...sw} />
+    <rect x="18" y="22" width="64" height="10" fill={T} />
+    <rect x="18" y="38" width="28" height="30" fill="#d62839" stroke={T} strokeWidth="3" />
+    <path d="M52 40 H82 M52 48 H82 M52 56 H82 M52 64 H82 M18 76 H82" stroke="#9b8d6e" strokeWidth="3.5" />
+  </svg>
+);
+
+export const Paleta: React.FC<Ico> = ({ s = 170 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 10 Q90 12 90 46 Q90 64 72 62 Q60 60 62 72 Q64 90 46 90 Q10 88 10 50 Q12 12 50 10 Z" fill="#e7c9a0" {...sw} />
+    {[["#d62839", 32, 34], ["#ffd36b", 52, 26], ["#2e9c5a", 70, 38], ["#3d6fb0", 28, 58], ["#fff", 44, 72]].map(([c, x, y], i) => (
+      <circle key={i} cx={x as number} cy={y as number} r="7" fill={c as string} stroke={T} strokeWidth="3" />
+    ))}
+  </svg>
+);
+
+/** Niño Dios en el pesebre. */
+export const NinoDios: React.FC<Ico> = ({ s = 200 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <circle cx="50" cy="36" r="24" fill="none" stroke="#ffd36b" strokeWidth="4" strokeDasharray="4 6" />
+    <path d="M14 66 L22 90 M86 66 L78 90 M22 90 L86 66 M78 90 L14 66" stroke="#8a5a3a" strokeWidth="6" strokeLinecap="round" />
+    <path d="M14 62 Q50 82 86 62 L82 72 Q50 88 18 72 Z" fill="#e8b64c" {...sw} strokeWidth={4} />
+    <path d="M30 62 Q30 48 50 48 Q70 48 70 62 Q50 70 30 62 Z" fill="#fff" {...sw} strokeWidth={4} />
+    <circle cx="50" cy="40" r="12" fill="#f6c9a4" {...sw} strokeWidth={4} />
+    <path d="M45 41 Q47 43 49 41 M51 41 Q53 43 55 41" fill="none" stroke={T} strokeWidth="2" strokeLinecap="round" />
   </svg>
 );

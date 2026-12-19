@@ -1,0 +1,910 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Tus abuelos reciben Colombia Mayor? Este diciembre llega pago doble. Pero ojo con la letra pequeña del aumento a cuatrocientos mil.",
+   "inicio": 0.0,
+   "fin": 7.489,
+   "palabras": [
+    {
+     "texto": "Tus",
+     "inicio": 0.0,
+     "fin": 0.09
+    },
+    {
+     "texto": "abuelos",
+     "inicio": 0.101,
+     "fin": 0.449
+    },
+    {
+     "texto": "reciben",
+     "inicio": 0.46,
+     "fin": 0.84
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 0.851,
+     "fin": 1.221
+    },
+    {
+     "texto": "Mayor",
+     "inicio": 1.232,
+     "fin": 1.634
+    },
+    {
+     "texto": "Este",
+     "inicio": 2.377,
+     "fin": 2.627
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 2.638,
+     "fin": 3.062
+    },
+    {
+     "texto": "llega",
+     "inicio": 3.073,
+     "fin": 3.355
+    },
+    {
+     "texto": "pago",
+     "inicio": 3.366,
+     "fin": 3.627
+    },
+    {
+     "texto": "doble",
+     "inicio": 3.638,
+     "fin": 3.975
+    },
+    {
+     "texto": "Pero",
+     "inicio": 4.725,
+     "fin": 4.91
+    },
+    {
+     "texto": "ojo",
+     "inicio": 4.921,
+     "fin": 5.149
+    },
+    {
+     "texto": "con",
+     "inicio": 5.16,
+     "fin": 5.29
+    },
+    {
+     "texto": "la",
+     "inicio": 5.301,
+     "fin": 5.366
+    },
+    {
+     "texto": "letra",
+     "inicio": 5.377,
+     "fin": 5.66
+    },
+    {
+     "texto": "pequeña",
+     "inicio": 5.671,
+     "fin": 6.029
+    },
+    {
+     "texto": "del",
+     "inicio": 6.04,
+     "fin": 6.182
+    },
+    {
+     "texto": "aumento",
+     "inicio": 6.192,
+     "fin": 6.551
+    },
+    {
+     "texto": "a",
+     "inicio": 6.562,
+     "fin": 6.595
+    },
+    {
+     "texto": "cuatrocientos",
+     "inicio": 6.605,
+     "fin": 7.225
+    },
+    {
+     "texto": "mil",
+     "inicio": 7.236,
+     "fin": 7.464
+    }
+   ]
+  },
+  {
+   "texto": "El Gobierno anunció que dos coma ocho millones de adultos mayores recibirán un giro doble antes de Navidad.",
+   "inicio": 7.609,
+   "fin": 12.583,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 7.609,
+     "fin": 7.682
+    },
+    {
+     "texto": "Gobierno",
+     "inicio": 7.693,
+     "fin": 8.073
+    },
+    {
+     "texto": "anunció",
+     "inicio": 8.084,
+     "fin": 8.465
+    },
+    {
+     "texto": "que",
+     "inicio": 8.475,
+     "fin": 8.573
+    },
+    {
+     "texto": "dos",
+     "inicio": 8.584,
+     "fin": 8.801
+    },
+    {
+     "texto": "coma",
+     "inicio": 8.812,
+     "fin": 9.051
+    },
+    {
+     "texto": "ocho",
+     "inicio": 9.062,
+     "fin": 9.301
+    },
+    {
+     "texto": "millones",
+     "inicio": 9.312,
+     "fin": 9.693
+    },
+    {
+     "texto": "de",
+     "inicio": 9.704,
+     "fin": 9.758
+    },
+    {
+     "texto": "adultos",
+     "inicio": 9.769,
+     "fin": 10.138
+    },
+    {
+     "texto": "mayores",
+     "inicio": 10.149,
+     "fin": 10.551
+    },
+    {
+     "texto": "recibirán",
+     "inicio": 10.562,
+     "fin": 10.997
+    },
+    {
+     "texto": "un",
+     "inicio": 11.008,
+     "fin": 11.117
+    },
+    {
+     "texto": "giro",
+     "inicio": 11.128,
+     "fin": 11.399
+    },
+    {
+     "texto": "doble",
+     "inicio": 11.41,
+     "fin": 11.682
+    },
+    {
+     "texto": "antes",
+     "inicio": 11.693,
+     "fin": 12.008
+    },
+    {
+     "texto": "de",
+     "inicio": 12.019,
+     "fin": 12.084
+    },
+    {
+     "texto": "Navidad",
+     "inicio": 12.095,
+     "fin": 12.583
+    }
+   ]
+  },
+  {
+   "texto": "Serán hasta cuatrocientos sesenta mil pesos: el doble de los doscientos treinta mil que reciben cada mes.",
+   "inicio": 12.703,
+   "fin": 17.747,
+   "palabras": [
+    {
+     "texto": "Serán",
+     "inicio": 12.703,
+     "fin": 12.976
+    },
+    {
+     "texto": "hasta",
+     "inicio": 12.987,
+     "fin": 13.182
+    },
+    {
+     "texto": "cuatrocientos",
+     "inicio": 13.193,
+     "fin": 13.748
+    },
+    {
+     "texto": "sesenta",
+     "inicio": 13.758,
+     "fin": 14.106
+    },
+    {
+     "texto": "mil",
+     "inicio": 14.117,
+     "fin": 14.302
+    },
+    {
+     "texto": "pesos",
+     "inicio": 14.313,
+     "fin": 14.704
+    },
+    {
+     "texto": "el",
+     "inicio": 14.954,
+     "fin": 15.095
+    },
+    {
+     "texto": "doble",
+     "inicio": 15.106,
+     "fin": 15.335
+    },
+    {
+     "texto": "de",
+     "inicio": 15.345,
+     "fin": 15.432
+    },
+    {
+     "texto": "los",
+     "inicio": 15.443,
+     "fin": 15.574
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 15.585,
+     "fin": 16.019
+    },
+    {
+     "texto": "treinta",
+     "inicio": 16.03,
+     "fin": 16.291
+    },
+    {
+     "texto": "mil",
+     "inicio": 16.302,
+     "fin": 16.508
+    },
+    {
+     "texto": "que",
+     "inicio": 16.519,
+     "fin": 16.628
+    },
+    {
+     "texto": "reciben",
+     "inicio": 16.639,
+     "fin": 17.095
+    },
+    {
+     "texto": "cada",
+     "inicio": 17.106,
+     "fin": 17.345
+    },
+    {
+     "texto": "mes",
+     "inicio": 17.356,
+     "fin": 17.715
+    }
+   ]
+  },
+  {
+   "texto": "Los pagos empiezan el miércoles veintitrés de diciembre.",
+   "inicio": 17.867,
+   "fin": 20.352,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 17.867,
+     "fin": 17.992
+    },
+    {
+     "texto": "pagos",
+     "inicio": 18.003,
+     "fin": 18.296
+    },
+    {
+     "texto": "empiezan",
+     "inicio": 18.307,
+     "fin": 18.731
+    },
+    {
+     "texto": "el",
+     "inicio": 18.742,
+     "fin": 18.84
+    },
+    {
+     "texto": "miércoles",
+     "inicio": 18.851,
+     "fin": 19.285
+    },
+    {
+     "texto": "veintitrés",
+     "inicio": 19.296,
+     "fin": 19.774
+    },
+    {
+     "texto": "de",
+     "inicio": 19.785,
+     "fin": 19.84
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 19.851,
+     "fin": 20.352
+    }
+   ]
+  },
+  {
+   "texto": "Se pagará con uno coma un billones de pesos que aprobó el Congreso en la adición al presupuesto.",
+   "inicio": 20.472,
+   "fin": 24.644,
+   "palabras": [
+    {
+     "texto": "Se",
+     "inicio": 20.472,
+     "fin": 20.587
+    },
+    {
+     "texto": "pagará",
+     "inicio": 20.597,
+     "fin": 20.913
+    },
+    {
+     "texto": "con",
+     "inicio": 20.924,
+     "fin": 21.087
+    },
+    {
+     "texto": "uno",
+     "inicio": 21.097,
+     "fin": 21.282
+    },
+    {
+     "texto": "coma",
+     "inicio": 21.293,
+     "fin": 21.51
+    },
+    {
+     "texto": "un",
+     "inicio": 21.521,
+     "fin": 21.63
+    },
+    {
+     "texto": "billones",
+     "inicio": 21.641,
+     "fin": 22.032
+    },
+    {
+     "texto": "de",
+     "inicio": 22.043,
+     "fin": 22.119
+    },
+    {
+     "texto": "pesos",
+     "inicio": 22.13,
+     "fin": 22.467
+    },
+    {
+     "texto": "que",
+     "inicio": 22.478,
+     "fin": 22.565
+    },
+    {
+     "texto": "aprobó",
+     "inicio": 22.576,
+     "fin": 22.869
+    },
+    {
+     "texto": "el",
+     "inicio": 22.88,
+     "fin": 22.945
+    },
+    {
+     "texto": "Congreso",
+     "inicio": 22.956,
+     "fin": 23.38
+    },
+    {
+     "texto": "en",
+     "inicio": 23.391,
+     "fin": 23.456
+    },
+    {
+     "texto": "la",
+     "inicio": 23.467,
+     "fin": 23.543
+    },
+    {
+     "texto": "adición",
+     "inicio": 23.554,
+     "fin": 23.924
+    },
+    {
+     "texto": "al",
+     "inicio": 23.934,
+     "fin": 24.021
+    },
+    {
+     "texto": "presupuesto",
+     "inicio": 24.032,
+     "fin": 24.641
+    }
+   ]
+  },
+  {
+   "texto": "Y ahora, la letra pequeña: el subsidio subirá hasta cuatrocientos mil pesos al mes, pero de forma gradual.",
+   "inicio": 24.764,
+   "fin": 30.533,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 24.764,
+     "fin": 24.831
+    },
+    {
+     "texto": "ahora",
+     "inicio": 24.842,
+     "fin": 25.189
+    },
+    {
+     "texto": "la",
+     "inicio": 25.472,
+     "fin": 25.559
+    },
+    {
+     "texto": "letra",
+     "inicio": 25.57,
+     "fin": 25.842
+    },
+    {
+     "texto": "pequeña",
+     "inicio": 25.852,
+     "fin": 26.287
+    },
+    {
+     "texto": "el",
+     "inicio": 26.537,
+     "fin": 26.678
+    },
+    {
+     "texto": "subsidio",
+     "inicio": 26.689,
+     "fin": 27.135
+    },
+    {
+     "texto": "subirá",
+     "inicio": 27.146,
+     "fin": 27.505
+    },
+    {
+     "texto": "hasta",
+     "inicio": 27.515,
+     "fin": 27.711
+    },
+    {
+     "texto": "cuatrocientos",
+     "inicio": 27.722,
+     "fin": 28.331
+    },
+    {
+     "texto": "mil",
+     "inicio": 28.342,
+     "fin": 28.505
+    },
+    {
+     "texto": "pesos",
+     "inicio": 28.515,
+     "fin": 28.852
+    },
+    {
+     "texto": "al",
+     "inicio": 28.863,
+     "fin": 28.961
+    },
+    {
+     "texto": "mes",
+     "inicio": 28.972,
+     "fin": 29.265
+    },
+    {
+     "texto": "pero",
+     "inicio": 29.483,
+     "fin": 29.657
+    },
+    {
+     "texto": "de",
+     "inicio": 29.668,
+     "fin": 29.755
+    },
+    {
+     "texto": "forma",
+     "inicio": 29.765,
+     "fin": 30.059
+    },
+    {
+     "texto": "gradual",
+     "inicio": 30.07,
+     "fin": 30.515
+    }
+   ]
+  },
+  {
+   "texto": "En dos mil veintisiete, el aumento empezará solo con unas cuarenta y dos mil ochocientas personas de noventa años o más.",
+   "inicio": 30.653,
+   "fin": 36.543,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 30.653,
+     "fin": 30.733
+    },
+    {
+     "texto": "dos",
+     "inicio": 30.744,
+     "fin": 30.918
+    },
+    {
+     "texto": "mil",
+     "inicio": 30.929,
+     "fin": 31.059
+    },
+    {
+     "texto": "veintisiete",
+     "inicio": 31.07,
+     "fin": 31.657
+    },
+    {
+     "texto": "el",
+     "inicio": 31.929,
+     "fin": 32.07
+    },
+    {
+     "texto": "aumento",
+     "inicio": 32.081,
+     "fin": 32.418
+    },
+    {
+     "texto": "empezará",
+     "inicio": 32.429,
+     "fin": 32.842
+    },
+    {
+     "texto": "solo",
+     "inicio": 32.853,
+     "fin": 33.136
+    },
+    {
+     "texto": "con",
+     "inicio": 33.146,
+     "fin": 33.31
+    },
+    {
+     "texto": "unas",
+     "inicio": 33.32,
+     "fin": 33.538
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 33.549,
+     "fin": 33.875
+    },
+    {
+     "texto": "y",
+     "inicio": 33.886,
+     "fin": 33.918
+    },
+    {
+     "texto": "dos",
+     "inicio": 33.929,
+     "fin": 34.125
+    },
+    {
+     "texto": "mil",
+     "inicio": 34.136,
+     "fin": 34.277
+    },
+    {
+     "texto": "ochocientas",
+     "inicio": 34.288,
+     "fin": 34.82
+    },
+    {
+     "texto": "personas",
+     "inicio": 34.831,
+     "fin": 35.277
+    },
+    {
+     "texto": "de",
+     "inicio": 35.288,
+     "fin": 35.353
+    },
+    {
+     "texto": "noventa",
+     "inicio": 35.364,
+     "fin": 35.777
+    },
+    {
+     "texto": "años",
+     "inicio": 35.788,
+     "fin": 36.092
+    },
+    {
+     "texto": "o",
+     "inicio": 36.103,
+     "fin": 36.157
+    },
+    {
+     "texto": "más",
+     "inicio": 36.168,
+     "fin": 36.543
+    }
+   ]
+  },
+  {
+   "texto": "Así que no: no todos los beneficiarios recibirán cuatrocientos mil desde enero.",
+   "inicio": 36.663,
+   "fin": 40.581,
+   "palabras": [
+    {
+     "texto": "Así",
+     "inicio": 36.663,
+     "fin": 36.866
+    },
+    {
+     "texto": "que",
+     "inicio": 36.877,
+     "fin": 36.975
+    },
+    {
+     "texto": "no",
+     "inicio": 36.986,
+     "fin": 37.203
+    },
+    {
+     "texto": "no",
+     "inicio": 37.486,
+     "fin": 37.605
+    },
+    {
+     "texto": "todos",
+     "inicio": 37.616,
+     "fin": 37.942
+    },
+    {
+     "texto": "los",
+     "inicio": 37.953,
+     "fin": 38.073
+    },
+    {
+     "texto": "beneficiarios",
+     "inicio": 38.083,
+     "fin": 38.746
+    },
+    {
+     "texto": "recibirán",
+     "inicio": 38.757,
+     "fin": 39.203
+    },
+    {
+     "texto": "cuatrocientos",
+     "inicio": 39.214,
+     "fin": 39.823
+    },
+    {
+     "texto": "mil",
+     "inicio": 39.833,
+     "fin": 39.986
+    },
+    {
+     "texto": "desde",
+     "inicio": 39.997,
+     "fin": 40.225
+    },
+    {
+     "texto": "enero",
+     "inicio": 40.236,
+     "fin": 40.581
+    }
+   ]
+  },
+  {
+   "texto": "La forma de cobro la confirmará Prosperidad Social: consulta solo sus canales oficiales, y nunca pagues para recibir el subsidio.",
+   "inicio": 40.701,
+   "fin": 47.314,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 40.701,
+     "fin": 40.777
+    },
+    {
+     "texto": "forma",
+     "inicio": 40.788,
+     "fin": 41.038
+    },
+    {
+     "texto": "de",
+     "inicio": 41.049,
+     "fin": 41.136
+    },
+    {
+     "texto": "cobro",
+     "inicio": 41.147,
+     "fin": 41.441
+    },
+    {
+     "texto": "la",
+     "inicio": 41.451,
+     "fin": 41.538
+    },
+    {
+     "texto": "confirmará",
+     "inicio": 41.549,
+     "fin": 42.038
+    },
+    {
+     "texto": "Prosperidad",
+     "inicio": 42.049,
+     "fin": 42.571
+    },
+    {
+     "texto": "Social",
+     "inicio": 42.582,
+     "fin": 42.984
+    },
+    {
+     "texto": "consulta",
+     "inicio": 43.212,
+     "fin": 43.669
+    },
+    {
+     "texto": "solo",
+     "inicio": 43.68,
+     "fin": 43.93
+    },
+    {
+     "texto": "sus",
+     "inicio": 43.941,
+     "fin": 44.114
+    },
+    {
+     "texto": "canales",
+     "inicio": 44.125,
+     "fin": 44.528
+    },
+    {
+     "texto": "oficiales",
+     "inicio": 44.538,
+     "fin": 45.104
+    },
+    {
+     "texto": "y",
+     "inicio": 45.31,
+     "fin": 45.375
+    },
+    {
+     "texto": "nunca",
+     "inicio": 45.386,
+     "fin": 45.712
+    },
+    {
+     "texto": "pagues",
+     "inicio": 45.723,
+     "fin": 46.06
+    },
+    {
+     "texto": "para",
+     "inicio": 46.071,
+     "fin": 46.278
+    },
+    {
+     "texto": "recibir",
+     "inicio": 46.288,
+     "fin": 46.701
+    },
+    {
+     "texto": "el",
+     "inicio": 46.712,
+     "fin": 46.788
+    },
+    {
+     "texto": "subsidio",
+     "inicio": 46.799,
+     "fin": 47.314
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 47.434,
+   "fin": 53.03,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 47.434,
+     "fin": 47.625
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 47.635,
+     "fin": 48.059
+    },
+    {
+     "texto": "Natural",
+     "inicio": 48.07,
+     "fin": 48.527
+    },
+    {
+     "texto": "Y",
+     "inicio": 49.27,
+     "fin": 49.401
+    },
+    {
+     "texto": "tú",
+     "inicio": 49.412,
+     "fin": 49.64
+    },
+    {
+     "texto": "qué",
+     "inicio": 49.89,
+     "fin": 49.999
+    },
+    {
+     "texto": "tan",
+     "inicio": 50.009,
+     "fin": 50.151
+    },
+    {
+     "texto": "curioso",
+     "inicio": 50.162,
+     "fin": 50.607
+    },
+    {
+     "texto": "eres",
+     "inicio": 50.618,
+     "fin": 51.009
+    },
+    {
+     "texto": "Te",
+     "inicio": 51.759,
+     "fin": 51.857
+    },
+    {
+     "texto": "leo",
+     "inicio": 51.868,
+     "fin": 52.085
+    },
+    {
+     "texto": "en",
+     "inicio": 52.096,
+     "fin": 52.151
+    },
+    {
+     "texto": "los",
+     "inicio": 52.162,
+     "fin": 52.27
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 52.281,
+     "fin": 52.999
+    }
+   ]
+  }
+ ],
+ "duracion": 54.23
+}
