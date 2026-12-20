@@ -30,7 +30,7 @@ export const Festivos2027: React.FC<{ t: Tiempos }> = ({ t }) => {
 const vidrio = "linear-gradient(160deg, rgba(255,255,255,.10), rgba(255,255,255,.03))";
 
 /** Píldora de color que salta. */
-const Chip: React.FC<{ at: number; color: string; children: React.ReactNode; giro?: number }> = ({ at, color, children, giro = 0 }) => {
+export const Chip: React.FC<{ at: number; color: string; children: React.ReactNode; giro?: number }> = ({ at, color, children, giro = 0 }) => {
   const f = useCurrentFrame();
   const s = salta(f, at, FPS, 11);
   return (
@@ -40,7 +40,7 @@ const Chip: React.FC<{ at: number; color: string; children: React.ReactNode; gir
 };
 
 /** Fila con hoja de calendario, día de la semana y nombre del festivo. */
-const Dia: React.FC<{ at: number; mes: string; dia: string; semana: string; nombre: string; color: string; triste?: boolean; desde?: "izq" | "der" }> = ({
+export const Dia: React.FC<{ at: number; mes: string; dia: string; semana: string; nombre: string; color: string; triste?: boolean; desde?: "izq" | "der" }> = ({
   at, mes, dia, semana, nombre, color, triste, desde = "izq",
 }) => {
   const f = useCurrentFrame();

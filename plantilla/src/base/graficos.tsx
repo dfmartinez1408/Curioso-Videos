@@ -904,3 +904,67 @@ export const Guardar: React.FC<Ico> = ({ s = 120, c = C.oro }) => (
     <path d="M24 8 H76 V92 L50 72 L24 92 Z" fill={c} {...sw} />
   </svg>
 );
+
+// ---------- Cesantías / Doce uvas ----------
+/** Racimo de uvas. */
+export const Uvas: React.FC<Ico> = ({ s = 200, c = "#8e44ad" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 18 Q52 8 60 4" fill="none" stroke="#6b4423" strokeWidth="5" strokeLinecap="round" />
+    <path d="M52 16 Q70 4 82 14 Q70 26 52 16 Z" fill="#5fbf55" {...sw} strokeWidth={4} />
+    {[[38, 30], [52, 28], [66, 30], [31, 44], [45, 43], [59, 43], [73, 44], [38, 57], [52, 57], [66, 57], [45, 70], [59, 70], [52, 83]].map(([x, y], i) => (
+      <g key={i}><circle cx={x} cy={y} r="8.5" fill={c} {...sw} strokeWidth={3.5} /><circle cx={x - 3} cy={y - 3} r="2.4" fill="#fff" opacity={0.5} /></g>
+    ))}
+  </svg>
+);
+
+/** Campana que se balancea (g = ángulo). */
+export const Campana: React.FC<Ico & { g?: number }> = ({ s = 180, c = C.oro, g = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100" style={{ rotate: `${g}deg`, transformOrigin: "50% 10%" }}>
+    <circle cx="50" cy="10" r="5" fill={c} {...sw} strokeWidth={3.5} />
+    <path d="M50 14 C30 14 26 34 26 52 C26 66 18 72 14 78 H86 C82 72 74 66 74 52 C74 34 70 14 50 14 Z" fill={c} {...sw} />
+    <circle cx="50" cy="86" r="8" fill={C.oroOsc} {...sw} strokeWidth={4} />
+    <path d="M36 30 Q34 44 36 58" fill="none" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity={0.5} />
+  </svg>
+);
+
+/** Dos copas de champán brindando. */
+export const Copas: React.FC<Ico> = ({ s = 180 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    {[[-1, 34], [1, 66]].map(([d, x], i) => (
+      <g key={i} transform={`rotate(${d * -14} ${x} 60)`}>
+        <path d={`M${x - 12} 12 H${x + 12} L${x + 9} 42 Q${x} 52 ${x - 9} 42 Z`} fill="#ffe08a" {...sw} strokeWidth={4} />
+        <path d={`M${x} 48 V80 M${x - 10} 82 H${x + 10}`} stroke={T} strokeWidth="5" strokeLinecap="round" />
+        <circle cx={x - 3} cy="28" r="2" fill="#fff" /><circle cx={x + 3} cy="20" r="1.6" fill="#fff" />
+      </g>
+    ))}
+    <path d="M50 4 L50 10 M42 6 L45 11 M58 6 L55 11" stroke={C.oro} strokeWidth="3.5" strokeLinecap="round" />
+  </svg>
+);
+
+/** Calzones amarillos. */
+export const Calzones: React.FC<Ico> = ({ s = 170, c = "#ffd23f" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M10 26 H90 L86 50 Q70 56 62 78 H38 Q30 56 14 50 Z" fill={c} {...sw} />
+    <path d="M10 34 H90" stroke={T} strokeWidth="4" />
+    <circle cx="50" cy="44" r="4" fill="#ff8a3d" />
+  </svg>
+);
+
+/** Triángulo de alerta. */
+export const Alerta: React.FC<Ico> = ({ s = 200, c = C.oro }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 8 L94 88 H6 Z" fill={c} {...sw} strokeWidth={6} />
+    <rect x="45" y="34" width="10" height="30" rx="4" fill={T} />
+    <circle cx="50" cy="75" r="6" fill={T} />
+  </svg>
+);
+
+/** Banco / fondo (edificio con columnas y $). */
+export const Banco: React.FC<Ico> = ({ s = 200, c = "#e9dcc0" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M8 34 L50 10 L92 34 Z" fill={c} {...sw} />
+    <text x="50" y="31" textAnchor="middle" fontSize="16" fontWeight="900" fill={T} fontFamily="Inter">$</text>
+    {[18, 34, 50, 66, 82].map((x) => <rect key={x} x={x - 4.5} y="38" width="9" height="40" fill={c} {...sw} strokeWidth={3.5} />)}
+    <rect x="6" y="80" width="88" height="10" rx="2" fill={c} {...sw} />
+  </svg>
+);

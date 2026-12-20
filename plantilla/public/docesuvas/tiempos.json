@@ -1,0 +1,810 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Las doce uvas de fin de año las inventaron unos vendedores de uva? Eso cuentan todos… pero no es toda la historia.",
+   "inicio": 0.0,
+   "fin": 6.32,
+   "palabras": [
+    {
+     "texto": "Las",
+     "inicio": 0.0,
+     "fin": 0.142
+    },
+    {
+     "texto": "doce",
+     "inicio": 0.153,
+     "fin": 0.403
+    },
+    {
+     "texto": "uvas",
+     "inicio": 0.413,
+     "fin": 0.663
+    },
+    {
+     "texto": "de",
+     "inicio": 0.674,
+     "fin": 0.75
+    },
+    {
+     "texto": "fin",
+     "inicio": 0.761,
+     "fin": 0.946
+    },
+    {
+     "texto": "de",
+     "inicio": 0.957,
+     "fin": 1.066
+    },
+    {
+     "texto": "año",
+     "inicio": 1.077,
+     "fin": 1.316
+    },
+    {
+     "texto": "las",
+     "inicio": 1.327,
+     "fin": 1.479
+    },
+    {
+     "texto": "inventaron",
+     "inicio": 1.49,
+     "fin": 1.979
+    },
+    {
+     "texto": "unos",
+     "inicio": 1.99,
+     "fin": 2.207
+    },
+    {
+     "texto": "vendedores",
+     "inicio": 2.218,
+     "fin": 2.696
+    },
+    {
+     "texto": "de",
+     "inicio": 2.707,
+     "fin": 2.783
+    },
+    {
+     "texto": "uva",
+     "inicio": 2.794,
+     "fin": 3.109
+    },
+    {
+     "texto": "Eso",
+     "inicio": 3.853,
+     "fin": 4.07
+    },
+    {
+     "texto": "cuentan",
+     "inicio": 4.081,
+     "fin": 4.429
+    },
+    {
+     "texto": "todos",
+     "inicio": 4.44,
+     "fin": 4.82
+    },
+    {
+     "texto": "pero",
+     "inicio": 5.037,
+     "fin": 5.211
+    },
+    {
+     "texto": "no",
+     "inicio": 5.222,
+     "fin": 5.374
+    },
+    {
+     "texto": "es",
+     "inicio": 5.385,
+     "fin": 5.526
+    },
+    {
+     "texto": "toda",
+     "inicio": 5.537,
+     "fin": 5.755
+    },
+    {
+     "texto": "la",
+     "inicio": 5.766,
+     "fin": 5.842
+    },
+    {
+     "texto": "historia",
+     "inicio": 5.853,
+     "fin": 6.32
+    }
+   ]
+  },
+  {
+   "texto": "La costumbre nació en España, con las campanadas de la Puerta del Sol, en Madrid.",
+   "inicio": 6.44,
+   "fin": 10.372,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 6.44,
+     "fin": 6.511
+    },
+    {
+     "texto": "costumbre",
+     "inicio": 6.522,
+     "fin": 6.957
+    },
+    {
+     "texto": "nació",
+     "inicio": 6.968,
+     "fin": 7.218
+    },
+    {
+     "texto": "en",
+     "inicio": 7.228,
+     "fin": 7.283
+    },
+    {
+     "texto": "España",
+     "inicio": 7.294,
+     "fin": 7.729
+    },
+    {
+     "texto": "con",
+     "inicio": 7.957,
+     "fin": 8.098
+    },
+    {
+     "texto": "las",
+     "inicio": 8.109,
+     "fin": 8.229
+    },
+    {
+     "texto": "campanadas",
+     "inicio": 8.239,
+     "fin": 8.772
+    },
+    {
+     "texto": "de",
+     "inicio": 8.783,
+     "fin": 8.848
+    },
+    {
+     "texto": "la",
+     "inicio": 8.859,
+     "fin": 8.946
+    },
+    {
+     "texto": "Puerta",
+     "inicio": 8.957,
+     "fin": 9.25
+    },
+    {
+     "texto": "del",
+     "inicio": 9.261,
+     "fin": 9.413
+    },
+    {
+     "texto": "Sol",
+     "inicio": 9.424,
+     "fin": 9.674
+    },
+    {
+     "texto": "en",
+     "inicio": 9.859,
+     "fin": 9.946
+    },
+    {
+     "texto": "Madrid",
+     "inicio": 9.957,
+     "fin": 10.348
+    }
+   ]
+  },
+  {
+   "texto": "La versión famosa: en mil novecientos nueve sobró uva en Alicante, y la vendieron como uvas de la suerte.",
+   "inicio": 10.492,
+   "fin": 15.855,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 10.492,
+     "fin": 10.559
+    },
+    {
+     "texto": "versión",
+     "inicio": 10.57,
+     "fin": 10.918
+    },
+    {
+     "texto": "famosa",
+     "inicio": 10.928,
+     "fin": 11.363
+    },
+    {
+     "texto": "en",
+     "inicio": 11.591,
+     "fin": 11.733
+    },
+    {
+     "texto": "mil",
+     "inicio": 11.744,
+     "fin": 11.907
+    },
+    {
+     "texto": "novecientos",
+     "inicio": 11.918,
+     "fin": 12.494
+    },
+    {
+     "texto": "nueve",
+     "inicio": 12.505,
+     "fin": 12.722
+    },
+    {
+     "texto": "sobró",
+     "inicio": 12.733,
+     "fin": 13.026
+    },
+    {
+     "texto": "uva",
+     "inicio": 13.037,
+     "fin": 13.233
+    },
+    {
+     "texto": "en",
+     "inicio": 13.244,
+     "fin": 13.32
+    },
+    {
+     "texto": "Alicante",
+     "inicio": 13.331,
+     "fin": 13.841
+    },
+    {
+     "texto": "y",
+     "inicio": 14.091,
+     "fin": 14.168
+    },
+    {
+     "texto": "la",
+     "inicio": 14.178,
+     "fin": 14.276
+    },
+    {
+     "texto": "vendieron",
+     "inicio": 14.287,
+     "fin": 14.733
+    },
+    {
+     "texto": "como",
+     "inicio": 14.744,
+     "fin": 14.961
+    },
+    {
+     "texto": "uvas",
+     "inicio": 14.972,
+     "fin": 15.255
+    },
+    {
+     "texto": "de",
+     "inicio": 15.265,
+     "fin": 15.331
+    },
+    {
+     "texto": "la",
+     "inicio": 15.341,
+     "fin": 15.418
+    },
+    {
+     "texto": "suerte",
+     "inicio": 15.428,
+     "fin": 15.852
+    }
+   ]
+  },
+  {
+   "texto": "Pero periódicos de mil ochocientos ochenta y dos ya hablaban de comer uvas en Nochevieja.",
+   "inicio": 15.975,
+   "fin": 19.794,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 15.975,
+     "fin": 16.076
+    },
+    {
+     "texto": "periódicos",
+     "inicio": 16.087,
+     "fin": 16.609
+    },
+    {
+     "texto": "de",
+     "inicio": 16.62,
+     "fin": 16.685
+    },
+    {
+     "texto": "mil",
+     "inicio": 16.696,
+     "fin": 16.869
+    },
+    {
+     "texto": "ochocientos",
+     "inicio": 16.88,
+     "fin": 17.391
+    },
+    {
+     "texto": "ochenta",
+     "inicio": 17.402,
+     "fin": 17.696
+    },
+    {
+     "texto": "y",
+     "inicio": 17.706,
+     "fin": 17.739
+    },
+    {
+     "texto": "dos",
+     "inicio": 17.75,
+     "fin": 17.989
+    },
+    {
+     "texto": "ya",
+     "inicio": 18.0,
+     "fin": 18.141
+    },
+    {
+     "texto": "hablaban",
+     "inicio": 18.152,
+     "fin": 18.489
+    },
+    {
+     "texto": "de",
+     "inicio": 18.5,
+     "fin": 18.576
+    },
+    {
+     "texto": "comer",
+     "inicio": 18.587,
+     "fin": 18.859
+    },
+    {
+     "texto": "uvas",
+     "inicio": 18.87,
+     "fin": 19.12
+    },
+    {
+     "texto": "en",
+     "inicio": 19.13,
+     "fin": 19.196
+    },
+    {
+     "texto": "Nochevieja",
+     "inicio": 19.206,
+     "fin": 19.793
+    }
+   ]
+  },
+  {
+   "texto": "Los ricos de Madrid celebraban con champán y uvas, y según una versión, la gente los imitó en la calle, como burla.",
+   "inicio": 19.914,
+   "fin": 25.746,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 19.914,
+     "fin": 20.075
+    },
+    {
+     "texto": "ricos",
+     "inicio": 20.086,
+     "fin": 20.357
+    },
+    {
+     "texto": "de",
+     "inicio": 20.368,
+     "fin": 20.433
+    },
+    {
+     "texto": "Madrid",
+     "inicio": 20.444,
+     "fin": 20.749
+    },
+    {
+     "texto": "celebraban",
+     "inicio": 20.76,
+     "fin": 21.27
+    },
+    {
+     "texto": "con",
+     "inicio": 21.281,
+     "fin": 21.433
+    },
+    {
+     "texto": "champán",
+     "inicio": 21.444,
+     "fin": 21.803
+    },
+    {
+     "texto": "y",
+     "inicio": 21.814,
+     "fin": 21.879
+    },
+    {
+     "texto": "uvas",
+     "inicio": 21.89,
+     "fin": 22.216
+    },
+    {
+     "texto": "y",
+     "inicio": 22.423,
+     "fin": 22.466
+    },
+    {
+     "texto": "según",
+     "inicio": 22.477,
+     "fin": 22.781
+    },
+    {
+     "texto": "una",
+     "inicio": 22.792,
+     "fin": 22.923
+    },
+    {
+     "texto": "versión",
+     "inicio": 22.934,
+     "fin": 23.325
+    },
+    {
+     "texto": "la",
+     "inicio": 23.597,
+     "fin": 23.673
+    },
+    {
+     "texto": "gente",
+     "inicio": 23.684,
+     "fin": 23.966
+    },
+    {
+     "texto": "los",
+     "inicio": 23.977,
+     "fin": 24.129
+    },
+    {
+     "texto": "imitó",
+     "inicio": 24.14,
+     "fin": 24.433
+    },
+    {
+     "texto": "en",
+     "inicio": 24.444,
+     "fin": 24.52
+    },
+    {
+     "texto": "la",
+     "inicio": 24.531,
+     "fin": 24.607
+    },
+    {
+     "texto": "calle",
+     "inicio": 24.618,
+     "fin": 24.944
+    },
+    {
+     "texto": "como",
+     "inicio": 25.129,
+     "fin": 25.368
+    },
+    {
+     "texto": "burla",
+     "inicio": 25.379,
+     "fin": 25.746
+    }
+   ]
+  },
+  {
+   "texto": "O sea: la cosecha no inventó la tradición. Le dio el empujón.",
+   "inicio": 25.866,
+   "fin": 29.866,
+   "palabras": [
+    {
+     "texto": "O",
+     "inicio": 25.866,
+     "fin": 25.882
+    },
+    {
+     "texto": "sea",
+     "inicio": 25.893,
+     "fin": 26.186
+    },
+    {
+     "texto": "la",
+     "inicio": 26.469,
+     "fin": 26.534
+    },
+    {
+     "texto": "cosecha",
+     "inicio": 26.545,
+     "fin": 26.958
+    },
+    {
+     "texto": "no",
+     "inicio": 26.969,
+     "fin": 27.088
+    },
+    {
+     "texto": "inventó",
+     "inicio": 27.099,
+     "fin": 27.491
+    },
+    {
+     "texto": "la",
+     "inicio": 27.502,
+     "fin": 27.588
+    },
+    {
+     "texto": "tradición",
+     "inicio": 27.599,
+     "fin": 28.154
+    },
+    {
+     "texto": "Le",
+     "inicio": 28.897,
+     "fin": 29.049
+    },
+    {
+     "texto": "dio",
+     "inicio": 29.06,
+     "fin": 29.245
+    },
+    {
+     "texto": "el",
+     "inicio": 29.256,
+     "fin": 29.321
+    },
+    {
+     "texto": "empujón",
+     "inicio": 29.332,
+     "fin": 29.843
+    }
+   ]
+  },
+  {
+   "texto": "Cada uva es un mes, y con cada campanada va un deseo.",
+   "inicio": 29.986,
+   "fin": 32.768,
+   "palabras": [
+    {
+     "texto": "Cada",
+     "inicio": 29.986,
+     "fin": 30.14
+    },
+    {
+     "texto": "uva",
+     "inicio": 30.151,
+     "fin": 30.357
+    },
+    {
+     "texto": "es",
+     "inicio": 30.368,
+     "fin": 30.477
+    },
+    {
+     "texto": "un",
+     "inicio": 30.488,
+     "fin": 30.575
+    },
+    {
+     "texto": "mes",
+     "inicio": 30.586,
+     "fin": 30.868
+    },
+    {
+     "texto": "y",
+     "inicio": 31.064,
+     "fin": 31.14
+    },
+    {
+     "texto": "con",
+     "inicio": 31.151,
+     "fin": 31.336
+    },
+    {
+     "texto": "cada",
+     "inicio": 31.347,
+     "fin": 31.564
+    },
+    {
+     "texto": "campanada",
+     "inicio": 31.575,
+     "fin": 32.075
+    },
+    {
+     "texto": "va",
+     "inicio": 32.086,
+     "fin": 32.216
+    },
+    {
+     "texto": "un",
+     "inicio": 32.227,
+     "fin": 32.336
+    },
+    {
+     "texto": "deseo",
+     "inicio": 32.347,
+     "fin": 32.768
+    }
+   ]
+  },
+  {
+   "texto": "En Colombia se junta con la maleta y los calzones amarillos.",
+   "inicio": 32.888,
+   "fin": 35.572,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 32.888,
+     "fin": 32.958
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 32.968,
+     "fin": 33.316
+    },
+    {
+     "texto": "se",
+     "inicio": 33.327,
+     "fin": 33.436
+    },
+    {
+     "texto": "junta",
+     "inicio": 33.447,
+     "fin": 33.729
+    },
+    {
+     "texto": "con",
+     "inicio": 33.74,
+     "fin": 33.881
+    },
+    {
+     "texto": "la",
+     "inicio": 33.892,
+     "fin": 33.947
+    },
+    {
+     "texto": "maleta",
+     "inicio": 33.958,
+     "fin": 34.295
+    },
+    {
+     "texto": "y",
+     "inicio": 34.305,
+     "fin": 34.349
+    },
+    {
+     "texto": "los",
+     "inicio": 34.36,
+     "fin": 34.501
+    },
+    {
+     "texto": "calzones",
+     "inicio": 34.512,
+     "fin": 35.001
+    },
+    {
+     "texto": "amarillos",
+     "inicio": 35.012,
+     "fin": 35.572
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú cuál haces el 31?",
+   "inicio": 35.692,
+   "fin": 36.955,
+   "palabras": [
+    {
+     "texto": "Tú",
+     "inicio": 35.692,
+     "fin": 35.717
+    },
+    {
+     "texto": "cuál",
+     "inicio": 35.728,
+     "fin": 35.934
+    },
+    {
+     "texto": "haces",
+     "inicio": 35.945,
+     "fin": 36.195
+    },
+    {
+     "texto": "el",
+     "inicio": 36.206,
+     "fin": 36.315
+    },
+    {
+     "texto": "31",
+     "inicio": 36.325,
+     "fin": 36.955
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 37.075,
+   "fin": 42.671,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 37.075,
+     "fin": 37.266
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 37.276,
+     "fin": 37.7
+    },
+    {
+     "texto": "Natural",
+     "inicio": 37.711,
+     "fin": 38.168
+    },
+    {
+     "texto": "Y",
+     "inicio": 38.911,
+     "fin": 39.042
+    },
+    {
+     "texto": "tú",
+     "inicio": 39.053,
+     "fin": 39.281
+    },
+    {
+     "texto": "qué",
+     "inicio": 39.531,
+     "fin": 39.639
+    },
+    {
+     "texto": "tan",
+     "inicio": 39.65,
+     "fin": 39.792
+    },
+    {
+     "texto": "curioso",
+     "inicio": 39.803,
+     "fin": 40.248
+    },
+    {
+     "texto": "eres",
+     "inicio": 40.259,
+     "fin": 40.65
+    },
+    {
+     "texto": "Te",
+     "inicio": 41.4,
+     "fin": 41.498
+    },
+    {
+     "texto": "leo",
+     "inicio": 41.509,
+     "fin": 41.726
+    },
+    {
+     "texto": "en",
+     "inicio": 41.737,
+     "fin": 41.792
+    },
+    {
+     "texto": "los",
+     "inicio": 41.803,
+     "fin": 41.911
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 41.922,
+     "fin": 42.639
+    }
+   ]
+  }
+ ],
+ "duracion": 43.871
+}

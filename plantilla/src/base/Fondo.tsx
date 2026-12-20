@@ -10,6 +10,7 @@ export const TEMAS: Record<string, Tema> = {
   tradicion: { fondo1: "#140a06", fondo2: "#3d1f12", lineas: "#ff8a3d" },
   navidad: { fondo1: "#14040a", fondo2: "#4a0f1c", lineas: "#ffd36b" },
   pino: { fondo1: "#03100a", fondo2: "#0e2c1c", lineas: "#ffd36b" },
+  uva: { fondo1: "#0b0416", fondo2: "#2a1046", lineas: "#c77dff" },
 };
 
 export const Fondo: React.FC<{ tema?: Tema; particulas?: boolean }> = ({ tema = TEMAS.noticia, particulas = false }) => {

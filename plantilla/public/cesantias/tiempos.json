@@ -1,0 +1,780 @@
+{
+ "lineas": [
+  {
+   "texto": "En enero tu empresa te debe una plata que pocos revisan. Y en febrero, otra.",
+   "inicio": 0.0,
+   "fin": 4.594,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 0.0,
+     "fin": 0.066
+    },
+    {
+     "texto": "enero",
+     "inicio": 0.077,
+     "fin": 0.327
+    },
+    {
+     "texto": "tu",
+     "inicio": 0.338,
+     "fin": 0.414
+    },
+    {
+     "texto": "empresa",
+     "inicio": 0.425,
+     "fin": 0.783
+    },
+    {
+     "texto": "te",
+     "inicio": 0.794,
+     "fin": 0.903
+    },
+    {
+     "texto": "debe",
+     "inicio": 0.914,
+     "fin": 1.12
+    },
+    {
+     "texto": "una",
+     "inicio": 1.131,
+     "fin": 1.316
+    },
+    {
+     "texto": "plata",
+     "inicio": 1.327,
+     "fin": 1.62
+    },
+    {
+     "texto": "que",
+     "inicio": 1.631,
+     "fin": 1.762
+    },
+    {
+     "texto": "pocos",
+     "inicio": 1.772,
+     "fin": 2.099
+    },
+    {
+     "texto": "revisan",
+     "inicio": 2.109,
+     "fin": 2.566
+    },
+    {
+     "texto": "Y",
+     "inicio": 3.309,
+     "fin": 3.451
+    },
+    {
+     "texto": "en",
+     "inicio": 3.462,
+     "fin": 3.57
+    },
+    {
+     "texto": "febrero",
+     "inicio": 3.581,
+     "fin": 4.016
+    },
+    {
+     "texto": "otra",
+     "inicio": 4.233,
+     "fin": 4.581
+    }
+   ]
+  },
+  {
+   "texto": "La primera: los intereses de las cesantías. Son el doce por ciento, y te los pagan a ti.",
+   "inicio": 4.714,
+   "fin": 10.122,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 4.714,
+     "fin": 4.806
+    },
+    {
+     "texto": "primera",
+     "inicio": 4.817,
+     "fin": 5.208
+    },
+    {
+     "texto": "los",
+     "inicio": 5.491,
+     "fin": 5.621
+    },
+    {
+     "texto": "intereses",
+     "inicio": 5.632,
+     "fin": 6.132
+    },
+    {
+     "texto": "de",
+     "inicio": 6.143,
+     "fin": 6.208
+    },
+    {
+     "texto": "las",
+     "inicio": 6.219,
+     "fin": 6.328
+    },
+    {
+     "texto": "cesantías",
+     "inicio": 6.338,
+     "fin": 7.045
+    },
+    {
+     "texto": "Son",
+     "inicio": 7.788,
+     "fin": 8.017
+    },
+    {
+     "texto": "el",
+     "inicio": 8.028,
+     "fin": 8.125
+    },
+    {
+     "texto": "doce",
+     "inicio": 8.136,
+     "fin": 8.386
+    },
+    {
+     "texto": "por",
+     "inicio": 8.397,
+     "fin": 8.549
+    },
+    {
+     "texto": "ciento",
+     "inicio": 8.56,
+     "fin": 8.941
+    },
+    {
+     "texto": "y",
+     "inicio": 9.136,
+     "fin": 9.223
+    },
+    {
+     "texto": "te",
+     "inicio": 9.234,
+     "fin": 9.332
+    },
+    {
+     "texto": "los",
+     "inicio": 9.343,
+     "fin": 9.495
+    },
+    {
+     "texto": "pagan",
+     "inicio": 9.506,
+     "fin": 9.788
+    },
+    {
+     "texto": "a",
+     "inicio": 9.799,
+     "fin": 9.854
+    },
+    {
+     "texto": "ti",
+     "inicio": 9.865,
+     "fin": 10.104
+    }
+   ]
+  },
+  {
+   "texto": "El plazo es el 31 de enero.",
+   "inicio": 10.242,
+   "fin": 11.977,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 10.242,
+     "fin": 10.338
+    },
+    {
+     "texto": "plazo",
+     "inicio": 10.349,
+     "fin": 10.675
+    },
+    {
+     "texto": "es",
+     "inicio": 10.686,
+     "fin": 10.805
+    },
+    {
+     "texto": "el",
+     "inicio": 10.816,
+     "fin": 10.936
+    },
+    {
+     "texto": "31",
+     "inicio": 10.947,
+     "fin": 11.291
+    },
+    {
+     "texto": "de",
+     "inicio": 11.291,
+     "fin": 11.635
+    },
+    {
+     "texto": "enero",
+     "inicio": 11.635,
+     "fin": 11.977
+    }
+   ]
+  },
+  {
+   "texto": "Si ganaste el mínimo todo 2026, con auxilio de transporte, tus cesantías son dos millones. Tus intereses, doscientos cuarenta mil.",
+   "inicio": 12.097,
+   "fin": 20.494,
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 12.097,
+     "fin": 12.218
+    },
+    {
+     "texto": "ganaste",
+     "inicio": 12.229,
+     "fin": 12.61
+    },
+    {
+     "texto": "el",
+     "inicio": 12.621,
+     "fin": 12.708
+    },
+    {
+     "texto": "mínimo",
+     "inicio": 12.718,
+     "fin": 13.088
+    },
+    {
+     "texto": "todo",
+     "inicio": 13.099,
+     "fin": 13.371
+    },
+    {
+     "texto": "2026",
+     "inicio": 13.381,
+     "fin": 14.284
+    },
+    {
+     "texto": "con",
+     "inicio": 14.468,
+     "fin": 14.621
+    },
+    {
+     "texto": "auxilio",
+     "inicio": 14.631,
+     "fin": 15.055
+    },
+    {
+     "texto": "de",
+     "inicio": 15.066,
+     "fin": 15.164
+    },
+    {
+     "texto": "transporte",
+     "inicio": 15.175,
+     "fin": 15.751
+    },
+    {
+     "texto": "tus",
+     "inicio": 15.979,
+     "fin": 16.11
+    },
+    {
+     "texto": "cesantías",
+     "inicio": 16.121,
+     "fin": 16.686
+    },
+    {
+     "texto": "son",
+     "inicio": 16.697,
+     "fin": 16.903
+    },
+    {
+     "texto": "dos",
+     "inicio": 16.914,
+     "fin": 17.11
+    },
+    {
+     "texto": "millones",
+     "inicio": 17.121,
+     "fin": 17.686
+    },
+    {
+     "texto": "Tus",
+     "inicio": 18.429,
+     "fin": 18.581
+    },
+    {
+     "texto": "intereses",
+     "inicio": 18.592,
+     "fin": 19.158
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 19.386,
+     "fin": 19.864
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 19.875,
+     "fin": 20.201
+    },
+    {
+     "texto": "mil",
+     "inicio": 20.212,
+     "fin": 20.473
+    }
+   ]
+  },
+  {
+   "texto": "Si no te los pagan a tiempo, la ley dice que te deben ese valor otra vez. O sea, el doble.",
+   "inicio": 20.614,
+   "fin": 26.284,
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 20.614,
+     "fin": 20.743
+    },
+    {
+     "texto": "no",
+     "inicio": 20.754,
+     "fin": 20.895
+    },
+    {
+     "texto": "te",
+     "inicio": 20.906,
+     "fin": 20.993
+    },
+    {
+     "texto": "los",
+     "inicio": 21.004,
+     "fin": 21.145
+    },
+    {
+     "texto": "pagan",
+     "inicio": 21.156,
+     "fin": 21.417
+    },
+    {
+     "texto": "a",
+     "inicio": 21.428,
+     "fin": 21.471
+    },
+    {
+     "texto": "tiempo",
+     "inicio": 21.482,
+     "fin": 21.874
+    },
+    {
+     "texto": "la",
+     "inicio": 22.167,
+     "fin": 22.254
+    },
+    {
+     "texto": "ley",
+     "inicio": 22.265,
+     "fin": 22.461
+    },
+    {
+     "texto": "dice",
+     "inicio": 22.471,
+     "fin": 22.754
+    },
+    {
+     "texto": "que",
+     "inicio": 22.765,
+     "fin": 22.884
+    },
+    {
+     "texto": "te",
+     "inicio": 22.895,
+     "fin": 22.993
+    },
+    {
+     "texto": "deben",
+     "inicio": 23.004,
+     "fin": 23.276
+    },
+    {
+     "texto": "ese",
+     "inicio": 23.287,
+     "fin": 23.471
+    },
+    {
+     "texto": "valor",
+     "inicio": 23.482,
+     "fin": 23.754
+    },
+    {
+     "texto": "otra",
+     "inicio": 23.765,
+     "fin": 23.939
+    },
+    {
+     "texto": "vez",
+     "inicio": 23.95,
+     "fin": 24.297
+    },
+    {
+     "texto": "O",
+     "inicio": 25.041,
+     "fin": 25.139
+    },
+    {
+     "texto": "sea",
+     "inicio": 25.15,
+     "fin": 25.519
+    },
+    {
+     "texto": "el",
+     "inicio": 25.747,
+     "fin": 25.9
+    },
+    {
+     "texto": "doble",
+     "inicio": 25.911,
+     "fin": 26.269
+    }
+   ]
+  },
+  {
+   "texto": "La segunda: las cesantías. Van a tu fondo, a más tardar el 14 de febrero.",
+   "inicio": 26.404,
+   "fin": 31.447,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 26.404,
+     "fin": 26.459
+    },
+    {
+     "texto": "segunda",
+     "inicio": 26.47,
+     "fin": 26.894
+    },
+    {
+     "texto": "las",
+     "inicio": 27.165,
+     "fin": 27.263
+    },
+    {
+     "texto": "cesantías",
+     "inicio": 27.274,
+     "fin": 27.981
+    },
+    {
+     "texto": "Van",
+     "inicio": 28.724,
+     "fin": 28.92
+    },
+    {
+     "texto": "a",
+     "inicio": 28.931,
+     "fin": 28.974
+    },
+    {
+     "texto": "tu",
+     "inicio": 28.985,
+     "fin": 29.094
+    },
+    {
+     "texto": "fondo",
+     "inicio": 29.105,
+     "fin": 29.452
+    },
+    {
+     "texto": "a",
+     "inicio": 29.626,
+     "fin": 29.713
+    },
+    {
+     "texto": "más",
+     "inicio": 29.724,
+     "fin": 29.963
+    },
+    {
+     "texto": "tardar",
+     "inicio": 29.974,
+     "fin": 30.311
+    },
+    {
+     "texto": "el",
+     "inicio": 30.322,
+     "fin": 30.42
+    },
+    {
+     "texto": "14",
+     "inicio": 30.431,
+     "fin": 30.764
+    },
+    {
+     "texto": "de",
+     "inicio": 30.764,
+     "fin": 31.097
+    },
+    {
+     "texto": "febrero",
+     "inicio": 31.097,
+     "fin": 31.431
+    }
+   ]
+  },
+  {
+   "texto": "Si la empresa se atrasa, paga un día de salario por cada día de retraso.",
+   "inicio": 31.567,
+   "fin": 35.309,
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 31.567,
+     "fin": 31.695
+    },
+    {
+     "texto": "la",
+     "inicio": 31.706,
+     "fin": 31.792
+    },
+    {
+     "texto": "empresa",
+     "inicio": 31.803,
+     "fin": 32.162
+    },
+    {
+     "texto": "se",
+     "inicio": 32.173,
+     "fin": 32.26
+    },
+    {
+     "texto": "atrasa",
+     "inicio": 32.271,
+     "fin": 32.684
+    },
+    {
+     "texto": "paga",
+     "inicio": 32.956,
+     "fin": 33.184
+    },
+    {
+     "texto": "un",
+     "inicio": 33.195,
+     "fin": 33.303
+    },
+    {
+     "texto": "día",
+     "inicio": 33.314,
+     "fin": 33.488
+    },
+    {
+     "texto": "de",
+     "inicio": 33.499,
+     "fin": 33.597
+    },
+    {
+     "texto": "salario",
+     "inicio": 33.608,
+     "fin": 34.032
+    },
+    {
+     "texto": "por",
+     "inicio": 34.042,
+     "fin": 34.227
+    },
+    {
+     "texto": "cada",
+     "inicio": 34.238,
+     "fin": 34.466
+    },
+    {
+     "texto": "día",
+     "inicio": 34.477,
+     "fin": 34.695
+    },
+    {
+     "texto": "de",
+     "inicio": 34.706,
+     "fin": 34.803
+    },
+    {
+     "texto": "retraso",
+     "inicio": 34.814,
+     "fin": 35.303
+    }
+   ]
+  },
+  {
+   "texto": "Y ojo: en 2027 las dos fechas caen domingo.",
+   "inicio": 35.429,
+   "fin": 38.505,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 35.429,
+     "fin": 35.503
+    },
+    {
+     "texto": "ojo",
+     "inicio": 35.514,
+     "fin": 35.797
+    },
+    {
+     "texto": "en",
+     "inicio": 36.014,
+     "fin": 36.145
+    },
+    {
+     "texto": "2027",
+     "inicio": 36.155,
+     "fin": 37.047
+    },
+    {
+     "texto": "las",
+     "inicio": 37.058,
+     "fin": 37.221
+    },
+    {
+     "texto": "dos",
+     "inicio": 37.232,
+     "fin": 37.405
+    },
+    {
+     "texto": "fechas",
+     "inicio": 37.416,
+     "fin": 37.786
+    },
+    {
+     "texto": "caen",
+     "inicio": 37.797,
+     "fin": 38.047
+    },
+    {
+     "texto": "domingo",
+     "inicio": 38.058,
+     "fin": 38.505
+    }
+   ]
+  },
+  {
+   "texto": "¿Sabes en qué fondo están tus cesantías?",
+   "inicio": 38.625,
+   "fin": 40.5,
+   "palabras": [
+    {
+     "texto": "Sabes",
+     "inicio": 38.625,
+     "fin": 38.938
+    },
+    {
+     "texto": "en",
+     "inicio": 38.949,
+     "fin": 39.046
+    },
+    {
+     "texto": "qué",
+     "inicio": 39.057,
+     "fin": 39.177
+    },
+    {
+     "texto": "fondo",
+     "inicio": 39.188,
+     "fin": 39.416
+    },
+    {
+     "texto": "están",
+     "inicio": 39.427,
+     "fin": 39.677
+    },
+    {
+     "texto": "tus",
+     "inicio": 39.688,
+     "fin": 39.807
+    },
+    {
+     "texto": "cesantías",
+     "inicio": 39.818,
+     "fin": 40.5
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 40.62,
+   "fin": 46.216,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 40.62,
+     "fin": 40.81
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 40.821,
+     "fin": 41.245
+    },
+    {
+     "texto": "Natural",
+     "inicio": 41.256,
+     "fin": 41.713
+    },
+    {
+     "texto": "Y",
+     "inicio": 42.456,
+     "fin": 42.586
+    },
+    {
+     "texto": "tú",
+     "inicio": 42.597,
+     "fin": 42.826
+    },
+    {
+     "texto": "qué",
+     "inicio": 43.076,
+     "fin": 43.184
+    },
+    {
+     "texto": "tan",
+     "inicio": 43.195,
+     "fin": 43.336
+    },
+    {
+     "texto": "curioso",
+     "inicio": 43.347,
+     "fin": 43.793
+    },
+    {
+     "texto": "eres",
+     "inicio": 43.804,
+     "fin": 44.195
+    },
+    {
+     "texto": "Te",
+     "inicio": 44.945,
+     "fin": 45.043
+    },
+    {
+     "texto": "leo",
+     "inicio": 45.054,
+     "fin": 45.271
+    },
+    {
+     "texto": "en",
+     "inicio": 45.282,
+     "fin": 45.336
+    },
+    {
+     "texto": "los",
+     "inicio": 45.347,
+     "fin": 45.456
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 45.467,
+     "fin": 46.184
+    }
+   ]
+  }
+ ],
+ "duracion": 47.416
+}
