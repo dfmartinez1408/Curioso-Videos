@@ -968,3 +968,28 @@ export const Banco: React.FC<Ico> = ({ s = 200, c = "#e9dcc0" }) => (
     <rect x="6" y="80" width="88" height="10" rx="2" fill={c} {...sw} />
   </svg>
 );
+
+// ---------- Ley de Rescate ----------
+/** Botella de licor. */
+export const Botella: React.FC<Ico> = ({ s = 180, c = "#7a1f3d" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="43" y="4" width="14" height="8" rx="2" fill={C.oro} {...sw} strokeWidth={3.5} />
+    <path d="M44 12 H56 V30 Q70 38 70 52 V90 Q70 96 64 96 H36 Q30 96 30 90 V52 Q30 38 44 30 Z" fill={c} {...sw} />
+    <rect x="34" y="56" width="32" height="24" rx="3" fill="#f4efe4" {...sw} strokeWidth={3.5} />
+    <path d="M38 40 Q36 60 38 86" stroke="#fff" strokeWidth="4" strokeLinecap="round" opacity={0.35} fill="none" />
+  </svg>
+);
+
+/** Tijeras (recorte). a = apertura 0..1 */
+export const Tijeras: React.FC<Ico & { a?: number }> = ({ s = 200, c = "#ff5a6e", a = 0.5 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    {[-1, 1].map((d) => (
+      <g key={d} transform={`rotate(${d * (8 + a * 14)} 50 50)`}>
+        <path d={`M50 50 L${50 + d * 6} 6 L${50 - d * 2} 8 Z`} fill="#d9dfeb" {...sw} strokeWidth={3.5} />
+        <circle cx={50 - d * 16} cy="76" r="12" fill="none" stroke={c} strokeWidth="9" />
+        <path d={`M50 50 L${50 - d * 12} 66`} stroke={c} strokeWidth="9" strokeLinecap="round" />
+      </g>
+    ))}
+    <circle cx="50" cy="50" r="4" fill={T} />
+  </svg>
+);

@@ -1,0 +1,850 @@
+{
+ "lineas": [
+  {
+   "texto": "El Congreso aprobó la Ley de Rescate. Estos son cuatro cambios que te pueden tocar el bolsillo.",
+   "inicio": 0.0,
+   "fin": 4.961,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 0.0,
+     "fin": 0.078
+    },
+    {
+     "texto": "Congreso",
+     "inicio": 0.089,
+     "fin": 0.491
+    },
+    {
+     "texto": "aprobó",
+     "inicio": 0.502,
+     "fin": 0.806
+    },
+    {
+     "texto": "la",
+     "inicio": 0.817,
+     "fin": 0.915
+    },
+    {
+     "texto": "Ley",
+     "inicio": 0.926,
+     "fin": 1.121
+    },
+    {
+     "texto": "de",
+     "inicio": 1.132,
+     "fin": 1.23
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 1.241,
+     "fin": 1.741
+    },
+    {
+     "texto": "Estos",
+     "inicio": 2.484,
+     "fin": 2.778
+    },
+    {
+     "texto": "son",
+     "inicio": 2.789,
+     "fin": 2.941
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 2.952,
+     "fin": 3.213
+    },
+    {
+     "texto": "cambios",
+     "inicio": 3.224,
+     "fin": 3.571
+    },
+    {
+     "texto": "que",
+     "inicio": 3.582,
+     "fin": 3.691
+    },
+    {
+     "texto": "te",
+     "inicio": 3.702,
+     "fin": 3.8
+    },
+    {
+     "texto": "pueden",
+     "inicio": 3.811,
+     "fin": 4.093
+    },
+    {
+     "texto": "tocar",
+     "inicio": 4.104,
+     "fin": 4.397
+    },
+    {
+     "texto": "el",
+     "inicio": 4.408,
+     "fin": 4.474
+    },
+    {
+     "texto": "bolsillo",
+     "inicio": 4.484,
+     "fin": 4.961
+    }
+   ]
+  },
+  {
+   "texto": "Ojo: todavía falta la firma del presidente para que sea ley.",
+   "inicio": 5.081,
+   "fin": 8.221,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 5.081,
+     "fin": 5.34
+    },
+    {
+     "texto": "todavía",
+     "inicio": 5.601,
+     "fin": 6.003
+    },
+    {
+     "texto": "falta",
+     "inicio": 6.014,
+     "fin": 6.296
+    },
+    {
+     "texto": "la",
+     "inicio": 6.307,
+     "fin": 6.405
+    },
+    {
+     "texto": "firma",
+     "inicio": 6.416,
+     "fin": 6.666
+    },
+    {
+     "texto": "del",
+     "inicio": 6.677,
+     "fin": 6.829
+    },
+    {
+     "texto": "presidente",
+     "inicio": 6.84,
+     "fin": 7.362
+    },
+    {
+     "texto": "para",
+     "inicio": 7.373,
+     "fin": 7.579
+    },
+    {
+     "texto": "que",
+     "inicio": 7.59,
+     "fin": 7.699
+    },
+    {
+     "texto": "sea",
+     "inicio": 7.709,
+     "fin": 7.949
+    },
+    {
+     "texto": "ley",
+     "inicio": 7.959,
+     "fin": 8.166
+    }
+   ]
+  },
+  {
+   "texto": "Uno: más gente tendrá que declarar renta. El tope baja de 1.400 a 1.040 UVT: unos 54 millones al año.",
+   "inicio": 8.341,
+   "fin": 17.447,
+   "palabras": [
+    {
+     "texto": "Uno",
+     "inicio": 8.341,
+     "fin": 8.574
+    },
+    {
+     "texto": "más",
+     "inicio": 8.846,
+     "fin": 9.031
+    },
+    {
+     "texto": "gente",
+     "inicio": 9.042,
+     "fin": 9.335
+    },
+    {
+     "texto": "tendrá",
+     "inicio": 9.346,
+     "fin": 9.661
+    },
+    {
+     "texto": "que",
+     "inicio": 9.672,
+     "fin": 9.781
+    },
+    {
+     "texto": "declarar",
+     "inicio": 9.792,
+     "fin": 10.205
+    },
+    {
+     "texto": "renta",
+     "inicio": 10.216,
+     "fin": 10.585
+    },
+    {
+     "texto": "El",
+     "inicio": 11.34,
+     "fin": 11.524
+    },
+    {
+     "texto": "tope",
+     "inicio": 11.535,
+     "fin": 11.774
+    },
+    {
+     "texto": "baja",
+     "inicio": 11.785,
+     "fin": 12.024
+    },
+    {
+     "texto": "de",
+     "inicio": 12.035,
+     "fin": 12.144
+    },
+    {
+     "texto": "1.400",
+     "inicio": 12.155,
+     "fin": 13.057
+    },
+    {
+     "texto": "a",
+     "inicio": 13.057,
+     "fin": 13.959
+    },
+    {
+     "texto": "1.040",
+     "inicio": 13.959,
+     "fin": 14.861
+    },
+    {
+     "texto": "UVT",
+     "inicio": 14.872,
+     "fin": 15.405
+    },
+    {
+     "texto": "unos",
+     "inicio": 15.666,
+     "fin": 16.119
+    },
+    {
+     "texto": "54",
+     "inicio": 16.119,
+     "fin": 16.571
+    },
+    {
+     "texto": "millones",
+     "inicio": 16.571,
+     "fin": 17.024
+    },
+    {
+     "texto": "al",
+     "inicio": 17.035,
+     "fin": 17.144
+    },
+    {
+     "texto": "año",
+     "inicio": 17.155,
+     "fin": 17.437
+    }
+   ]
+  },
+  {
+   "texto": "O sea, si te entran en promedio más de cuatro millones y medio al mes, te tocaría declarar. Declarar no siempre es pagar.",
+   "inicio": 17.567,
+   "fin": 24.526,
+   "palabras": [
+    {
+     "texto": "O",
+     "inicio": 17.567,
+     "fin": 17.586
+    },
+    {
+     "texto": "sea",
+     "inicio": 17.597,
+     "fin": 17.923
+    },
+    {
+     "texto": "si",
+     "inicio": 18.206,
+     "fin": 18.336
+    },
+    {
+     "texto": "te",
+     "inicio": 18.347,
+     "fin": 18.466
+    },
+    {
+     "texto": "entran",
+     "inicio": 18.477,
+     "fin": 18.782
+    },
+    {
+     "texto": "en",
+     "inicio": 18.793,
+     "fin": 18.879
+    },
+    {
+     "texto": "promedio",
+     "inicio": 18.89,
+     "fin": 19.282
+    },
+    {
+     "texto": "más",
+     "inicio": 19.293,
+     "fin": 19.488
+    },
+    {
+     "texto": "de",
+     "inicio": 19.499,
+     "fin": 19.575
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 19.586,
+     "fin": 19.869
+    },
+    {
+     "texto": "millones",
+     "inicio": 19.879,
+     "fin": 20.303
+    },
+    {
+     "texto": "y",
+     "inicio": 20.314,
+     "fin": 20.358
+    },
+    {
+     "texto": "medio",
+     "inicio": 20.369,
+     "fin": 20.629
+    },
+    {
+     "texto": "al",
+     "inicio": 20.64,
+     "fin": 20.716
+    },
+    {
+     "texto": "mes",
+     "inicio": 20.727,
+     "fin": 21.01
+    },
+    {
+     "texto": "te",
+     "inicio": 21.216,
+     "fin": 21.314
+    },
+    {
+     "texto": "tocaría",
+     "inicio": 21.325,
+     "fin": 21.749
+    },
+    {
+     "texto": "declarar",
+     "inicio": 21.76,
+     "fin": 22.303
+    },
+    {
+     "texto": "Declarar",
+     "inicio": 23.058,
+     "fin": 23.547
+    },
+    {
+     "texto": "no",
+     "inicio": 23.558,
+     "fin": 23.699
+    },
+    {
+     "texto": "siempre",
+     "inicio": 23.71,
+     "fin": 24.047
+    },
+    {
+     "texto": "es",
+     "inicio": 24.058,
+     "fin": 24.156
+    },
+    {
+     "texto": "pagar",
+     "inicio": 24.166,
+     "fin": 24.526
+    }
+   ]
+  },
+  {
+   "texto": "Dos: la renta exenta de los asalariados baja de unos 41 a unos 33 millones al año.",
+   "inicio": 24.646,
+   "fin": 29.801,
+   "palabras": [
+    {
+     "texto": "Dos",
+     "inicio": 24.646,
+     "fin": 24.949
+    },
+    {
+     "texto": "la",
+     "inicio": 25.199,
+     "fin": 25.296
+    },
+    {
+     "texto": "renta",
+     "inicio": 25.307,
+     "fin": 25.568
+    },
+    {
+     "texto": "exenta",
+     "inicio": 25.579,
+     "fin": 25.938
+    },
+    {
+     "texto": "de",
+     "inicio": 25.949,
+     "fin": 26.046
+    },
+    {
+     "texto": "los",
+     "inicio": 26.057,
+     "fin": 26.199
+    },
+    {
+     "texto": "asalariados",
+     "inicio": 26.209,
+     "fin": 26.818
+    },
+    {
+     "texto": "baja",
+     "inicio": 26.829,
+     "fin": 27.057
+    },
+    {
+     "texto": "de",
+     "inicio": 27.068,
+     "fin": 27.177
+    },
+    {
+     "texto": "unos",
+     "inicio": 27.188,
+     "fin": 27.47
+    },
+    {
+     "texto": "41",
+     "inicio": 27.47,
+     "fin": 27.753
+    },
+    {
+     "texto": "a",
+     "inicio": 27.753,
+     "fin": 28.036
+    },
+    {
+     "texto": "unos",
+     "inicio": 28.046,
+     "fin": 28.492
+    },
+    {
+     "texto": "33",
+     "inicio": 28.492,
+     "fin": 28.938
+    },
+    {
+     "texto": "millones",
+     "inicio": 28.938,
+     "fin": 29.383
+    },
+    {
+     "texto": "al",
+     "inicio": 29.394,
+     "fin": 29.503
+    },
+    {
+     "texto": "año",
+     "inicio": 29.514,
+     "fin": 29.796
+    }
+   ]
+  },
+  {
+   "texto": "Tres: el trago. Licores y vinos pasan del 5 al 19 % de IVA, después de cuatro meses de transición.",
+   "inicio": 29.921,
+   "fin": 36.789,
+   "palabras": [
+    {
+     "texto": "Tres",
+     "inicio": 29.921,
+     "fin": 30.219
+    },
+    {
+     "texto": "el",
+     "inicio": 30.437,
+     "fin": 30.589
+    },
+    {
+     "texto": "trago",
+     "inicio": 30.6,
+     "fin": 30.98
+    },
+    {
+     "texto": "Licores",
+     "inicio": 31.723,
+     "fin": 32.18
+    },
+    {
+     "texto": "y",
+     "inicio": 32.191,
+     "fin": 32.234
+    },
+    {
+     "texto": "vinos",
+     "inicio": 32.245,
+     "fin": 32.56
+    },
+    {
+     "texto": "pasan",
+     "inicio": 32.571,
+     "fin": 32.865
+    },
+    {
+     "texto": "del",
+     "inicio": 32.876,
+     "fin": 33.123
+    },
+    {
+     "texto": "5",
+     "inicio": 33.123,
+     "fin": 33.37
+    },
+    {
+     "texto": "al",
+     "inicio": 33.37,
+     "fin": 33.617
+    },
+    {
+     "texto": "19",
+     "inicio": 33.617,
+     "fin": 33.865
+    },
+    {
+     "texto": "%",
+     "inicio": 33.876,
+     "fin": 34.343
+    },
+    {
+     "texto": "de",
+     "inicio": 34.354,
+     "fin": 34.452
+    },
+    {
+     "texto": "IVA",
+     "inicio": 34.463,
+     "fin": 34.723
+    },
+    {
+     "texto": "después",
+     "inicio": 34.995,
+     "fin": 35.332
+    },
+    {
+     "texto": "de",
+     "inicio": 35.343,
+     "fin": 35.419
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 35.43,
+     "fin": 35.745
+    },
+    {
+     "texto": "meses",
+     "inicio": 35.756,
+     "fin": 36.071
+    },
+    {
+     "texto": "de",
+     "inicio": 36.082,
+     "fin": 36.158
+    },
+    {
+     "texto": "transición",
+     "inicio": 36.169,
+     "fin": 36.789
+    }
+   ]
+  },
+  {
+   "texto": "Cuatro: el presidente tendrá seis meses para fusionar o eliminar entidades y recortar personal.",
+   "inicio": 36.909,
+   "fin": 41.727,
+   "palabras": [
+    {
+     "texto": "Cuatro",
+     "inicio": 36.909,
+     "fin": 37.168
+    },
+    {
+     "texto": "el",
+     "inicio": 37.396,
+     "fin": 37.526
+    },
+    {
+     "texto": "presidente",
+     "inicio": 37.537,
+     "fin": 38.037
+    },
+    {
+     "texto": "tendrá",
+     "inicio": 38.048,
+     "fin": 38.363
+    },
+    {
+     "texto": "seis",
+     "inicio": 38.374,
+     "fin": 38.646
+    },
+    {
+     "texto": "meses",
+     "inicio": 38.657,
+     "fin": 38.983
+    },
+    {
+     "texto": "para",
+     "inicio": 38.994,
+     "fin": 39.157
+    },
+    {
+     "texto": "fusionar",
+     "inicio": 39.168,
+     "fin": 39.602
+    },
+    {
+     "texto": "o",
+     "inicio": 39.613,
+     "fin": 39.668
+    },
+    {
+     "texto": "eliminar",
+     "inicio": 39.679,
+     "fin": 40.07
+    },
+    {
+     "texto": "entidades",
+     "inicio": 40.081,
+     "fin": 40.646
+    },
+    {
+     "texto": "y",
+     "inicio": 40.657,
+     "fin": 40.733
+    },
+    {
+     "texto": "recortar",
+     "inicio": 40.744,
+     "fin": 41.211
+    },
+    {
+     "texto": "personal",
+     "inicio": 41.222,
+     "fin": 41.722
+    }
+   ]
+  },
+  {
+   "texto": "La meta es ahorrar el equivalente al 2 % del PIB hacia 2030.",
+   "inicio": 41.847,
+   "fin": 45.779,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 41.847,
+     "fin": 41.919
+    },
+    {
+     "texto": "meta",
+     "inicio": 41.93,
+     "fin": 42.224
+    },
+    {
+     "texto": "es",
+     "inicio": 42.234,
+     "fin": 42.365
+    },
+    {
+     "texto": "ahorrar",
+     "inicio": 42.376,
+     "fin": 42.702
+    },
+    {
+     "texto": "el",
+     "inicio": 42.713,
+     "fin": 42.811
+    },
+    {
+     "texto": "equivalente",
+     "inicio": 42.821,
+     "fin": 43.365
+    },
+    {
+     "texto": "al",
+     "inicio": 43.376,
+     "fin": 43.463
+    },
+    {
+     "texto": "2",
+     "inicio": 43.474,
+     "fin": 43.811
+    },
+    {
+     "texto": "%",
+     "inicio": 43.811,
+     "fin": 44.148
+    },
+    {
+     "texto": "del",
+     "inicio": 44.158,
+     "fin": 44.311
+    },
+    {
+     "texto": "PIB",
+     "inicio": 44.321,
+     "fin": 44.756
+    },
+    {
+     "texto": "hacia",
+     "inicio": 44.767,
+     "fin": 44.995
+    },
+    {
+     "texto": "2030",
+     "inicio": 45.006,
+     "fin": 45.778
+    }
+   ]
+  },
+  {
+   "texto": "¿Esta ley te toca a ti?",
+   "inicio": 45.899,
+   "fin": 47.04,
+   "palabras": [
+    {
+     "texto": "Esta",
+     "inicio": 45.899,
+     "fin": 46.09
+    },
+    {
+     "texto": "ley",
+     "inicio": 46.101,
+     "fin": 46.286
+    },
+    {
+     "texto": "te",
+     "inicio": 46.297,
+     "fin": 46.405
+    },
+    {
+     "texto": "toca",
+     "inicio": 46.416,
+     "fin": 46.72
+    },
+    {
+     "texto": "a",
+     "inicio": 46.731,
+     "fin": 46.786
+    },
+    {
+     "texto": "ti",
+     "inicio": 46.797,
+     "fin": 47.025
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 47.16,
+   "fin": 52.757,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 47.16,
+     "fin": 47.351
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 47.362,
+     "fin": 47.786
+    },
+    {
+     "texto": "Natural",
+     "inicio": 47.797,
+     "fin": 48.253
+    },
+    {
+     "texto": "Y",
+     "inicio": 48.997,
+     "fin": 49.127
+    },
+    {
+     "texto": "tú",
+     "inicio": 49.138,
+     "fin": 49.366
+    },
+    {
+     "texto": "qué",
+     "inicio": 49.616,
+     "fin": 49.725
+    },
+    {
+     "texto": "tan",
+     "inicio": 49.736,
+     "fin": 49.877
+    },
+    {
+     "texto": "curioso",
+     "inicio": 49.888,
+     "fin": 50.334
+    },
+    {
+     "texto": "eres",
+     "inicio": 50.345,
+     "fin": 50.736
+    },
+    {
+     "texto": "Te",
+     "inicio": 51.486,
+     "fin": 51.584
+    },
+    {
+     "texto": "leo",
+     "inicio": 51.595,
+     "fin": 51.812
+    },
+    {
+     "texto": "en",
+     "inicio": 51.823,
+     "fin": 51.877
+    },
+    {
+     "texto": "los",
+     "inicio": 51.888,
+     "fin": 51.997
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 52.008,
+     "fin": 52.725
+    }
+   ]
+  }
+ ],
+ "duracion": 53.957
+}
