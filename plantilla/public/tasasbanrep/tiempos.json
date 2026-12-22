@@ -1,0 +1,850 @@
+{
+ "lineas": [
+  {
+   "texto": "El Banco de la República subió la tasa de interés, y casi nadie lo esperaba. ¿Qué tiene que ver con tu bolsillo?",
+   "inicio": 0.0,
+   "fin": 5.891,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 0.0,
+     "fin": 0.086
+    },
+    {
+     "texto": "Banco",
+     "inicio": 0.097,
+     "fin": 0.358
+    },
+    {
+     "texto": "de",
+     "inicio": 0.369,
+     "fin": 0.467
+    },
+    {
+     "texto": "la",
+     "inicio": 0.478,
+     "fin": 0.565
+    },
+    {
+     "texto": "República",
+     "inicio": 0.575,
+     "fin": 1.021
+    },
+    {
+     "texto": "subió",
+     "inicio": 1.032,
+     "fin": 1.336
+    },
+    {
+     "texto": "la",
+     "inicio": 1.347,
+     "fin": 1.445
+    },
+    {
+     "texto": "tasa",
+     "inicio": 1.456,
+     "fin": 1.717
+    },
+    {
+     "texto": "de",
+     "inicio": 1.728,
+     "fin": 1.804
+    },
+    {
+     "texto": "interés",
+     "inicio": 1.815,
+     "fin": 2.26
+    },
+    {
+     "texto": "y",
+     "inicio": 2.456,
+     "fin": 2.543
+    },
+    {
+     "texto": "casi",
+     "inicio": 2.554,
+     "fin": 2.858
+    },
+    {
+     "texto": "nadie",
+     "inicio": 2.869,
+     "fin": 3.173
+    },
+    {
+     "texto": "lo",
+     "inicio": 3.184,
+     "fin": 3.238
+    },
+    {
+     "texto": "esperaba",
+     "inicio": 3.249,
+     "fin": 3.749
+    },
+    {
+     "texto": "Qué",
+     "inicio": 4.493,
+     "fin": 4.612
+    },
+    {
+     "texto": "tiene",
+     "inicio": 4.623,
+     "fin": 4.83
+    },
+    {
+     "texto": "que",
+     "inicio": 4.841,
+     "fin": 4.938
+    },
+    {
+     "texto": "ver",
+     "inicio": 4.949,
+     "fin": 5.112
+    },
+    {
+     "texto": "con",
+     "inicio": 5.123,
+     "fin": 5.275
+    },
+    {
+     "texto": "tu",
+     "inicio": 5.286,
+     "fin": 5.373
+    },
+    {
+     "texto": "bolsillo",
+     "inicio": 5.384,
+     "fin": 5.891
+    }
+   ]
+  },
+  {
+   "texto": "El viernes 18 de diciembre la pasó del 12,25 al 12,50 %.",
+   "inicio": 6.011,
+   "fin": 11.094,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 6.011,
+     "fin": 6.103
+    },
+    {
+     "texto": "viernes",
+     "inicio": 6.114,
+     "fin": 6.511
+    },
+    {
+     "texto": "18",
+     "inicio": 6.511,
+     "fin": 6.908
+    },
+    {
+     "texto": "de",
+     "inicio": 6.908,
+     "fin": 7.305
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 7.305,
+     "fin": 7.701
+    },
+    {
+     "texto": "la",
+     "inicio": 7.712,
+     "fin": 7.788
+    },
+    {
+     "texto": "pasó",
+     "inicio": 7.799,
+     "fin": 8.06
+    },
+    {
+     "texto": "del",
+     "inicio": 8.071,
+     "fin": 8.688
+    },
+    {
+     "texto": "12,25",
+     "inicio": 8.688,
+     "fin": 9.305
+    },
+    {
+     "texto": "al",
+     "inicio": 9.305,
+     "fin": 9.921
+    },
+    {
+     "texto": "12,50",
+     "inicio": 9.921,
+     "fin": 10.538
+    },
+    {
+     "texto": "%",
+     "inicio": 10.549,
+     "fin": 11.093
+    }
+   ]
+  },
+  {
+   "texto": "Los analistas esperaban que la dejara quieta. Y la junta se dividió: cuatro por subir, dos por mantener y uno por bajar.",
+   "inicio": 11.214,
+   "fin": 18.001,
+   "palabras": [
+    {
+     "texto": "Los",
+     "inicio": 11.214,
+     "fin": 11.341
+    },
+    {
+     "texto": "analistas",
+     "inicio": 11.351,
+     "fin": 11.851
+    },
+    {
+     "texto": "esperaban",
+     "inicio": 11.862,
+     "fin": 12.33
+    },
+    {
+     "texto": "que",
+     "inicio": 12.341,
+     "fin": 12.449
+    },
+    {
+     "texto": "la",
+     "inicio": 12.46,
+     "fin": 12.525
+    },
+    {
+     "texto": "dejara",
+     "inicio": 12.536,
+     "fin": 12.884
+    },
+    {
+     "texto": "quieta",
+     "inicio": 12.895,
+     "fin": 13.275
+    },
+    {
+     "texto": "Y",
+     "inicio": 14.019,
+     "fin": 14.127
+    },
+    {
+     "texto": "la",
+     "inicio": 14.138,
+     "fin": 14.247
+    },
+    {
+     "texto": "junta",
+     "inicio": 14.258,
+     "fin": 14.551
+    },
+    {
+     "texto": "se",
+     "inicio": 14.562,
+     "fin": 14.671
+    },
+    {
+     "texto": "dividió",
+     "inicio": 14.682,
+     "fin": 15.106
+    },
+    {
+     "texto": "cuatro",
+     "inicio": 15.345,
+     "fin": 15.617
+    },
+    {
+     "texto": "por",
+     "inicio": 15.627,
+     "fin": 15.758
+    },
+    {
+     "texto": "subir",
+     "inicio": 15.769,
+     "fin": 16.073
+    },
+    {
+     "texto": "dos",
+     "inicio": 16.345,
+     "fin": 16.508
+    },
+    {
+     "texto": "por",
+     "inicio": 16.519,
+     "fin": 16.66
+    },
+    {
+     "texto": "mantener",
+     "inicio": 16.671,
+     "fin": 17.117
+    },
+    {
+     "texto": "y",
+     "inicio": 17.127,
+     "fin": 17.225
+    },
+    {
+     "texto": "uno",
+     "inicio": 17.236,
+     "fin": 17.454
+    },
+    {
+     "texto": "por",
+     "inicio": 17.464,
+     "fin": 17.627
+    },
+    {
+     "texto": "bajar",
+     "inicio": 17.638,
+     "fin": 18.001
+    }
+   ]
+  },
+  {
+   "texto": "¿La razón? La inflación y el aumento del salario mínimo.",
+   "inicio": 18.121,
+   "fin": 21.582,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 18.121,
+     "fin": 18.209
+    },
+    {
+     "texto": "razón",
+     "inicio": 18.22,
+     "fin": 18.665
+    },
+    {
+     "texto": "La",
+     "inicio": 19.42,
+     "fin": 19.55
+    },
+    {
+     "texto": "inflación",
+     "inicio": 19.561,
+     "fin": 20.028
+    },
+    {
+     "texto": "y",
+     "inicio": 20.039,
+     "fin": 20.115
+    },
+    {
+     "texto": "el",
+     "inicio": 20.126,
+     "fin": 20.202
+    },
+    {
+     "texto": "aumento",
+     "inicio": 20.213,
+     "fin": 20.593
+    },
+    {
+     "texto": "del",
+     "inicio": 20.604,
+     "fin": 20.746
+    },
+    {
+     "texto": "salario",
+     "inicio": 20.756,
+     "fin": 21.137
+    },
+    {
+     "texto": "mínimo",
+     "inicio": 21.148,
+     "fin": 21.561
+    }
+   ]
+  },
+  {
+   "texto": "Cuando el Banco sube su tasa, a los bancos les sale más cara la plata, y se lo trasladan a sus clientes.",
+   "inicio": 21.702,
+   "fin": 26.893,
+   "palabras": [
+    {
+     "texto": "Cuando",
+     "inicio": 21.702,
+     "fin": 21.845
+    },
+    {
+     "texto": "el",
+     "inicio": 21.856,
+     "fin": 21.921
+    },
+    {
+     "texto": "Banco",
+     "inicio": 21.932,
+     "fin": 22.192
+    },
+    {
+     "texto": "sube",
+     "inicio": 22.203,
+     "fin": 22.432
+    },
+    {
+     "texto": "su",
+     "inicio": 22.442,
+     "fin": 22.573
+    },
+    {
+     "texto": "tasa",
+     "inicio": 22.584,
+     "fin": 22.899
+    },
+    {
+     "texto": "a",
+     "inicio": 23.138,
+     "fin": 23.225
+    },
+    {
+     "texto": "los",
+     "inicio": 23.236,
+     "fin": 23.41
+    },
+    {
+     "texto": "bancos",
+     "inicio": 23.421,
+     "fin": 23.747
+    },
+    {
+     "texto": "les",
+     "inicio": 23.758,
+     "fin": 23.866
+    },
+    {
+     "texto": "sale",
+     "inicio": 23.877,
+     "fin": 24.084
+    },
+    {
+     "texto": "más",
+     "inicio": 24.095,
+     "fin": 24.323
+    },
+    {
+     "texto": "cara",
+     "inicio": 24.334,
+     "fin": 24.551
+    },
+    {
+     "texto": "la",
+     "inicio": 24.562,
+     "fin": 24.649
+    },
+    {
+     "texto": "plata",
+     "inicio": 24.66,
+     "fin": 25.008
+    },
+    {
+     "texto": "y",
+     "inicio": 25.258,
+     "fin": 25.323
+    },
+    {
+     "texto": "se",
+     "inicio": 25.334,
+     "fin": 25.464
+    },
+    {
+     "texto": "lo",
+     "inicio": 25.475,
+     "fin": 25.562
+    },
+    {
+     "texto": "trasladan",
+     "inicio": 25.573,
+     "fin": 26.062
+    },
+    {
+     "texto": "a",
+     "inicio": 26.073,
+     "fin": 26.106
+    },
+    {
+     "texto": "sus",
+     "inicio": 26.116,
+     "fin": 26.29
+    },
+    {
+     "texto": "clientes",
+     "inicio": 26.301,
+     "fin": 26.877
+    }
+   ]
+  },
+  {
+   "texto": "Las tarjetas de crédito, los créditos de consumo y los de tasa variable suelen subir.",
+   "inicio": 27.013,
+   "fin": 31.205,
+   "palabras": [
+    {
+     "texto": "Las",
+     "inicio": 27.013,
+     "fin": 27.142
+    },
+    {
+     "texto": "tarjetas",
+     "inicio": 27.153,
+     "fin": 27.588
+    },
+    {
+     "texto": "de",
+     "inicio": 27.599,
+     "fin": 27.675
+    },
+    {
+     "texto": "crédito",
+     "inicio": 27.685,
+     "fin": 28.109
+    },
+    {
+     "texto": "los",
+     "inicio": 28.403,
+     "fin": 28.522
+    },
+    {
+     "texto": "créditos",
+     "inicio": 28.533,
+     "fin": 28.925
+    },
+    {
+     "texto": "de",
+     "inicio": 28.935,
+     "fin": 29.012
+    },
+    {
+     "texto": "consumo",
+     "inicio": 29.022,
+     "fin": 29.479
+    },
+    {
+     "texto": "y",
+     "inicio": 29.49,
+     "fin": 29.533
+    },
+    {
+     "texto": "los",
+     "inicio": 29.544,
+     "fin": 29.696
+    },
+    {
+     "texto": "de",
+     "inicio": 29.707,
+     "fin": 29.794
+    },
+    {
+     "texto": "tasa",
+     "inicio": 29.805,
+     "fin": 30.055
+    },
+    {
+     "texto": "variable",
+     "inicio": 30.066,
+     "fin": 30.457
+    },
+    {
+     "texto": "suelen",
+     "inicio": 30.468,
+     "fin": 30.783
+    },
+    {
+     "texto": "subir",
+     "inicio": 30.794,
+     "fin": 31.196
+    }
+   ]
+  },
+  {
+   "texto": "Si tu crédito es a tasa fija, la cuota que ya tienes no cambia.",
+   "inicio": 31.325,
+   "fin": 34.528,
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 31.325,
+     "fin": 31.453
+    },
+    {
+     "texto": "tu",
+     "inicio": 31.463,
+     "fin": 31.561
+    },
+    {
+     "texto": "crédito",
+     "inicio": 31.572,
+     "fin": 31.953
+    },
+    {
+     "texto": "es",
+     "inicio": 31.963,
+     "fin": 32.083
+    },
+    {
+     "texto": "a",
+     "inicio": 32.094,
+     "fin": 32.148
+    },
+    {
+     "texto": "tasa",
+     "inicio": 32.159,
+     "fin": 32.409
+    },
+    {
+     "texto": "fija",
+     "inicio": 32.42,
+     "fin": 32.724
+    },
+    {
+     "texto": "la",
+     "inicio": 32.996,
+     "fin": 33.072
+    },
+    {
+     "texto": "cuota",
+     "inicio": 33.083,
+     "fin": 33.355
+    },
+    {
+     "texto": "que",
+     "inicio": 33.366,
+     "fin": 33.474
+    },
+    {
+     "texto": "ya",
+     "inicio": 33.485,
+     "fin": 33.637
+    },
+    {
+     "texto": "tienes",
+     "inicio": 33.648,
+     "fin": 33.985
+    },
+    {
+     "texto": "no",
+     "inicio": 33.996,
+     "fin": 34.126
+    },
+    {
+     "texto": "cambia",
+     "inicio": 34.137,
+     "fin": 34.528
+    }
+   ]
+  },
+  {
+   "texto": "Y la otra cara: los CDT y algunas cuentas de ahorro suelen pagar un poco más.",
+   "inicio": 34.648,
+   "fin": 38.755,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 34.648,
+     "fin": 34.698
+    },
+    {
+     "texto": "la",
+     "inicio": 34.709,
+     "fin": 34.839
+    },
+    {
+     "texto": "otra",
+     "inicio": 34.85,
+     "fin": 35.057
+    },
+    {
+     "texto": "cara",
+     "inicio": 35.068,
+     "fin": 35.34
+    },
+    {
+     "texto": "los",
+     "inicio": 35.633,
+     "fin": 35.731
+    },
+    {
+     "texto": "CDT",
+     "inicio": 35.742,
+     "fin": 36.144
+    },
+    {
+     "texto": "y",
+     "inicio": 36.155,
+     "fin": 36.242
+    },
+    {
+     "texto": "algunas",
+     "inicio": 36.253,
+     "fin": 36.6
+    },
+    {
+     "texto": "cuentas",
+     "inicio": 36.611,
+     "fin": 36.948
+    },
+    {
+     "texto": "de",
+     "inicio": 36.959,
+     "fin": 37.024
+    },
+    {
+     "texto": "ahorro",
+     "inicio": 37.035,
+     "fin": 37.339
+    },
+    {
+     "texto": "suelen",
+     "inicio": 37.35,
+     "fin": 37.666
+    },
+    {
+     "texto": "pagar",
+     "inicio": 37.676,
+     "fin": 37.959
+    },
+    {
+     "texto": "un",
+     "inicio": 37.97,
+     "fin": 38.079
+    },
+    {
+     "texto": "poco",
+     "inicio": 38.089,
+     "fin": 38.35
+    },
+    {
+     "texto": "más",
+     "inicio": 38.361,
+     "fin": 38.72
+    }
+   ]
+  },
+  {
+   "texto": "¿Tu crédito es a tasa fija o variable?",
+   "inicio": 38.875,
+   "fin": 40.594,
+   "palabras": [
+    {
+     "texto": "Tu",
+     "inicio": 38.875,
+     "fin": 38.899
+    },
+    {
+     "texto": "crédito",
+     "inicio": 38.91,
+     "fin": 39.279
+    },
+    {
+     "texto": "es",
+     "inicio": 39.29,
+     "fin": 39.41
+    },
+    {
+     "texto": "a",
+     "inicio": 39.421,
+     "fin": 39.475
+    },
+    {
+     "texto": "tasa",
+     "inicio": 39.486,
+     "fin": 39.758
+    },
+    {
+     "texto": "fija",
+     "inicio": 39.769,
+     "fin": 40.051
+    },
+    {
+     "texto": "o",
+     "inicio": 40.062,
+     "fin": 40.116
+    },
+    {
+     "texto": "variable",
+     "inicio": 40.127,
+     "fin": 40.594
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 40.714,
+   "fin": 46.31,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 40.714,
+     "fin": 40.905
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 40.915,
+     "fin": 41.339
+    },
+    {
+     "texto": "Natural",
+     "inicio": 41.35,
+     "fin": 41.807
+    },
+    {
+     "texto": "Y",
+     "inicio": 42.55,
+     "fin": 42.681
+    },
+    {
+     "texto": "tú",
+     "inicio": 42.692,
+     "fin": 42.92
+    },
+    {
+     "texto": "qué",
+     "inicio": 43.17,
+     "fin": 43.279
+    },
+    {
+     "texto": "tan",
+     "inicio": 43.289,
+     "fin": 43.431
+    },
+    {
+     "texto": "curioso",
+     "inicio": 43.442,
+     "fin": 43.887
+    },
+    {
+     "texto": "eres",
+     "inicio": 43.898,
+     "fin": 44.289
+    },
+    {
+     "texto": "Te",
+     "inicio": 45.039,
+     "fin": 45.137
+    },
+    {
+     "texto": "leo",
+     "inicio": 45.148,
+     "fin": 45.365
+    },
+    {
+     "texto": "en",
+     "inicio": 45.376,
+     "fin": 45.431
+    },
+    {
+     "texto": "los",
+     "inicio": 45.442,
+     "fin": 45.55
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 45.561,
+     "fin": 46.279
+    }
+   ]
+  }
+ ],
+ "duracion": 47.51
+}
