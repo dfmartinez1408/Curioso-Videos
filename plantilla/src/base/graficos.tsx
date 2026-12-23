@@ -993,3 +993,34 @@ export const Tijeras: React.FC<Ico & { a?: number }> = ({ s = 200, c = "#ff5a6e"
     <circle cx="50" cy="50" r="4" fill={T} />
   </svg>
 );
+
+// ---------- Compras en el exterior ----------
+/** Carrito de compras. */
+export const Carrito: React.FC<Ico> = ({ s = 170, c = "#c9d3ea" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M6 18 H20 L30 66 H80 L90 30 H24" fill="none" stroke={T} strokeWidth="7" strokeLinejoin="round" strokeLinecap="round" />
+    <path d="M24 30 H90 L80 66 H30 Z" fill={c} {...sw} />
+    {[44, 58, 72].map((x) => <path key={x} d={`M${x} 34 L${x - 2} 62`} stroke={T} strokeWidth="3" />)}
+    <circle cx="36" cy="82" r="7" fill="#3a3550" {...sw} strokeWidth={4} /><circle cx="74" cy="82" r="7" fill="#3a3550" {...sw} strokeWidth={4} />
+  </svg>
+);
+
+/** Bolsa de compras. */
+export const BolsaCompra: React.FC<Ico> = ({ s = 170, c = "#ff7ab6" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M36 32 Q36 10 50 10 Q64 10 64 32" fill="none" stroke="#ffd1e6" strokeWidth="8" strokeLinecap="round" />
+    <path d="M18 30 H82 L88 92 H12 Z" fill={c} {...sw} />
+    <path d="M18 30 L24 92" stroke="#fff" strokeWidth="4" opacity={0.3} />
+  </svg>
+);
+
+/** Celular con una tienda en pantalla. */
+export const Celular: React.FC<Ico> = ({ s = 200, c = "#3a3f5c" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="26" y="4" width="48" height="92" rx="10" fill={c} {...sw} />
+    <rect x="31" y="14" width="38" height="68" rx="4" fill="#f4f6fb" />
+    {[0, 1, 2, 3].map((i) => <rect key={i} x={34 + (i % 2) * 17} y={18 + Math.floor(i / 2) * 22} width="14" height="18" rx="3" fill={["#ff7ab6", C.oro, C.cielo, C.verde][i]} />)}
+    <rect x="34" y="66" width="31" height="11" rx="5" fill={C.rojo} />
+    <circle cx="50" cy="89" r="3" fill="#9aa6c8" />
+  </svg>
+);

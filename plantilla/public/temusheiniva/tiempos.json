@@ -1,0 +1,770 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Compras en Temu, Shein o Amazon? Desde el primero de enero te podría salir más caro. Te explico por qué.",
+   "inicio": 0.0,
+   "fin": 6.765,
+   "palabras": [
+    {
+     "texto": "Compras",
+     "inicio": 0.0,
+     "fin": 0.273
+    },
+    {
+     "texto": "en",
+     "inicio": 0.284,
+     "fin": 0.415
+    },
+    {
+     "texto": "Temu",
+     "inicio": 0.426,
+     "fin": 0.752
+    },
+    {
+     "texto": "Shein",
+     "inicio": 0.991,
+     "fin": 1.284
+    },
+    {
+     "texto": "o",
+     "inicio": 1.295,
+     "fin": 1.404
+    },
+    {
+     "texto": "Amazon",
+     "inicio": 1.415,
+     "fin": 1.871
+    },
+    {
+     "texto": "Desde",
+     "inicio": 2.615,
+     "fin": 2.897
+    },
+    {
+     "texto": "el",
+     "inicio": 2.908,
+     "fin": 2.984
+    },
+    {
+     "texto": "primero",
+     "inicio": 2.995,
+     "fin": 3.299
+    },
+    {
+     "texto": "de",
+     "inicio": 3.31,
+     "fin": 3.408
+    },
+    {
+     "texto": "enero",
+     "inicio": 3.419,
+     "fin": 3.691
+    },
+    {
+     "texto": "te",
+     "inicio": 3.702,
+     "fin": 3.821
+    },
+    {
+     "texto": "podría",
+     "inicio": 3.832,
+     "fin": 4.158
+    },
+    {
+     "texto": "salir",
+     "inicio": 4.169,
+     "fin": 4.517
+    },
+    {
+     "texto": "más",
+     "inicio": 4.528,
+     "fin": 4.723
+    },
+    {
+     "texto": "caro",
+     "inicio": 4.734,
+     "fin": 5.06
+    },
+    {
+     "texto": "Te",
+     "inicio": 5.81,
+     "fin": 5.908
+    },
+    {
+     "texto": "explico",
+     "inicio": 5.919,
+     "fin": 6.365
+    },
+    {
+     "texto": "por",
+     "inicio": 6.376,
+     "fin": 6.539
+    },
+    {
+     "texto": "qué",
+     "inicio": 6.549,
+     "fin": 6.765
+    }
+   ]
+  },
+  {
+   "texto": "Hoy, los paquetes del exterior de hasta doscientos dólares no pagan IVA, si llegan por correo o mensajería.",
+   "inicio": 6.885,
+   "fin": 12.43,
+   "palabras": [
+    {
+     "texto": "Hoy",
+     "inicio": 6.885,
+     "fin": 7.069
+    },
+    {
+     "texto": "los",
+     "inicio": 7.385,
+     "fin": 7.515
+    },
+    {
+     "texto": "paquetes",
+     "inicio": 7.526,
+     "fin": 7.928
+    },
+    {
+     "texto": "del",
+     "inicio": 7.939,
+     "fin": 8.048
+    },
+    {
+     "texto": "exterior",
+     "inicio": 8.058,
+     "fin": 8.493
+    },
+    {
+     "texto": "de",
+     "inicio": 8.504,
+     "fin": 8.58
+    },
+    {
+     "texto": "hasta",
+     "inicio": 8.591,
+     "fin": 8.765
+    },
+    {
+     "texto": "doscientos",
+     "inicio": 8.776,
+     "fin": 9.254
+    },
+    {
+     "texto": "dólares",
+     "inicio": 9.265,
+     "fin": 9.656
+    },
+    {
+     "texto": "no",
+     "inicio": 9.667,
+     "fin": 9.83
+    },
+    {
+     "texto": "pagan",
+     "inicio": 9.841,
+     "fin": 10.134
+    },
+    {
+     "texto": "IVA",
+     "inicio": 10.145,
+     "fin": 10.384
+    },
+    {
+     "texto": "si",
+     "inicio": 10.635,
+     "fin": 10.765
+    },
+    {
+     "texto": "llegan",
+     "inicio": 10.776,
+     "fin": 11.08
+    },
+    {
+     "texto": "por",
+     "inicio": 11.091,
+     "fin": 11.243
+    },
+    {
+     "texto": "correo",
+     "inicio": 11.254,
+     "fin": 11.667
+    },
+    {
+     "texto": "o",
+     "inicio": 11.678,
+     "fin": 11.743
+    },
+    {
+     "texto": "mensajería",
+     "inicio": 11.754,
+     "fin": 12.43
+    }
+   ]
+  },
+  {
+   "texto": "La Ley de Rescate elimina esa excepción del Estatuto Tributario.",
+   "inicio": 12.55,
+   "fin": 15.722,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 12.55,
+     "fin": 12.644
+    },
+    {
+     "texto": "Ley",
+     "inicio": 12.655,
+     "fin": 12.84
+    },
+    {
+     "texto": "de",
+     "inicio": 12.851,
+     "fin": 12.949
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 12.959,
+     "fin": 13.372
+    },
+    {
+     "texto": "elimina",
+     "inicio": 13.383,
+     "fin": 13.807
+    },
+    {
+     "texto": "esa",
+     "inicio": 13.818,
+     "fin": 13.992
+    },
+    {
+     "texto": "excepción",
+     "inicio": 14.003,
+     "fin": 14.492
+    },
+    {
+     "texto": "del",
+     "inicio": 14.503,
+     "fin": 14.622
+    },
+    {
+     "texto": "Estatuto",
+     "inicio": 14.633,
+     "fin": 15.122
+    },
+    {
+     "texto": "Tributario",
+     "inicio": 15.133,
+     "fin": 15.722
+    }
+   ]
+  },
+  {
+   "texto": "Desde el primero de enero de dos mil veintisiete, esas compras pagarían el IVA general: diecinueve por ciento.",
+   "inicio": 15.842,
+   "fin": 21.413,
+   "palabras": [
+    {
+     "texto": "Desde",
+     "inicio": 15.842,
+     "fin": 16.079
+    },
+    {
+     "texto": "el",
+     "inicio": 16.09,
+     "fin": 16.177
+    },
+    {
+     "texto": "primero",
+     "inicio": 16.187,
+     "fin": 16.514
+    },
+    {
+     "texto": "de",
+     "inicio": 16.524,
+     "fin": 16.633
+    },
+    {
+     "texto": "enero",
+     "inicio": 16.644,
+     "fin": 16.916
+    },
+    {
+     "texto": "de",
+     "inicio": 16.927,
+     "fin": 17.003
+    },
+    {
+     "texto": "dos",
+     "inicio": 17.014,
+     "fin": 17.198
+    },
+    {
+     "texto": "mil",
+     "inicio": 17.209,
+     "fin": 17.34
+    },
+    {
+     "texto": "veintisiete",
+     "inicio": 17.35,
+     "fin": 17.937
+    },
+    {
+     "texto": "esas",
+     "inicio": 18.22,
+     "fin": 18.492
+    },
+    {
+     "texto": "compras",
+     "inicio": 18.503,
+     "fin": 18.861
+    },
+    {
+     "texto": "pagarían",
+     "inicio": 18.872,
+     "fin": 19.329
+    },
+    {
+     "texto": "el",
+     "inicio": 19.34,
+     "fin": 19.47
+    },
+    {
+     "texto": "IVA",
+     "inicio": 19.481,
+     "fin": 19.644
+    },
+    {
+     "texto": "general",
+     "inicio": 19.655,
+     "fin": 20.1
+    },
+    {
+     "texto": "diecinueve",
+     "inicio": 20.329,
+     "fin": 20.829
+    },
+    {
+     "texto": "por",
+     "inicio": 20.84,
+     "fin": 21.003
+    },
+    {
+     "texto": "ciento",
+     "inicio": 21.014,
+     "fin": 21.405
+    }
+   ]
+  },
+  {
+   "texto": "Ejemplo: un pedido de cien dólares pagaría al menos diecinueve dólares más.",
+   "inicio": 21.533,
+   "fin": 25.419,
+   "palabras": [
+    {
+     "texto": "Ejemplo",
+     "inicio": 21.533,
+     "fin": 21.919
+    },
+    {
+     "texto": "un",
+     "inicio": 22.191,
+     "fin": 22.299
+    },
+    {
+     "texto": "pedido",
+     "inicio": 22.31,
+     "fin": 22.614
+    },
+    {
+     "texto": "de",
+     "inicio": 22.625,
+     "fin": 22.712
+    },
+    {
+     "texto": "cien",
+     "inicio": 22.723,
+     "fin": 22.973
+    },
+    {
+     "texto": "dólares",
+     "inicio": 22.984,
+     "fin": 23.354
+    },
+    {
+     "texto": "pagaría",
+     "inicio": 23.364,
+     "fin": 23.756
+    },
+    {
+     "texto": "al",
+     "inicio": 23.767,
+     "fin": 23.864
+    },
+    {
+     "texto": "menos",
+     "inicio": 23.875,
+     "fin": 24.18
+    },
+    {
+     "texto": "diecinueve",
+     "inicio": 24.191,
+     "fin": 24.647
+    },
+    {
+     "texto": "dólares",
+     "inicio": 24.658,
+     "fin": 25.071
+    },
+    {
+     "texto": "más",
+     "inicio": 25.082,
+     "fin": 25.419
+    }
+   ]
+  },
+  {
+   "texto": "El cobro lo harían las mismas plataformas, al momento de pagar.",
+   "inicio": 25.539,
+   "fin": 28.638,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 25.539,
+     "fin": 25.632
+    },
+    {
+     "texto": "cobro",
+     "inicio": 25.643,
+     "fin": 25.904
+    },
+    {
+     "texto": "lo",
+     "inicio": 25.915,
+     "fin": 25.991
+    },
+    {
+     "texto": "harían",
+     "inicio": 26.002,
+     "fin": 26.252
+    },
+    {
+     "texto": "las",
+     "inicio": 26.263,
+     "fin": 26.426
+    },
+    {
+     "texto": "mismas",
+     "inicio": 26.437,
+     "fin": 26.774
+    },
+    {
+     "texto": "plataformas",
+     "inicio": 26.785,
+     "fin": 27.437
+    },
+    {
+     "texto": "al",
+     "inicio": 27.622,
+     "fin": 27.752
+    },
+    {
+     "texto": "momento",
+     "inicio": 27.763,
+     "fin": 28.143
+    },
+    {
+     "texto": "de",
+     "inicio": 28.154,
+     "fin": 28.241
+    },
+    {
+     "texto": "pagar",
+     "inicio": 28.252,
+     "fin": 28.638
+    }
+   ]
+  },
+  {
+   "texto": "Aplica a Temu, Shein, AliExpress, Amazon y, en general, a tiendas del exterior que envían por correo o mensajería.",
+   "inicio": 28.758,
+   "fin": 35.513,
+   "palabras": [
+    {
+     "texto": "Aplica",
+     "inicio": 28.758,
+     "fin": 29.113
+    },
+    {
+     "texto": "a",
+     "inicio": 29.124,
+     "fin": 29.178
+    },
+    {
+     "texto": "Temu",
+     "inicio": 29.189,
+     "fin": 29.526
+    },
+    {
+     "texto": "Shein",
+     "inicio": 29.765,
+     "fin": 30.091
+    },
+    {
+     "texto": "AliExpress",
+     "inicio": 30.287,
+     "fin": 30.961
+    },
+    {
+     "texto": "Amazon",
+     "inicio": 31.156,
+     "fin": 31.548
+    },
+    {
+     "texto": "y",
+     "inicio": 31.558,
+     "fin": 31.689
+    },
+    {
+     "texto": "en",
+     "inicio": 31.874,
+     "fin": 31.961
+    },
+    {
+     "texto": "general",
+     "inicio": 31.972,
+     "fin": 32.395
+    },
+    {
+     "texto": "a",
+     "inicio": 32.635,
+     "fin": 32.7
+    },
+    {
+     "texto": "tiendas",
+     "inicio": 32.711,
+     "fin": 33.069
+    },
+    {
+     "texto": "del",
+     "inicio": 33.08,
+     "fin": 33.189
+    },
+    {
+     "texto": "exterior",
+     "inicio": 33.2,
+     "fin": 33.656
+    },
+    {
+     "texto": "que",
+     "inicio": 33.667,
+     "fin": 33.765
+    },
+    {
+     "texto": "envían",
+     "inicio": 33.776,
+     "fin": 34.113
+    },
+    {
+     "texto": "por",
+     "inicio": 34.124,
+     "fin": 34.287
+    },
+    {
+     "texto": "correo",
+     "inicio": 34.298,
+     "fin": 34.732
+    },
+    {
+     "texto": "o",
+     "inicio": 34.743,
+     "fin": 34.808
+    },
+    {
+     "texto": "mensajería",
+     "inicio": 34.819,
+     "fin": 35.513
+    }
+   ]
+  },
+  {
+   "texto": "Ojo: la ley todavía necesita la firma del presidente.",
+   "inicio": 35.633,
+   "fin": 38.548,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 35.633,
+     "fin": 35.868
+    },
+    {
+     "texto": "la",
+     "inicio": 36.139,
+     "fin": 36.226
+    },
+    {
+     "texto": "ley",
+     "inicio": 36.237,
+     "fin": 36.444
+    },
+    {
+     "texto": "todavía",
+     "inicio": 36.455,
+     "fin": 36.868
+    },
+    {
+     "texto": "necesita",
+     "inicio": 36.879,
+     "fin": 37.379
+    },
+    {
+     "texto": "la",
+     "inicio": 37.389,
+     "fin": 37.487
+    },
+    {
+     "texto": "firma",
+     "inicio": 37.498,
+     "fin": 37.77
+    },
+    {
+     "texto": "del",
+     "inicio": 37.781,
+     "fin": 37.933
+    },
+    {
+     "texto": "presidente",
+     "inicio": 37.944,
+     "fin": 38.531
+    }
+   ]
+  },
+  {
+   "texto": "¿Vas a adelantar tus compras antes de enero?",
+   "inicio": 38.668,
+   "fin": 40.753,
+   "palabras": [
+    {
+     "texto": "Vas",
+     "inicio": 38.668,
+     "fin": 38.88
+    },
+    {
+     "texto": "a",
+     "inicio": 38.89,
+     "fin": 38.956
+    },
+    {
+     "texto": "adelantar",
+     "inicio": 38.967,
+     "fin": 39.456
+    },
+    {
+     "texto": "tus",
+     "inicio": 39.467,
+     "fin": 39.64
+    },
+    {
+     "texto": "compras",
+     "inicio": 39.651,
+     "fin": 40.021
+    },
+    {
+     "texto": "antes",
+     "inicio": 40.032,
+     "fin": 40.314
+    },
+    {
+     "texto": "de",
+     "inicio": 40.325,
+     "fin": 40.401
+    },
+    {
+     "texto": "enero",
+     "inicio": 40.412,
+     "fin": 40.749
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 40.873,
+   "fin": 46.469,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 40.873,
+     "fin": 41.063
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 41.074,
+     "fin": 41.498
+    },
+    {
+     "texto": "Natural",
+     "inicio": 41.509,
+     "fin": 41.966
+    },
+    {
+     "texto": "Y",
+     "inicio": 42.709,
+     "fin": 42.839
+    },
+    {
+     "texto": "tú",
+     "inicio": 42.85,
+     "fin": 43.079
+    },
+    {
+     "texto": "qué",
+     "inicio": 43.329,
+     "fin": 43.437
+    },
+    {
+     "texto": "tan",
+     "inicio": 43.448,
+     "fin": 43.589
+    },
+    {
+     "texto": "curioso",
+     "inicio": 43.6,
+     "fin": 44.046
+    },
+    {
+     "texto": "eres",
+     "inicio": 44.057,
+     "fin": 44.448
+    },
+    {
+     "texto": "Te",
+     "inicio": 45.198,
+     "fin": 45.296
+    },
+    {
+     "texto": "leo",
+     "inicio": 45.307,
+     "fin": 45.524
+    },
+    {
+     "texto": "en",
+     "inicio": 45.535,
+     "fin": 45.589
+    },
+    {
+     "texto": "los",
+     "inicio": 45.6,
+     "fin": 45.709
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 45.72,
+     "fin": 46.437
+    }
+   ]
+  }
+ ],
+ "duracion": 47.669
+}
