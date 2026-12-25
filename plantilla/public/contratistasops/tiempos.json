@@ -1,0 +1,820 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Trabajas con el Estado por contrato de prestación de servicios? La Ley de Rescate trae un cambio que te toca.",
+   "inicio": 0.0,
+   "fin": 5.763,
+   "palabras": [
+    {
+     "texto": "Trabajas",
+     "inicio": 0.0,
+     "fin": 0.349
+    },
+    {
+     "texto": "con",
+     "inicio": 0.36,
+     "fin": 0.49
+    },
+    {
+     "texto": "el",
+     "inicio": 0.501,
+     "fin": 0.588
+    },
+    {
+     "texto": "Estado",
+     "inicio": 0.599,
+     "fin": 0.925
+    },
+    {
+     "texto": "por",
+     "inicio": 0.936,
+     "fin": 1.088
+    },
+    {
+     "texto": "contrato",
+     "inicio": 1.099,
+     "fin": 1.512
+    },
+    {
+     "texto": "de",
+     "inicio": 1.523,
+     "fin": 1.621
+    },
+    {
+     "texto": "prestación",
+     "inicio": 1.632,
+     "fin": 2.077
+    },
+    {
+     "texto": "de",
+     "inicio": 2.088,
+     "fin": 2.153
+    },
+    {
+     "texto": "servicios",
+     "inicio": 2.164,
+     "fin": 2.795
+    },
+    {
+     "texto": "La",
+     "inicio": 3.538,
+     "fin": 3.69
+    },
+    {
+     "texto": "Ley",
+     "inicio": 3.701,
+     "fin": 3.875
+    },
+    {
+     "texto": "de",
+     "inicio": 3.886,
+     "fin": 3.973
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 3.984,
+     "fin": 4.43
+    },
+    {
+     "texto": "trae",
+     "inicio": 4.44,
+     "fin": 4.712
+    },
+    {
+     "texto": "un",
+     "inicio": 4.723,
+     "fin": 4.843
+    },
+    {
+     "texto": "cambio",
+     "inicio": 4.854,
+     "fin": 5.169
+    },
+    {
+     "texto": "que",
+     "inicio": 5.18,
+     "fin": 5.288
+    },
+    {
+     "texto": "te",
+     "inicio": 5.299,
+     "fin": 5.408
+    },
+    {
+     "texto": "toca",
+     "inicio": 5.419,
+     "fin": 5.763
+    }
+   ]
+  },
+  {
+   "texto": "Las entidades que dependen del Presupuesto General de la Nación tendrán que gastar la mitad en estos contratos en 2027.",
+   "inicio": 5.883,
+   "fin": 11.884,
+   "palabras": [
+    {
+     "texto": "Las",
+     "inicio": 5.883,
+     "fin": 6.009
+    },
+    {
+     "texto": "entidades",
+     "inicio": 6.019,
+     "fin": 6.509
+    },
+    {
+     "texto": "que",
+     "inicio": 6.519,
+     "fin": 6.606
+    },
+    {
+     "texto": "dependen",
+     "inicio": 6.617,
+     "fin": 7.03
+    },
+    {
+     "texto": "del",
+     "inicio": 7.041,
+     "fin": 7.172
+    },
+    {
+     "texto": "Presupuesto",
+     "inicio": 7.182,
+     "fin": 7.693
+    },
+    {
+     "texto": "General",
+     "inicio": 7.704,
+     "fin": 8.063
+    },
+    {
+     "texto": "de",
+     "inicio": 8.074,
+     "fin": 8.15
+    },
+    {
+     "texto": "la",
+     "inicio": 8.161,
+     "fin": 8.226
+    },
+    {
+     "texto": "Nación",
+     "inicio": 8.237,
+     "fin": 8.585
+    },
+    {
+     "texto": "tendrán",
+     "inicio": 8.596,
+     "fin": 8.954
+    },
+    {
+     "texto": "que",
+     "inicio": 8.965,
+     "fin": 9.074
+    },
+    {
+     "texto": "gastar",
+     "inicio": 9.085,
+     "fin": 9.432
+    },
+    {
+     "texto": "la",
+     "inicio": 9.443,
+     "fin": 9.519
+    },
+    {
+     "texto": "mitad",
+     "inicio": 9.53,
+     "fin": 9.835
+    },
+    {
+     "texto": "en",
+     "inicio": 9.846,
+     "fin": 9.932
+    },
+    {
+     "texto": "estos",
+     "inicio": 9.943,
+     "fin": 10.204
+    },
+    {
+     "texto": "contratos",
+     "inicio": 10.215,
+     "fin": 10.759
+    },
+    {
+     "texto": "en",
+     "inicio": 10.769,
+     "fin": 10.9
+    },
+    {
+     "texto": "2027",
+     "inicio": 10.911,
+     "fin": 11.878
+    }
+   ]
+  },
+  {
+   "texto": "El recorte se calcula sobre lo que tenían para contratos profesionales y de apoyo a la gestión en 2026.",
+   "inicio": 12.004,
+   "fin": 17.382,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 12.004,
+     "fin": 12.089
+    },
+    {
+     "texto": "recorte",
+     "inicio": 12.1,
+     "fin": 12.491
+    },
+    {
+     "texto": "se",
+     "inicio": 12.502,
+     "fin": 12.611
+    },
+    {
+     "texto": "calcula",
+     "inicio": 12.622,
+     "fin": 13.013
+    },
+    {
+     "texto": "sobre",
+     "inicio": 13.024,
+     "fin": 13.295
+    },
+    {
+     "texto": "lo",
+     "inicio": 13.306,
+     "fin": 13.393
+    },
+    {
+     "texto": "que",
+     "inicio": 13.404,
+     "fin": 13.513
+    },
+    {
+     "texto": "tenían",
+     "inicio": 13.524,
+     "fin": 13.872
+    },
+    {
+     "texto": "para",
+     "inicio": 13.882,
+     "fin": 14.067
+    },
+    {
+     "texto": "contratos",
+     "inicio": 14.078,
+     "fin": 14.567
+    },
+    {
+     "texto": "profesionales",
+     "inicio": 14.578,
+     "fin": 15.241
+    },
+    {
+     "texto": "y",
+     "inicio": 15.252,
+     "fin": 15.295
+    },
+    {
+     "texto": "de",
+     "inicio": 15.306,
+     "fin": 15.382
+    },
+    {
+     "texto": "apoyo",
+     "inicio": 15.393,
+     "fin": 15.687
+    },
+    {
+     "texto": "a",
+     "inicio": 15.698,
+     "fin": 15.719
+    },
+    {
+     "texto": "la",
+     "inicio": 15.73,
+     "fin": 15.817
+    },
+    {
+     "texto": "gestión",
+     "inicio": 15.828,
+     "fin": 16.198
+    },
+    {
+     "texto": "en",
+     "inicio": 16.208,
+     "fin": 16.317
+    },
+    {
+     "texto": "2026",
+     "inicio": 16.328,
+     "fin": 17.317
+    }
+   ]
+  },
+  {
+   "texto": "Ojo: el recorte es en plata, no en número de personas. Cada entidad decide cómo lo aplica.",
+   "inicio": 17.502,
+   "fin": 23.128,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 17.502,
+     "fin": 17.758
+    },
+    {
+     "texto": "el",
+     "inicio": 17.997,
+     "fin": 18.128
+    },
+    {
+     "texto": "recorte",
+     "inicio": 18.139,
+     "fin": 18.563
+    },
+    {
+     "texto": "es",
+     "inicio": 18.573,
+     "fin": 18.693
+    },
+    {
+     "texto": "en",
+     "inicio": 18.704,
+     "fin": 18.813
+    },
+    {
+     "texto": "plata",
+     "inicio": 18.823,
+     "fin": 19.139
+    },
+    {
+     "texto": "no",
+     "inicio": 19.389,
+     "fin": 19.552
+    },
+    {
+     "texto": "en",
+     "inicio": 19.563,
+     "fin": 19.66
+    },
+    {
+     "texto": "número",
+     "inicio": 19.671,
+     "fin": 19.976
+    },
+    {
+     "texto": "de",
+     "inicio": 19.986,
+     "fin": 20.084
+    },
+    {
+     "texto": "personas",
+     "inicio": 20.095,
+     "fin": 20.715
+    },
+    {
+     "texto": "Cada",
+     "inicio": 21.458,
+     "fin": 21.665
+    },
+    {
+     "texto": "entidad",
+     "inicio": 21.676,
+     "fin": 22.023
+    },
+    {
+     "texto": "decide",
+     "inicio": 22.034,
+     "fin": 22.404
+    },
+    {
+     "texto": "cómo",
+     "inicio": 22.415,
+     "fin": 22.632
+    },
+    {
+     "texto": "lo",
+     "inicio": 22.643,
+     "fin": 22.708
+    },
+    {
+     "texto": "aplica",
+     "inicio": 22.719,
+     "fin": 23.128
+    }
+   ]
+  },
+  {
+   "texto": "Y no es lo único: el gasto en nómina del Estado tendrá que bajar un veinte por ciento en 2028.",
+   "inicio": 23.248,
+   "fin": 28.311,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 23.248,
+     "fin": 23.303
+    },
+    {
+     "texto": "no",
+     "inicio": 23.314,
+     "fin": 23.509
+    },
+    {
+     "texto": "es",
+     "inicio": 23.52,
+     "fin": 23.661
+    },
+    {
+     "texto": "lo",
+     "inicio": 23.672,
+     "fin": 23.738
+    },
+    {
+     "texto": "único",
+     "inicio": 23.748,
+     "fin": 24.14
+    },
+    {
+     "texto": "el",
+     "inicio": 24.379,
+     "fin": 24.52
+    },
+    {
+     "texto": "gasto",
+     "inicio": 24.531,
+     "fin": 24.792
+    },
+    {
+     "texto": "en",
+     "inicio": 24.803,
+     "fin": 24.857
+    },
+    {
+     "texto": "nómina",
+     "inicio": 24.868,
+     "fin": 25.161
+    },
+    {
+     "texto": "del",
+     "inicio": 25.172,
+     "fin": 25.314
+    },
+    {
+     "texto": "Estado",
+     "inicio": 25.325,
+     "fin": 25.672
+    },
+    {
+     "texto": "tendrá",
+     "inicio": 25.683,
+     "fin": 26.02
+    },
+    {
+     "texto": "que",
+     "inicio": 26.031,
+     "fin": 26.14
+    },
+    {
+     "texto": "bajar",
+     "inicio": 26.151,
+     "fin": 26.422
+    },
+    {
+     "texto": "un",
+     "inicio": 26.433,
+     "fin": 26.542
+    },
+    {
+     "texto": "veinte",
+     "inicio": 26.553,
+     "fin": 26.835
+    },
+    {
+     "texto": "por",
+     "inicio": 26.846,
+     "fin": 27.009
+    },
+    {
+     "texto": "ciento",
+     "inicio": 27.02,
+     "fin": 27.314
+    },
+    {
+     "texto": "en",
+     "inicio": 27.325,
+     "fin": 27.411
+    },
+    {
+     "texto": "2028",
+     "inicio": 27.422,
+     "fin": 28.311
+    }
+   ]
+  },
+  {
+   "texto": "Además, el presidente tendrá seis meses para fusionar o suprimir entidades.",
+   "inicio": 28.431,
+   "fin": 32.367,
+   "palabras": [
+    {
+     "texto": "Además",
+     "inicio": 28.431,
+     "fin": 28.818
+    },
+    {
+     "texto": "el",
+     "inicio": 29.058,
+     "fin": 29.188
+    },
+    {
+     "texto": "presidente",
+     "inicio": 29.199,
+     "fin": 29.71
+    },
+    {
+     "texto": "tendrá",
+     "inicio": 29.721,
+     "fin": 30.036
+    },
+    {
+     "texto": "seis",
+     "inicio": 30.047,
+     "fin": 30.318
+    },
+    {
+     "texto": "meses",
+     "inicio": 30.329,
+     "fin": 30.655
+    },
+    {
+     "texto": "para",
+     "inicio": 30.666,
+     "fin": 30.829
+    },
+    {
+     "texto": "fusionar",
+     "inicio": 30.84,
+     "fin": 31.275
+    },
+    {
+     "texto": "o",
+     "inicio": 31.286,
+     "fin": 31.318
+    },
+    {
+     "texto": "suprimir",
+     "inicio": 31.329,
+     "fin": 31.742
+    },
+    {
+     "texto": "entidades",
+     "inicio": 31.753,
+     "fin": 32.367
+    }
+   ]
+  },
+  {
+   "texto": "Todo esto, cuando el presidente firme la ley.",
+   "inicio": 32.487,
+   "fin": 34.654,
+   "palabras": [
+    {
+     "texto": "Todo",
+     "inicio": 32.487,
+     "fin": 32.669
+    },
+    {
+     "texto": "esto",
+     "inicio": 32.68,
+     "fin": 32.984
+    },
+    {
+     "texto": "cuando",
+     "inicio": 33.201,
+     "fin": 33.408
+    },
+    {
+     "texto": "el",
+     "inicio": 33.419,
+     "fin": 33.484
+    },
+    {
+     "texto": "presidente",
+     "inicio": 33.495,
+     "fin": 33.984
+    },
+    {
+     "texto": "firme",
+     "inicio": 33.995,
+     "fin": 34.288
+    },
+    {
+     "texto": "la",
+     "inicio": 34.299,
+     "fin": 34.386
+    },
+    {
+     "texto": "ley",
+     "inicio": 34.397,
+     "fin": 34.604
+    }
+   ]
+  },
+  {
+   "texto": "Si eres contratista, pregunta en tu entidad qué va a pasar con tu contrato en 2027.",
+   "inicio": 34.774,
+   "fin": 39.374,
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 34.774,
+     "fin": 34.925
+    },
+    {
+     "texto": "eres",
+     "inicio": 34.936,
+     "fin": 35.132
+    },
+    {
+     "texto": "contratista",
+     "inicio": 35.143,
+     "fin": 35.73
+    },
+    {
+     "texto": "pregunta",
+     "inicio": 35.98,
+     "fin": 36.338
+    },
+    {
+     "texto": "en",
+     "inicio": 36.349,
+     "fin": 36.425
+    },
+    {
+     "texto": "tu",
+     "inicio": 36.436,
+     "fin": 36.501
+    },
+    {
+     "texto": "entidad",
+     "inicio": 36.512,
+     "fin": 36.893
+    },
+    {
+     "texto": "qué",
+     "inicio": 36.903,
+     "fin": 37.012
+    },
+    {
+     "texto": "va",
+     "inicio": 37.023,
+     "fin": 37.153
+    },
+    {
+     "texto": "a",
+     "inicio": 37.164,
+     "fin": 37.197
+    },
+    {
+     "texto": "pasar",
+     "inicio": 37.208,
+     "fin": 37.523
+    },
+    {
+     "texto": "con",
+     "inicio": 37.534,
+     "fin": 37.686
+    },
+    {
+     "texto": "tu",
+     "inicio": 37.697,
+     "fin": 37.784
+    },
+    {
+     "texto": "contrato",
+     "inicio": 37.795,
+     "fin": 38.251
+    },
+    {
+     "texto": "en",
+     "inicio": 38.262,
+     "fin": 38.371
+    },
+    {
+     "texto": "2027",
+     "inicio": 38.382,
+     "fin": 39.371
+    }
+   ]
+  },
+  {
+   "texto": "¿Eres contratista del Estado?",
+   "inicio": 39.494,
+   "fin": 40.827,
+   "palabras": [
+    {
+     "texto": "Eres",
+     "inicio": 39.494,
+     "fin": 39.683
+    },
+    {
+     "texto": "contratista",
+     "inicio": 39.693,
+     "fin": 40.237
+    },
+    {
+     "texto": "del",
+     "inicio": 40.248,
+     "fin": 40.389
+    },
+    {
+     "texto": "Estado",
+     "inicio": 40.4,
+     "fin": 40.813
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 40.947,
+   "fin": 46.543,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 40.947,
+     "fin": 41.137
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 41.148,
+     "fin": 41.572
+    },
+    {
+     "texto": "Natural",
+     "inicio": 41.583,
+     "fin": 42.039
+    },
+    {
+     "texto": "Y",
+     "inicio": 42.783,
+     "fin": 42.913
+    },
+    {
+     "texto": "tú",
+     "inicio": 42.924,
+     "fin": 43.152
+    },
+    {
+     "texto": "qué",
+     "inicio": 43.402,
+     "fin": 43.511
+    },
+    {
+     "texto": "tan",
+     "inicio": 43.522,
+     "fin": 43.663
+    },
+    {
+     "texto": "curioso",
+     "inicio": 43.674,
+     "fin": 44.12
+    },
+    {
+     "texto": "eres",
+     "inicio": 44.131,
+     "fin": 44.522
+    },
+    {
+     "texto": "Te",
+     "inicio": 45.272,
+     "fin": 45.37
+    },
+    {
+     "texto": "leo",
+     "inicio": 45.381,
+     "fin": 45.598
+    },
+    {
+     "texto": "en",
+     "inicio": 45.609,
+     "fin": 45.663
+    },
+    {
+     "texto": "los",
+     "inicio": 45.674,
+     "fin": 45.783
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 45.794,
+     "fin": 46.511
+    }
+   ]
+  }
+ ],
+ "duracion": 47.743
+}

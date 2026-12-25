@@ -1024,3 +1024,13 @@ export const Celular: React.FC<Ico> = ({ s = 200, c = "#3a3f5c" }) => (
     <circle cx="50" cy="89" r="3" fill="#9aa6c8" />
   </svg>
 );
+
+/** Contrato firmado (hoja con renglones y firma). */
+export const Contrato: React.FC<Ico> = ({ s = 180, c = "#f4efe4" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M20 6 H66 L82 22 V94 H20 Z" fill={c} {...sw} />
+    <path d="M66 6 V22 H82" fill="#d9cfb8" {...sw} strokeWidth={4} />
+    {[34, 44, 54, 64].map((y) => <path key={y} d={`M30 ${y} H${y === 64 ? 56 : 72}`} stroke="#9a8f78" strokeWidth="4" strokeLinecap="round" />)}
+    <path d="M30 82 Q38 72 44 82 T58 80 Q64 76 70 82" fill="none" stroke={C.cielo} strokeWidth="4" strokeLinecap="round" />
+  </svg>
+);
