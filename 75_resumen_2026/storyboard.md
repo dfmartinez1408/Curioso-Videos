@@ -47,8 +47,8 @@
 | 6b | Auxilio de transporte | "$294.254 (+18,13 %)" · "Total: $2.222.000" | bus | 9 |
 | 6c | Inflación | "6,62 % (nov.)" · "La más alta desde mediados de 2024" · "Suben más: restaurantes y alimentos" | carrito de mercado | 12 |
 | 6d | Banco de la República, 18 de diciembre | "12,25 % → 12,50 %" | banco | 8 |
-| 6e | Ley de Rescate, 21 de diciembre | "166 artículos" · "6 meses de facultades" · "Se cayó el impuesto al patrimonio" | martillo de juez | 14 |
-| 6f | Dos posturas, mismo tamaño | "Gobierno: sanear finanzas" · "Oposición: la demandará" · "Falta sanción presidencial" | balanza | 8 |
+| 6e | Ley de Rescate, 21 de diciembre | "166 artículos" · "6 meses de facultades" | martillo de juez | 14 |
+| 6f | "24 de diciembre: ya es ley (Ley 2646 de 2026)" + dos posturas, mismo tamaño | "Sin impuesto al patrimonio desde 2027" · "IVA 19 % a compras de hasta US$200" · "Gobierno: sanear finanzas" · "Oposición: la demandará" · "Revisión: Corte Constitucional" | firma + balanza | 14 |
 | C7 | Tarjeta "7 · Lo que viene en 2027" | — | calendario 2027 | 2 |
 | 7a | Checklist 2027 | "Nuevo mínimo · Ley de Rescate · Acuerdo con EE. UU. · Reconstrucción" | checklist | 10 |
 | 7b | "31 de octubre de 2027 · Elecciones regionales" | "32 gobernadores · +1.100 alcaldes" · 🎃 "Sí, en Halloween" | urna + calabaza | 10 |
