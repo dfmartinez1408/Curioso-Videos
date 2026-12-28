@@ -1,0 +1,820 @@
+{
+ "lineas": [
+  {
+   "texto": "La Ley de Rescate ya es ley. El presidente la firmó el 24 de diciembre y quedó como la Ley 2646 de 2026.",
+   "inicio": 0.0,
+   "fin": 7.98,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 0.0,
+     "fin": 0.099
+    },
+    {
+     "texto": "Ley",
+     "inicio": 0.11,
+     "fin": 0.294
+    },
+    {
+     "texto": "de",
+     "inicio": 0.305,
+     "fin": 0.403
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 0.414,
+     "fin": 0.838
+    },
+    {
+     "texto": "ya",
+     "inicio": 0.849,
+     "fin": 1.066
+    },
+    {
+     "texto": "es",
+     "inicio": 1.077,
+     "fin": 1.218
+    },
+    {
+     "texto": "ley",
+     "inicio": 1.229,
+     "fin": 1.414
+    },
+    {
+     "texto": "El",
+     "inicio": 2.157,
+     "fin": 2.321
+    },
+    {
+     "texto": "presidente",
+     "inicio": 2.331,
+     "fin": 2.831
+    },
+    {
+     "texto": "la",
+     "inicio": 2.842,
+     "fin": 2.929
+    },
+    {
+     "texto": "firmó",
+     "inicio": 2.94,
+     "fin": 3.234
+    },
+    {
+     "texto": "el",
+     "inicio": 3.244,
+     "fin": 3.299
+    },
+    {
+     "texto": "24",
+     "inicio": 3.31,
+     "fin": 3.657
+    },
+    {
+     "texto": "de",
+     "inicio": 3.657,
+     "fin": 4.005
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 4.005,
+     "fin": 4.353
+    },
+    {
+     "texto": "y",
+     "inicio": 4.364,
+     "fin": 4.44
+    },
+    {
+     "texto": "quedó",
+     "inicio": 4.451,
+     "fin": 4.69
+    },
+    {
+     "texto": "como",
+     "inicio": 4.701,
+     "fin": 4.908
+    },
+    {
+     "texto": "la",
+     "inicio": 4.918,
+     "fin": 5.016
+    },
+    {
+     "texto": "Ley",
+     "inicio": 5.027,
+     "fin": 5.223
+    },
+    {
+     "texto": "2646",
+     "inicio": 5.234,
+     "fin": 6.81
+    },
+    {
+     "texto": "de",
+     "inicio": 6.821,
+     "fin": 6.897
+    },
+    {
+     "texto": "2026",
+     "inicio": 6.907,
+     "fin": 7.918
+    }
+   ]
+  },
+  {
+   "texto": "Lo que cambia desde enero:",
+   "inicio": 8.1,
+   "fin": 9.229,
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 8.1,
+     "fin": 8.197
+    },
+    {
+     "texto": "que",
+     "inicio": 8.208,
+     "fin": 8.328
+    },
+    {
+     "texto": "cambia",
+     "inicio": 8.339,
+     "fin": 8.632
+    },
+    {
+     "texto": "desde",
+     "inicio": 8.643,
+     "fin": 8.882
+    },
+    {
+     "texto": "enero",
+     "inicio": 8.893,
+     "fin": 9.229
+    }
+   ]
+  },
+  {
+   "texto": "Uno: las compras internacionales de hasta 200 dólares en plataformas como Temu o Shein pagan IVA del 19 %.",
+   "inicio": 9.349,
+   "fin": 15.612,
+   "palabras": [
+    {
+     "texto": "Uno",
+     "inicio": 9.349,
+     "fin": 9.58
+    },
+    {
+     "texto": "las",
+     "inicio": 9.852,
+     "fin": 9.982
+    },
+    {
+     "texto": "compras",
+     "inicio": 9.993,
+     "fin": 10.319
+    },
+    {
+     "texto": "internacionales",
+     "inicio": 10.33,
+     "fin": 11.091
+    },
+    {
+     "texto": "de",
+     "inicio": 11.102,
+     "fin": 11.167
+    },
+    {
+     "texto": "hasta",
+     "inicio": 11.178,
+     "fin": 11.352
+    },
+    {
+     "texto": "200",
+     "inicio": 11.362,
+     "fin": 11.792
+    },
+    {
+     "texto": "dólares",
+     "inicio": 11.792,
+     "fin": 12.221
+    },
+    {
+     "texto": "en",
+     "inicio": 12.232,
+     "fin": 12.319
+    },
+    {
+     "texto": "plataformas",
+     "inicio": 12.33,
+     "fin": 12.906
+    },
+    {
+     "texto": "como",
+     "inicio": 12.917,
+     "fin": 13.123
+    },
+    {
+     "texto": "Temu",
+     "inicio": 13.134,
+     "fin": 13.46
+    },
+    {
+     "texto": "o",
+     "inicio": 13.471,
+     "fin": 13.536
+    },
+    {
+     "texto": "Shein",
+     "inicio": 13.547,
+     "fin": 13.884
+    },
+    {
+     "texto": "pagan",
+     "inicio": 13.895,
+     "fin": 14.21
+    },
+    {
+     "texto": "IVA",
+     "inicio": 14.221,
+     "fin": 14.373
+    },
+    {
+     "texto": "del",
+     "inicio": 14.384,
+     "fin": 14.71
+    },
+    {
+     "texto": "19",
+     "inicio": 14.71,
+     "fin": 15.036
+    },
+    {
+     "texto": "%",
+     "inicio": 15.047,
+     "fin": 15.602
+    }
+   ]
+  },
+  {
+   "texto": "Dos: salud. Si ganas hasta tres salarios mínimos, sigues aportando el 4 %. Si ganas más, el aporte sube de forma escalonada.",
+   "inicio": 15.732,
+   "fin": 24.962,
+   "palabras": [
+    {
+     "texto": "Dos",
+     "inicio": 15.732,
+     "fin": 16.047
+    },
+    {
+     "texto": "salud",
+     "inicio": 16.308,
+     "fin": 16.775
+    },
+    {
+     "texto": "Si",
+     "inicio": 17.529,
+     "fin": 17.747
+    },
+    {
+     "texto": "ganas",
+     "inicio": 17.758,
+     "fin": 18.073
+    },
+    {
+     "texto": "hasta",
+     "inicio": 18.084,
+     "fin": 18.29
+    },
+    {
+     "texto": "tres",
+     "inicio": 18.301,
+     "fin": 18.508
+    },
+    {
+     "texto": "salarios",
+     "inicio": 18.519,
+     "fin": 18.953
+    },
+    {
+     "texto": "mínimos",
+     "inicio": 18.964,
+     "fin": 19.355
+    },
+    {
+     "texto": "sigues",
+     "inicio": 19.595,
+     "fin": 19.964
+    },
+    {
+     "texto": "aportando",
+     "inicio": 19.975,
+     "fin": 20.442
+    },
+    {
+     "texto": "el",
+     "inicio": 20.453,
+     "fin": 20.529
+    },
+    {
+     "texto": "4",
+     "inicio": 20.54,
+     "fin": 20.959
+    },
+    {
+     "texto": "%",
+     "inicio": 20.959,
+     "fin": 21.377
+    },
+    {
+     "texto": "Si",
+     "inicio": 22.127,
+     "fin": 22.345
+    },
+    {
+     "texto": "ganas",
+     "inicio": 22.356,
+     "fin": 22.671
+    },
+    {
+     "texto": "más",
+     "inicio": 22.682,
+     "fin": 22.942
+    },
+    {
+     "texto": "el",
+     "inicio": 23.182,
+     "fin": 23.323
+    },
+    {
+     "texto": "aporte",
+     "inicio": 23.334,
+     "fin": 23.671
+    },
+    {
+     "texto": "sube",
+     "inicio": 23.682,
+     "fin": 23.932
+    },
+    {
+     "texto": "de",
+     "inicio": 23.942,
+     "fin": 24.051
+    },
+    {
+     "texto": "forma",
+     "inicio": 24.062,
+     "fin": 24.334
+    },
+    {
+     "texto": "escalonada",
+     "inicio": 24.345,
+     "fin": 24.962
+    }
+   ]
+  },
+  {
+   "texto": "Tres: el impuesto al patrimonio se elimina desde 2027.",
+   "inicio": 25.082,
+   "fin": 28.512,
+   "palabras": [
+    {
+     "texto": "Tres",
+     "inicio": 25.082,
+     "fin": 25.338
+    },
+    {
+     "texto": "el",
+     "inicio": 25.577,
+     "fin": 25.708
+    },
+    {
+     "texto": "impuesto",
+     "inicio": 25.719,
+     "fin": 26.099
+    },
+    {
+     "texto": "al",
+     "inicio": 26.11,
+     "fin": 26.186
+    },
+    {
+     "texto": "patrimonio",
+     "inicio": 26.197,
+     "fin": 26.697
+    },
+    {
+     "texto": "se",
+     "inicio": 26.708,
+     "fin": 26.838
+    },
+    {
+     "texto": "elimina",
+     "inicio": 26.849,
+     "fin": 27.219
+    },
+    {
+     "texto": "desde",
+     "inicio": 27.23,
+     "fin": 27.48
+    },
+    {
+     "texto": "2027",
+     "inicio": 27.49,
+     "fin": 28.501
+    }
+   ]
+  },
+  {
+   "texto": "Cuatro: las entidades del Presupuesto Nacional deben recortar a la mitad el gasto en contratos de prestación de servicios en 2027, con excepciones como la Fuerza Pública y el Sena.",
+   "inicio": 28.632,
+   "fin": 37.751,
+   "palabras": [
+    {
+     "texto": "Cuatro",
+     "inicio": 28.632,
+     "fin": 28.88
+    },
+    {
+     "texto": "las",
+     "inicio": 29.152,
+     "fin": 29.293
+    },
+    {
+     "texto": "entidades",
+     "inicio": 29.304,
+     "fin": 29.771
+    },
+    {
+     "texto": "del",
+     "inicio": 29.782,
+     "fin": 29.891
+    },
+    {
+     "texto": "Presupuesto",
+     "inicio": 29.902,
+     "fin": 30.402
+    },
+    {
+     "texto": "Nacional",
+     "inicio": 30.413,
+     "fin": 30.837
+    },
+    {
+     "texto": "deben",
+     "inicio": 30.848,
+     "fin": 31.098
+    },
+    {
+     "texto": "recortar",
+     "inicio": 31.108,
+     "fin": 31.543
+    },
+    {
+     "texto": "a",
+     "inicio": 31.554,
+     "fin": 31.587
+    },
+    {
+     "texto": "la",
+     "inicio": 31.598,
+     "fin": 31.674
+    },
+    {
+     "texto": "mitad",
+     "inicio": 31.684,
+     "fin": 31.978
+    },
+    {
+     "texto": "el",
+     "inicio": 31.989,
+     "fin": 32.076
+    },
+    {
+     "texto": "gasto",
+     "inicio": 32.087,
+     "fin": 32.348
+    },
+    {
+     "texto": "en",
+     "inicio": 32.358,
+     "fin": 32.424
+    },
+    {
+     "texto": "contratos",
+     "inicio": 32.434,
+     "fin": 32.924
+    },
+    {
+     "texto": "de",
+     "inicio": 32.934,
+     "fin": 33.011
+    },
+    {
+     "texto": "prestación",
+     "inicio": 33.021,
+     "fin": 33.467
+    },
+    {
+     "texto": "de",
+     "inicio": 33.478,
+     "fin": 33.543
+    },
+    {
+     "texto": "servicios",
+     "inicio": 33.554,
+     "fin": 34.087
+    },
+    {
+     "texto": "en",
+     "inicio": 34.098,
+     "fin": 34.217
+    },
+    {
+     "texto": "2027",
+     "inicio": 34.228,
+     "fin": 35.174
+    },
+    {
+     "texto": "con",
+     "inicio": 35.369,
+     "fin": 35.511
+    },
+    {
+     "texto": "excepciones",
+     "inicio": 35.521,
+     "fin": 36.119
+    },
+    {
+     "texto": "como",
+     "inicio": 36.13,
+     "fin": 36.326
+    },
+    {
+     "texto": "la",
+     "inicio": 36.337,
+     "fin": 36.434
+    },
+    {
+     "texto": "Fuerza",
+     "inicio": 36.445,
+     "fin": 36.761
+    },
+    {
+     "texto": "Pública",
+     "inicio": 36.771,
+     "fin": 37.184
+    },
+    {
+     "texto": "y",
+     "inicio": 37.195,
+     "fin": 37.304
+    },
+    {
+     "texto": "el",
+     "inicio": 37.315,
+     "fin": 37.402
+    },
+    {
+     "texto": "Sena",
+     "inicio": 37.413,
+     "fin": 37.751
+    }
+   ]
+  },
+  {
+   "texto": "Y el presidente tiene seis meses para reorganizar entidades del Estado.",
+   "inicio": 37.871,
+   "fin": 41.326,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 37.871,
+     "fin": 37.944
+    },
+    {
+     "texto": "el",
+     "inicio": 37.955,
+     "fin": 38.053
+    },
+    {
+     "texto": "presidente",
+     "inicio": 38.064,
+     "fin": 38.575
+    },
+    {
+     "texto": "tiene",
+     "inicio": 38.586,
+     "fin": 38.825
+    },
+    {
+     "texto": "seis",
+     "inicio": 38.836,
+     "fin": 39.129
+    },
+    {
+     "texto": "meses",
+     "inicio": 39.14,
+     "fin": 39.477
+    },
+    {
+     "texto": "para",
+     "inicio": 39.488,
+     "fin": 39.705
+    },
+    {
+     "texto": "reorganizar",
+     "inicio": 39.716,
+     "fin": 40.281
+    },
+    {
+     "texto": "entidades",
+     "inicio": 40.292,
+     "fin": 40.792
+    },
+    {
+     "texto": "del",
+     "inicio": 40.803,
+     "fin": 40.912
+    },
+    {
+     "texto": "Estado",
+     "inicio": 40.923,
+     "fin": 41.326
+    }
+   ]
+  },
+  {
+   "texto": "Ojo: la Corte Constitucional todavía la puede revisar.",
+   "inicio": 41.446,
+   "fin": 44.406,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 41.446,
+     "fin": 41.682
+    },
+    {
+     "texto": "la",
+     "inicio": 41.965,
+     "fin": 42.041
+    },
+    {
+     "texto": "Corte",
+     "inicio": 42.052,
+     "fin": 42.334
+    },
+    {
+     "texto": "Constitucional",
+     "inicio": 42.345,
+     "fin": 43.074
+    },
+    {
+     "texto": "todavía",
+     "inicio": 43.084,
+     "fin": 43.519
+    },
+    {
+     "texto": "la",
+     "inicio": 43.53,
+     "fin": 43.639
+    },
+    {
+     "texto": "puede",
+     "inicio": 43.65,
+     "fin": 43.911
+    },
+    {
+     "texto": "revisar",
+     "inicio": 43.921,
+     "fin": 44.406
+    }
+   ]
+  },
+  {
+   "texto": "¿Cuál de estos cambios te toca a ti?",
+   "inicio": 44.526,
+   "fin": 45.994,
+   "palabras": [
+    {
+     "texto": "Cuál",
+     "inicio": 44.526,
+     "fin": 44.601
+    },
+    {
+     "texto": "de",
+     "inicio": 44.612,
+     "fin": 44.699
+    },
+    {
+     "texto": "estos",
+     "inicio": 44.709,
+     "fin": 44.97
+    },
+    {
+     "texto": "cambios",
+     "inicio": 44.981,
+     "fin": 45.307
+    },
+    {
+     "texto": "te",
+     "inicio": 45.318,
+     "fin": 45.416
+    },
+    {
+     "texto": "toca",
+     "inicio": 45.427,
+     "fin": 45.71
+    },
+    {
+     "texto": "a",
+     "inicio": 45.72,
+     "fin": 45.764
+    },
+    {
+     "texto": "ti",
+     "inicio": 45.775,
+     "fin": 45.994
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 46.114,
+   "fin": 51.711,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 46.114,
+     "fin": 46.305
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 46.316,
+     "fin": 46.74
+    },
+    {
+     "texto": "Natural",
+     "inicio": 46.75,
+     "fin": 47.207
+    },
+    {
+     "texto": "Y",
+     "inicio": 47.95,
+     "fin": 48.081
+    },
+    {
+     "texto": "tú",
+     "inicio": 48.092,
+     "fin": 48.32
+    },
+    {
+     "texto": "qué",
+     "inicio": 48.57,
+     "fin": 48.679
+    },
+    {
+     "texto": "tan",
+     "inicio": 48.69,
+     "fin": 48.831
+    },
+    {
+     "texto": "curioso",
+     "inicio": 48.842,
+     "fin": 49.287
+    },
+    {
+     "texto": "eres",
+     "inicio": 49.298,
+     "fin": 49.69
+    },
+    {
+     "texto": "Te",
+     "inicio": 50.44,
+     "fin": 50.537
+    },
+    {
+     "texto": "leo",
+     "inicio": 50.548,
+     "fin": 50.766
+    },
+    {
+     "texto": "en",
+     "inicio": 50.777,
+     "fin": 50.831
+    },
+    {
+     "texto": "los",
+     "inicio": 50.842,
+     "fin": 50.95
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 50.961,
+     "fin": 51.679
+    }
+   ]
+  }
+ ],
+ "duracion": 52.911
+}

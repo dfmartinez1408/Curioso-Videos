@@ -28,7 +28,7 @@ export const LeyRescate: React.FC<{ t: Tiempos }> = ({ t }) => {
 };
 
 /** Número del cambio en círculo + título, arriba de cada escena. */
-const Cambio: React.FC<{ n: number; titulo: string; at?: number }> = ({ n, titulo, at = 2 }) => {
+export const Cambio: React.FC<{ n: number; titulo: string; at?: number }> = ({ n, titulo, at = 2 }) => {
   const f = useCurrentFrame();
   const s = salta(f, at, FPS, 12);
   return (

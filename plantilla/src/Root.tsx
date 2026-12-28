@@ -18,6 +18,8 @@ import { LeyRescate, meta as metaLeyRescate } from "./videos/LeyRescate";
 import { TasasBanrep, meta as metaTasasBanrep } from "./videos/TasasBanrep";
 import { TemuSheinIva, meta as metaTemuSheinIva } from "./videos/TemuSheinIva";
 import { ContratistasOps, meta as metaContratistasOps } from "./videos/ContratistasOps";
+import { LeyYaEsLey, meta as metaLeyYaEsLey } from "./videos/LeyYaEsLey";
+import { Soat2027, meta as metaSoat2027 } from "./videos/Soat2027";
 
 /** Lee tiempos.json y boca.json de la carpeta del video y fija la duración. */
 const cargar: CalculateMetadataFunction<PropsVideo> = async ({ props }) => {
@@ -46,6 +48,8 @@ const videos = [
   { id: "TasasBanrep", carpeta: "tasasbanrep", Escenas: TasasBanrep, meta: metaTasasBanrep },
   { id: "TemuSheinIva", carpeta: "temusheiniva", Escenas: TemuSheinIva, meta: metaTemuSheinIva },
   { id: "ContratistasOps", carpeta: "contratistasops", Escenas: ContratistasOps, meta: metaContratistasOps },
+  { id: "LeyYaEsLey", carpeta: "leyrescateyaesley", Escenas: LeyYaEsLey, meta: metaLeyYaEsLey },
+  { id: "Soat2027", carpeta: "soat2027", Escenas: Soat2027, meta: metaSoat2027 },
 ];
 
 export const RemotionRoot: React.FC = () => (

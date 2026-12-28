@@ -1034,3 +1034,68 @@ export const Contrato: React.FC<Ico> = ({ s = 180, c = "#f4efe4" }) => (
     <path d="M30 82 Q38 72 44 82 T58 80 Q64 76 70 82" fill="none" stroke={C.cielo} strokeWidth="4" strokeLinecap="round" />
   </svg>
 );
+
+// ---------- SOAT / Ley ya es ley ----------
+/** Moto. */
+export const Moto: React.FC<Ico & { f?: number }> = ({ s = 200, c = "#ff4757", f = 0 }) => (
+  <svg width={s} height={s * 0.7} viewBox="0 0 100 70">
+    {[20, 80].map((x) => (
+      <g key={x} transform={`translate(${x} 52) rotate(${f * 12})`}>
+        <circle r="14" fill="#2b2238" {...sw} /><circle r="6" fill="#9aa6c8" /><path d="M-10 0 H10 M0 -10 V10" stroke="#9aa6c8" strokeWidth="2.5" />
+      </g>
+    ))}
+    <path d="M20 52 L38 30 H60 L70 40 L80 52" fill="none" stroke={T} strokeWidth="6" strokeLinejoin="round" />
+    <path d="M34 34 Q40 22 58 24 L66 34 Q56 42 40 40 Z" fill={c} {...sw} />
+    <path d="M60 24 L68 12 L78 14" fill="none" stroke={T} strokeWidth="5" strokeLinecap="round" />
+    <path d="M30 26 H44" stroke={T} strokeWidth="6" strokeLinecap="round" />
+  </svg>
+);
+
+/** Carro (c = color; amarillo para taxi). */
+export const Carro: React.FC<Ico & { taxi?: boolean }> = ({ s = 220, c = "#4cc3ff", taxi = false }) => (
+  <svg width={s} height={s * 0.6} viewBox="0 0 120 72">
+    {taxi && <rect x="50" y="2" width="20" height="9" rx="2" fill="#ffd23f" {...sw} strokeWidth={3} />}
+    <path d="M10 48 Q10 36 22 34 L34 14 Q38 10 46 10 H76 Q84 10 88 16 L100 34 Q112 36 112 48 V56 H10 Z" fill={c} {...sw} />
+    <path d="M40 16 H58 V34 H30 Z M64 16 H80 L92 34 H64 Z" fill="#bfe7ff" {...sw} strokeWidth={3.5} />
+    {taxi && <path d="M12 44 H110" stroke={T} strokeWidth="4" strokeDasharray="6 6" />}
+    {[32, 90].map((x) => <g key={x}><circle cx={x} cy="58" r="11" fill="#2b2238" {...sw} /><circle cx={x} cy="58" r="4" fill="#9aa6c8" /></g>)}
+  </svg>
+);
+
+/** Cruz médica (salud). */
+export const CruzMedica: React.FC<Ico> = ({ s = 180, c = "#2ee59d" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 92 C20 72 6 54 6 34 C6 18 18 8 32 8 C40 8 46 12 50 18 C54 12 60 8 68 8 C82 8 94 18 94 34 C94 54 80 72 50 92 Z" fill="#ff5a6e" {...sw} />
+    <path d="M42 30 H58 V42 H70 V58 H58 V70 H42 V58 H30 V42 H42 Z" fill="#fff" {...sw} strokeWidth={3.5} />
+  </svg>
+);
+
+/** Reloj de arena (k = avance 0..1). */
+export const RelojArena: React.FC<Ico & { k?: number }> = ({ s = 180, c = C.oro, k = 0.3 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="22" y="6" width="56" height="8" rx="3" fill="#8a5a3a" {...sw} strokeWidth={3.5} />
+    <rect x="22" y="86" width="56" height="8" rx="3" fill="#8a5a3a" {...sw} strokeWidth={3.5} />
+    <path d="M28 14 H72 Q72 38 52 50 Q72 62 72 86 H28 Q28 62 48 50 Q28 38 28 14 Z" fill="#dff3ff" fillOpacity={0.35} {...sw} />
+    <path d={`M${34 + k * 12} ${24 + k * 22} H${66 - k * 12} Q60 40 50 48 Q40 40 ${34 + k * 12} ${24 + k * 22} Z`} fill={c} />
+    <path d={`M32 84 Q${50} ${84 - 26 * k} 68 84 Z`} fill={c} />
+    <path d="M50 48 V84" stroke={c} strokeWidth="2" opacity={k < 1 ? 1 : 0} />
+  </svg>
+);
+
+/** Balanza de la justicia (g = inclinación). */
+export const Balanza: React.FC<Ico & { g?: number }> = ({ s = 200, c = C.oro, g = 0 }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <path d="M50 14 V86 M34 90 H66" stroke={T} strokeWidth="6" strokeLinecap="round" />
+    <path d="M30 90 H70 L64 82 H36 Z" fill={c} {...sw} strokeWidth={4} />
+    <g transform={`rotate(${g} 50 20)`}>
+      <path d="M14 20 H86" stroke={T} strokeWidth="6" strokeLinecap="round" />
+      {[18, 82].map((x) => (
+        <g key={x} transform={`rotate(${-g} ${x} 20)`}>
+          <path d={`M${x} 20 L${x - 12} 50 M${x} 20 L${x + 12} 50`} stroke={T} strokeWidth="2.5" />
+          <path d={`M${x - 15} 50 H${x + 15} Q${x} 66 ${x - 15} 50 Z`} fill={c} {...sw} strokeWidth={4} />
+        </g>
+      ))}
+    </g>
+    <circle cx="50" cy="12" r="5" fill={c} {...sw} strokeWidth={3} />
+  </svg>
+);
