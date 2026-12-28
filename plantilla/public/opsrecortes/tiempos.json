@@ -1,0 +1,799 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Trabajas por prestación de servicios con el Estado? La Ley de Rescate ya es ley y trae dos cambios grandes.",
+   "inicio": 0.0,
+   "fin": 5.895,
+   "palabras": [
+    {
+     "texto": "Trabajas",
+     "inicio": 0.0,
+     "fin": 0.383
+    },
+    {
+     "texto": "por",
+     "inicio": 0.394,
+     "fin": 0.546
+    },
+    {
+     "texto": "prestación",
+     "inicio": 0.557,
+     "fin": 1.003
+    },
+    {
+     "texto": "de",
+     "inicio": 1.014,
+     "fin": 1.079
+    },
+    {
+     "texto": "servicios",
+     "inicio": 1.09,
+     "fin": 1.59
+    },
+    {
+     "texto": "con",
+     "inicio": 1.601,
+     "fin": 1.731
+    },
+    {
+     "texto": "el",
+     "inicio": 1.742,
+     "fin": 1.829
+    },
+    {
+     "texto": "Estado",
+     "inicio": 1.84,
+     "fin": 2.253
+    },
+    {
+     "texto": "La",
+     "inicio": 2.996,
+     "fin": 3.148
+    },
+    {
+     "texto": "Ley",
+     "inicio": 3.159,
+     "fin": 3.333
+    },
+    {
+     "texto": "de",
+     "inicio": 3.344,
+     "fin": 3.431
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 3.442,
+     "fin": 3.855
+    },
+    {
+     "texto": "ya",
+     "inicio": 3.866,
+     "fin": 4.072
+    },
+    {
+     "texto": "es",
+     "inicio": 4.083,
+     "fin": 4.224
+    },
+    {
+     "texto": "ley",
+     "inicio": 4.235,
+     "fin": 4.431
+    },
+    {
+     "texto": "y",
+     "inicio": 4.442,
+     "fin": 4.507
+    },
+    {
+     "texto": "trae",
+     "inicio": 4.518,
+     "fin": 4.79
+    },
+    {
+     "texto": "dos",
+     "inicio": 4.801,
+     "fin": 5.007
+    },
+    {
+     "texto": "cambios",
+     "inicio": 5.018,
+     "fin": 5.366
+    },
+    {
+     "texto": "grandes",
+     "inicio": 5.377,
+     "fin": 5.877
+    }
+   ]
+  },
+  {
+   "texto": "Uno: el recorte. En 2027, las entidades del Presupuesto General de la Nación deben reducir a la mitad la plata para contratos de prestación de servicios, frente a lo que tenían en 2026.",
+   "inicio": 6.015,
+   "fin": 17.266,
+   "palabras": [
+    {
+     "texto": "Uno",
+     "inicio": 6.015,
+     "fin": 6.292
+    },
+    {
+     "texto": "el",
+     "inicio": 6.531,
+     "fin": 6.662
+    },
+    {
+     "texto": "recorte",
+     "inicio": 6.673,
+     "fin": 7.173
+    },
+    {
+     "texto": "En",
+     "inicio": 7.927,
+     "fin": 8.09
+    },
+    {
+     "texto": "2027",
+     "inicio": 8.101,
+     "fin": 9.036
+    },
+    {
+     "texto": "las",
+     "inicio": 9.318,
+     "fin": 9.46
+    },
+    {
+     "texto": "entidades",
+     "inicio": 9.47,
+     "fin": 9.97
+    },
+    {
+     "texto": "del",
+     "inicio": 9.981,
+     "fin": 10.101
+    },
+    {
+     "texto": "Presupuesto",
+     "inicio": 10.112,
+     "fin": 10.623
+    },
+    {
+     "texto": "General",
+     "inicio": 10.633,
+     "fin": 10.992
+    },
+    {
+     "texto": "de",
+     "inicio": 11.003,
+     "fin": 11.079
+    },
+    {
+     "texto": "la",
+     "inicio": 11.09,
+     "fin": 11.166
+    },
+    {
+     "texto": "Nación",
+     "inicio": 11.177,
+     "fin": 11.536
+    },
+    {
+     "texto": "deben",
+     "inicio": 11.547,
+     "fin": 11.797
+    },
+    {
+     "texto": "reducir",
+     "inicio": 11.807,
+     "fin": 12.21
+    },
+    {
+     "texto": "a",
+     "inicio": 12.22,
+     "fin": 12.253
+    },
+    {
+     "texto": "la",
+     "inicio": 12.264,
+     "fin": 12.34
+    },
+    {
+     "texto": "mitad",
+     "inicio": 12.351,
+     "fin": 12.655
+    },
+    {
+     "texto": "la",
+     "inicio": 12.666,
+     "fin": 12.764
+    },
+    {
+     "texto": "plata",
+     "inicio": 12.775,
+     "fin": 13.068
+    },
+    {
+     "texto": "para",
+     "inicio": 13.079,
+     "fin": 13.253
+    },
+    {
+     "texto": "contratos",
+     "inicio": 13.264,
+     "fin": 13.753
+    },
+    {
+     "texto": "de",
+     "inicio": 13.764,
+     "fin": 13.84
+    },
+    {
+     "texto": "prestación",
+     "inicio": 13.851,
+     "fin": 14.297
+    },
+    {
+     "texto": "de",
+     "inicio": 14.307,
+     "fin": 14.373
+    },
+    {
+     "texto": "servicios",
+     "inicio": 14.383,
+     "fin": 14.927
+    },
+    {
+     "texto": "frente",
+     "inicio": 15.155,
+     "fin": 15.416
+    },
+    {
+     "texto": "a",
+     "inicio": 15.427,
+     "fin": 15.449
+    },
+    {
+     "texto": "lo",
+     "inicio": 15.46,
+     "fin": 15.557
+    },
+    {
+     "texto": "que",
+     "inicio": 15.568,
+     "fin": 15.677
+    },
+    {
+     "texto": "tenían",
+     "inicio": 15.688,
+     "fin": 16.068
+    },
+    {
+     "texto": "en",
+     "inicio": 16.079,
+     "fin": 16.188
+    },
+    {
+     "texto": "2026",
+     "inicio": 16.199,
+     "fin": 17.199
+    }
+   ]
+  },
+  {
+   "texto": "Entre las excepciones están la Fuerza Pública, el Sena, la Defensoría del Pueblo y la Rama Legislativa.",
+   "inicio": 17.386,
+   "fin": 22.792,
+   "palabras": [
+    {
+     "texto": "Entre",
+     "inicio": 17.386,
+     "fin": 17.622
+    },
+    {
+     "texto": "las",
+     "inicio": 17.633,
+     "fin": 17.785
+    },
+    {
+     "texto": "excepciones",
+     "inicio": 17.796,
+     "fin": 18.361
+    },
+    {
+     "texto": "están",
+     "inicio": 18.372,
+     "fin": 18.622
+    },
+    {
+     "texto": "la",
+     "inicio": 18.633,
+     "fin": 18.72
+    },
+    {
+     "texto": "Fuerza",
+     "inicio": 18.731,
+     "fin": 19.035
+    },
+    {
+     "texto": "Pública",
+     "inicio": 19.046,
+     "fin": 19.47
+    },
+    {
+     "texto": "el",
+     "inicio": 19.677,
+     "fin": 19.829
+    },
+    {
+     "texto": "Sena",
+     "inicio": 19.84,
+     "fin": 20.144
+    },
+    {
+     "texto": "la",
+     "inicio": 20.438,
+     "fin": 20.492
+    },
+    {
+     "texto": "Defensoría",
+     "inicio": 20.503,
+     "fin": 21.035
+    },
+    {
+     "texto": "del",
+     "inicio": 21.046,
+     "fin": 21.209
+    },
+    {
+     "texto": "Pueblo",
+     "inicio": 21.22,
+     "fin": 21.59
+    },
+    {
+     "texto": "y",
+     "inicio": 21.601,
+     "fin": 21.666
+    },
+    {
+     "texto": "la",
+     "inicio": 21.677,
+     "fin": 21.785
+    },
+    {
+     "texto": "Rama",
+     "inicio": 21.796,
+     "fin": 22.046
+    },
+    {
+     "texto": "Legislativa",
+     "inicio": 22.057,
+     "fin": 22.792
+    }
+   ]
+  },
+  {
+   "texto": "Dos: la seguridad social. Desde el 1 de abril de 2027, ya no tendrás que pagar la planilla antes de cobrar. Quien te contrata, sea entidad pública o empresa privada, descontará de tus honorarios la salud, la pensión y los riesgos laborales, y los pagará directamente.",
+   "inicio": 22.912,
+   "fin": 39.074,
+   "palabras": [
+    {
+     "texto": "Dos",
+     "inicio": 22.912,
+     "fin": 23.258
+    },
+    {
+     "texto": "la",
+     "inicio": 23.497,
+     "fin": 23.574
+    },
+    {
+     "texto": "seguridad",
+     "inicio": 23.584,
+     "fin": 24.084
+    },
+    {
+     "texto": "social",
+     "inicio": 24.095,
+     "fin": 24.552
+    },
+    {
+     "texto": "Desde",
+     "inicio": 25.295,
+     "fin": 25.578
+    },
+    {
+     "texto": "el",
+     "inicio": 25.589,
+     "fin": 25.665
+    },
+    {
+     "texto": "1",
+     "inicio": 25.676,
+     "fin": 25.889
+    },
+    {
+     "texto": "de",
+     "inicio": 25.889,
+     "fin": 26.103
+    },
+    {
+     "texto": "abril",
+     "inicio": 26.103,
+     "fin": 26.317
+    },
+    {
+     "texto": "de",
+     "inicio": 26.328,
+     "fin": 26.404
+    },
+    {
+     "texto": "2027",
+     "inicio": 26.415,
+     "fin": 27.339
+    },
+    {
+     "texto": "ya",
+     "inicio": 27.621,
+     "fin": 27.73
+    },
+    {
+     "texto": "no",
+     "inicio": 27.741,
+     "fin": 27.85
+    },
+    {
+     "texto": "tendrás",
+     "inicio": 27.86,
+     "fin": 28.252
+    },
+    {
+     "texto": "que",
+     "inicio": 28.263,
+     "fin": 28.371
+    },
+    {
+     "texto": "pagar",
+     "inicio": 28.382,
+     "fin": 28.676
+    },
+    {
+     "texto": "la",
+     "inicio": 28.687,
+     "fin": 28.784
+    },
+    {
+     "texto": "planilla",
+     "inicio": 28.795,
+     "fin": 29.23
+    },
+    {
+     "texto": "antes",
+     "inicio": 29.241,
+     "fin": 29.545
+    },
+    {
+     "texto": "de",
+     "inicio": 29.556,
+     "fin": 29.632
+    },
+    {
+     "texto": "cobrar",
+     "inicio": 29.643,
+     "fin": 30.089
+    },
+    {
+     "texto": "Quien",
+     "inicio": 30.839,
+     "fin": 31.024
+    },
+    {
+     "texto": "te",
+     "inicio": 31.034,
+     "fin": 31.121
+    },
+    {
+     "texto": "contrata",
+     "inicio": 31.132,
+     "fin": 31.643
+    },
+    {
+     "texto": "sea",
+     "inicio": 31.904,
+     "fin": 32.1
+    },
+    {
+     "texto": "entidad",
+     "inicio": 32.11,
+     "fin": 32.502
+    },
+    {
+     "texto": "pública",
+     "inicio": 32.513,
+     "fin": 32.904
+    },
+    {
+     "texto": "o",
+     "inicio": 32.915,
+     "fin": 32.991
+    },
+    {
+     "texto": "empresa",
+     "inicio": 33.002,
+     "fin": 33.36
+    },
+    {
+     "texto": "privada",
+     "inicio": 33.371,
+     "fin": 33.752
+    },
+    {
+     "texto": "descontará",
+     "inicio": 34.034,
+     "fin": 34.502
+    },
+    {
+     "texto": "de",
+     "inicio": 34.513,
+     "fin": 34.621
+    },
+    {
+     "texto": "tus",
+     "inicio": 34.632,
+     "fin": 34.806
+    },
+    {
+     "texto": "honorarios",
+     "inicio": 34.817,
+     "fin": 35.306
+    },
+    {
+     "texto": "la",
+     "inicio": 35.317,
+     "fin": 35.371
+    },
+    {
+     "texto": "salud",
+     "inicio": 35.382,
+     "fin": 35.719
+    },
+    {
+     "texto": "la",
+     "inicio": 35.969,
+     "fin": 36.056
+    },
+    {
+     "texto": "pensión",
+     "inicio": 36.067,
+     "fin": 36.437
+    },
+    {
+     "texto": "y",
+     "inicio": 36.447,
+     "fin": 36.491
+    },
+    {
+     "texto": "los",
+     "inicio": 36.502,
+     "fin": 36.676
+    },
+    {
+     "texto": "riesgos",
+     "inicio": 36.687,
+     "fin": 37.056
+    },
+    {
+     "texto": "laborales",
+     "inicio": 37.067,
+     "fin": 37.578
+    },
+    {
+     "texto": "y",
+     "inicio": 37.774,
+     "fin": 37.85
+    },
+    {
+     "texto": "los",
+     "inicio": 37.86,
+     "fin": 38.034
+    },
+    {
+     "texto": "pagará",
+     "inicio": 38.045,
+     "fin": 38.328
+    },
+    {
+     "texto": "directamente",
+     "inicio": 38.339,
+     "fin": 39.074
+    }
+   ]
+  },
+  {
+   "texto": "Ojo: no es que dejes de aportar. Cambia quién hace el pago.",
+   "inicio": 39.194,
+   "fin": 42.895,
+   "palabras": [
+    {
+     "texto": "Ojo",
+     "inicio": 39.194,
+     "fin": 39.436
+    },
+    {
+     "texto": "no",
+     "inicio": 39.708,
+     "fin": 39.893
+    },
+    {
+     "texto": "es",
+     "inicio": 39.904,
+     "fin": 40.034
+    },
+    {
+     "texto": "que",
+     "inicio": 40.045,
+     "fin": 40.132
+    },
+    {
+     "texto": "dejes",
+     "inicio": 40.143,
+     "fin": 40.447
+    },
+    {
+     "texto": "de",
+     "inicio": 40.458,
+     "fin": 40.513
+    },
+    {
+     "texto": "aportar",
+     "inicio": 40.523,
+     "fin": 41.013
+    },
+    {
+     "texto": "Cambia",
+     "inicio": 41.756,
+     "fin": 42.06
+    },
+    {
+     "texto": "quién",
+     "inicio": 42.071,
+     "fin": 42.278
+    },
+    {
+     "texto": "hace",
+     "inicio": 42.289,
+     "fin": 42.463
+    },
+    {
+     "texto": "el",
+     "inicio": 42.473,
+     "fin": 42.55
+    },
+    {
+     "texto": "pago",
+     "inicio": 42.56,
+     "fin": 42.895
+    }
+   ]
+  },
+  {
+   "texto": "¿Tu entidad ya te habló de esto?",
+   "inicio": 43.015,
+   "fin": 44.348,
+   "palabras": [
+    {
+     "texto": "Tu",
+     "inicio": 43.015,
+     "fin": 43.014
+    },
+    {
+     "texto": "entidad",
+     "inicio": 43.025,
+     "fin": 43.405
+    },
+    {
+     "texto": "ya",
+     "inicio": 43.416,
+     "fin": 43.569
+    },
+    {
+     "texto": "te",
+     "inicio": 43.579,
+     "fin": 43.677
+    },
+    {
+     "texto": "habló",
+     "inicio": 43.688,
+     "fin": 43.884
+    },
+    {
+     "texto": "de",
+     "inicio": 43.895,
+     "fin": 44.036
+    },
+    {
+     "texto": "esto",
+     "inicio": 44.047,
+     "fin": 44.34
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 44.468,
+   "fin": 50.064,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 44.468,
+     "fin": 44.659
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 44.669,
+     "fin": 45.093
+    },
+    {
+     "texto": "Natural",
+     "inicio": 45.104,
+     "fin": 45.561
+    },
+    {
+     "texto": "Y",
+     "inicio": 46.304,
+     "fin": 46.435
+    },
+    {
+     "texto": "tú",
+     "inicio": 46.446,
+     "fin": 46.674
+    },
+    {
+     "texto": "qué",
+     "inicio": 46.924,
+     "fin": 47.033
+    },
+    {
+     "texto": "tan",
+     "inicio": 47.043,
+     "fin": 47.185
+    },
+    {
+     "texto": "curioso",
+     "inicio": 47.196,
+     "fin": 47.641
+    },
+    {
+     "texto": "eres",
+     "inicio": 47.652,
+     "fin": 48.043
+    },
+    {
+     "texto": "Te",
+     "inicio": 48.793,
+     "fin": 48.891
+    },
+    {
+     "texto": "leo",
+     "inicio": 48.902,
+     "fin": 49.119
+    },
+    {
+     "texto": "en",
+     "inicio": 49.13,
+     "fin": 49.185
+    },
+    {
+     "texto": "los",
+     "inicio": 49.196,
+     "fin": 49.304
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 49.315,
+     "fin": 50.033
+    }
+   ]
+  }
+ ],
+ "duracion": 51.264
+}
