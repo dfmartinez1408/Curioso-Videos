@@ -1,4 +1,4 @@
-"""Narración v2 (más natural): frase por frase, pausas de puntuación, leve variación de tono y posproducción.
+"""Narración v2 (más natural). VOZ POR DEFECTO DEL CANAL desde el 28-12-2026 ("Jorge v2", aprobada tras la prueba A/B): frase por frase, pausas de puntuación, leve variación de tono y posproducción.
 
 Uso: python narrar_v2.py <guion.txt> <carpeta_salida> [--voz es-MX-JorgeNeural] [--rate +6%] [--max 60]
 

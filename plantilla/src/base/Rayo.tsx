@@ -11,7 +11,7 @@ export const Rayo: React.FC<{ boca: number[]; cierre?: number; grandeHasta?: num
 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const m = boca[Math.min(f, boca.length - 1)] ?? 0;
+  const m = Math.min(2, boca[Math.min(f, boca.length - 1)] ?? 0); // la voz v2 trae 4 niveles (0..3); v1 dibuja 3
   const ciclo = f % 113;
   const parpadeo = ciclo < 4 || (f % 347 > 200 && f % 347 < 204) ? 1 : 0;
 
