@@ -1,6 +1,8 @@
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { FPS, H, W } from "./base/estilo";
 import { VideoCN, type PropsVideo } from "./base/VideoCN";
+import { VideoV2 } from "./v2/VideoV2";
+import { LeyYaEsLeyV2, meta as metaLeyYaEsLeyV2 } from "./videos/v2/LeyYaEsLeyV2";
 import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
 import { Leticia, meta as metaLeticia } from "./videos/Leticia";
@@ -58,8 +60,26 @@ const videos = [
   { id: "OpsRecortes", carpeta: "opsrecortes", Escenas: OpsRecortes, meta: metaOpsRecortes },
 ];
 
+// Plantilla v2 (piloto): fondo 2.5D, 3D, transiciones, acabado de cine, Rayo v2 y voz v2. La v1 sigue intacta.
+const videosV2 = [
+  { id: "LeyYaEsLeyV2", carpeta: "leyrescateyaesley_v2", Escenas: LeyYaEsLeyV2, meta: metaLeyYaEsLeyV2 },
+];
+
 export const RemotionRoot: React.FC = () => (
   <>
+    {videosV2.map((v) => (
+      <Composition
+        key={v.id}
+        id={v.id}
+        component={(p: PropsVideo) => <VideoV2 {...p} {...v.meta} Escenas={v.Escenas} />}
+        durationInFrames={FPS * 60}
+        fps={FPS}
+        width={W}
+        height={H}
+        defaultProps={{ carpeta: v.carpeta, tiempos: null, boca: [] } as PropsVideo}
+        calculateMetadata={cargar}
+      />
+    ))}
     {videos.map((v) => (
       <Composition
         key={v.id}
