@@ -1,0 +1,813 @@
+{
+ "lineas": [
+  {
+   "texto": "La reforma tributaria ya está firmada, pero no todo cambia el mismo día.",
+   "inicio": 0.0,
+   "fin": 3.649,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 0.0,
+     "fin": 0.097
+    },
+    {
+     "texto": "reforma",
+     "inicio": 0.107,
+     "fin": 0.466
+    },
+    {
+     "texto": "tributaria",
+     "inicio": 0.477,
+     "fin": 0.988
+    },
+    {
+     "texto": "ya",
+     "inicio": 0.999,
+     "fin": 1.151
+    },
+    {
+     "texto": "está",
+     "inicio": 1.162,
+     "fin": 1.368
+    },
+    {
+     "texto": "firmada",
+     "inicio": 1.379,
+     "fin": 1.836
+    },
+    {
+     "texto": "pero",
+     "inicio": 2.097,
+     "fin": 2.271
+    },
+    {
+     "texto": "no",
+     "inicio": 2.281,
+     "fin": 2.412
+    },
+    {
+     "texto": "todo",
+     "inicio": 2.423,
+     "fin": 2.662
+    },
+    {
+     "texto": "cambia",
+     "inicio": 2.673,
+     "fin": 2.955
+    },
+    {
+     "texto": "el",
+     "inicio": 2.966,
+     "fin": 3.042
+    },
+    {
+     "texto": "mismo",
+     "inicio": 3.053,
+     "fin": 3.357
+    },
+    {
+     "texto": "día",
+     "inicio": 3.368,
+     "fin": 3.649
+    }
+   ]
+  },
+  {
+   "texto": "Enero de 2027: los celulares y computadores de gama baja pasan a pagar el 19 %. Y la gasolina pasa de 5 a 19 % de IVA sobre el ingreso al productor.",
+   "inicio": 3.769,
+   "fin": 13.951,
+   "palabras": [
+    {
+     "texto": "Enero",
+     "inicio": 3.769,
+     "fin": 4.134
+    },
+    {
+     "texto": "de",
+     "inicio": 4.134,
+     "fin": 4.587
+    },
+    {
+     "texto": "2027",
+     "inicio": 4.587,
+     "fin": 5.039
+    },
+    {
+     "texto": "los",
+     "inicio": 5.333,
+     "fin": 5.42
+    },
+    {
+     "texto": "celulares",
+     "inicio": 5.431,
+     "fin": 5.909
+    },
+    {
+     "texto": "y",
+     "inicio": 5.92,
+     "fin": 5.963
+    },
+    {
+     "texto": "computadores",
+     "inicio": 5.974,
+     "fin": 6.594
+    },
+    {
+     "texto": "de",
+     "inicio": 6.605,
+     "fin": 6.67
+    },
+    {
+     "texto": "gama",
+     "inicio": 6.681,
+     "fin": 6.92
+    },
+    {
+     "texto": "baja",
+     "inicio": 6.931,
+     "fin": 7.203
+    },
+    {
+     "texto": "pasan",
+     "inicio": 7.213,
+     "fin": 7.561
+    },
+    {
+     "texto": "a",
+     "inicio": 7.572,
+     "fin": 7.616
+    },
+    {
+     "texto": "pagar",
+     "inicio": 7.626,
+     "fin": 7.92
+    },
+    {
+     "texto": "el",
+     "inicio": 7.931,
+     "fin": 8.018
+    },
+    {
+     "texto": "19",
+     "inicio": 8.029,
+     "fin": 8.556
+    },
+    {
+     "texto": "%",
+     "inicio": 8.556,
+     "fin": 9.083
+    },
+    {
+     "texto": "Y",
+     "inicio": 9.826,
+     "fin": 9.935
+    },
+    {
+     "texto": "la",
+     "inicio": 9.946,
+     "fin": 10.044
+    },
+    {
+     "texto": "gasolina",
+     "inicio": 10.055,
+     "fin": 10.522
+    },
+    {
+     "texto": "pasa",
+     "inicio": 10.533,
+     "fin": 10.794
+    },
+    {
+     "texto": "de",
+     "inicio": 10.805,
+     "fin": 10.903
+    },
+    {
+     "texto": "5",
+     "inicio": 10.913,
+     "fin": 11.239
+    },
+    {
+     "texto": "a",
+     "inicio": 11.239,
+     "fin": 11.566
+    },
+    {
+     "texto": "19",
+     "inicio": 11.566,
+     "fin": 11.892
+    },
+    {
+     "texto": "%",
+     "inicio": 11.892,
+     "fin": 12.218
+    },
+    {
+     "texto": "de",
+     "inicio": 12.229,
+     "fin": 12.326
+    },
+    {
+     "texto": "IVA",
+     "inicio": 12.337,
+     "fin": 12.566
+    },
+    {
+     "texto": "sobre",
+     "inicio": 12.576,
+     "fin": 12.848
+    },
+    {
+     "texto": "el",
+     "inicio": 12.859,
+     "fin": 12.946
+    },
+    {
+     "texto": "ingreso",
+     "inicio": 12.957,
+     "fin": 13.326
+    },
+    {
+     "texto": "al",
+     "inicio": 13.337,
+     "fin": 13.413
+    },
+    {
+     "texto": "productor",
+     "inicio": 13.424,
+     "fin": 13.951
+    }
+   ]
+  },
+  {
+   "texto": "También baja el tope para declarar renta: de 1.400 a 1.040 UVT. Aplica a lo que ganes en 2027, que declaras en 2028.",
+   "inicio": 14.071,
+   "fin": 24.184,
+   "palabras": [
+    {
+     "texto": "También",
+     "inicio": 14.071,
+     "fin": 14.351
+    },
+    {
+     "texto": "baja",
+     "inicio": 14.362,
+     "fin": 14.579
+    },
+    {
+     "texto": "el",
+     "inicio": 14.59,
+     "fin": 14.688
+    },
+    {
+     "texto": "tope",
+     "inicio": 14.699,
+     "fin": 14.971
+    },
+    {
+     "texto": "para",
+     "inicio": 14.982,
+     "fin": 15.156
+    },
+    {
+     "texto": "declarar",
+     "inicio": 15.166,
+     "fin": 15.579
+    },
+    {
+     "texto": "renta",
+     "inicio": 15.59,
+     "fin": 15.906
+    },
+    {
+     "texto": "de",
+     "inicio": 16.166,
+     "fin": 16.242
+    },
+    {
+     "texto": "1.400",
+     "inicio": 16.253,
+     "fin": 17.156
+    },
+    {
+     "texto": "a",
+     "inicio": 17.156,
+     "fin": 18.058
+    },
+    {
+     "texto": "1.040",
+     "inicio": 18.058,
+     "fin": 18.96
+    },
+    {
+     "texto": "UVT",
+     "inicio": 18.971,
+     "fin": 19.547
+    },
+    {
+     "texto": "Aplica",
+     "inicio": 20.29,
+     "fin": 20.725
+    },
+    {
+     "texto": "a",
+     "inicio": 20.736,
+     "fin": 20.769
+    },
+    {
+     "texto": "lo",
+     "inicio": 20.779,
+     "fin": 20.877
+    },
+    {
+     "texto": "que",
+     "inicio": 20.888,
+     "fin": 20.997
+    },
+    {
+     "texto": "ganes",
+     "inicio": 21.008,
+     "fin": 21.334
+    },
+    {
+     "texto": "en",
+     "inicio": 21.345,
+     "fin": 21.443
+    },
+    {
+     "texto": "2027",
+     "inicio": 21.453,
+     "fin": 22.366
+    },
+    {
+     "texto": "que",
+     "inicio": 22.573,
+     "fin": 22.671
+    },
+    {
+     "texto": "declaras",
+     "inicio": 22.682,
+     "fin": 23.149
+    },
+    {
+     "texto": "en",
+     "inicio": 23.16,
+     "fin": 23.279
+    },
+    {
+     "texto": "2028",
+     "inicio": 23.29,
+     "fin": 24.182
+    }
+   ]
+  },
+  {
+   "texto": "Mayo: los licores, vinos y aperitivos pasan del 5 al 19 % de IVA.",
+   "inicio": 24.304,
+   "fin": 28.956,
+   "palabras": [
+    {
+     "texto": "Mayo",
+     "inicio": 24.304,
+     "fin": 24.605
+    },
+    {
+     "texto": "los",
+     "inicio": 24.888,
+     "fin": 25.018
+    },
+    {
+     "texto": "licores",
+     "inicio": 25.029,
+     "fin": 25.486
+    },
+    {
+     "texto": "vinos",
+     "inicio": 25.736,
+     "fin": 26.062
+    },
+    {
+     "texto": "y",
+     "inicio": 26.073,
+     "fin": 26.105
+    },
+    {
+     "texto": "aperitivos",
+     "inicio": 26.116,
+     "fin": 26.681
+    },
+    {
+     "texto": "pasan",
+     "inicio": 26.692,
+     "fin": 27.007
+    },
+    {
+     "texto": "del",
+     "inicio": 27.018,
+     "fin": 27.271
+    },
+    {
+     "texto": "5",
+     "inicio": 27.271,
+     "fin": 27.524
+    },
+    {
+     "texto": "al",
+     "inicio": 27.524,
+     "fin": 27.776
+    },
+    {
+     "texto": "19",
+     "inicio": 27.776,
+     "fin": 28.029
+    },
+    {
+     "texto": "%",
+     "inicio": 28.04,
+     "fin": 28.518
+    },
+    {
+     "texto": "de",
+     "inicio": 28.529,
+     "fin": 28.627
+    },
+    {
+     "texto": "IVA",
+     "inicio": 28.638,
+     "fin": 28.956
+    }
+   ]
+  },
+  {
+   "texto": "Julio: si reservas hospedaje en una app y el anfitrión es persona natural, pagas un impuesto al consumo del 16 %.",
+   "inicio": 29.076,
+   "fin": 35.575,
+   "palabras": [
+    {
+     "texto": "Julio",
+     "inicio": 29.076,
+     "fin": 29.421
+    },
+    {
+     "texto": "si",
+     "inicio": 29.671,
+     "fin": 29.802
+    },
+    {
+     "texto": "reservas",
+     "inicio": 29.813,
+     "fin": 30.291
+    },
+    {
+     "texto": "hospedaje",
+     "inicio": 30.302,
+     "fin": 30.758
+    },
+    {
+     "texto": "en",
+     "inicio": 30.769,
+     "fin": 30.867
+    },
+    {
+     "texto": "una",
+     "inicio": 30.878,
+     "fin": 31.095
+    },
+    {
+     "texto": "app",
+     "inicio": 31.106,
+     "fin": 31.258
+    },
+    {
+     "texto": "y",
+     "inicio": 31.269,
+     "fin": 31.367
+    },
+    {
+     "texto": "el",
+     "inicio": 31.378,
+     "fin": 31.454
+    },
+    {
+     "texto": "anfitrión",
+     "inicio": 31.465,
+     "fin": 31.9
+    },
+    {
+     "texto": "es",
+     "inicio": 31.91,
+     "fin": 32.03
+    },
+    {
+     "texto": "persona",
+     "inicio": 32.041,
+     "fin": 32.41
+    },
+    {
+     "texto": "natural",
+     "inicio": 32.421,
+     "fin": 32.845
+    },
+    {
+     "texto": "pagas",
+     "inicio": 33.095,
+     "fin": 33.389
+    },
+    {
+     "texto": "un",
+     "inicio": 33.4,
+     "fin": 33.486
+    },
+    {
+     "texto": "impuesto",
+     "inicio": 33.497,
+     "fin": 33.889
+    },
+    {
+     "texto": "al",
+     "inicio": 33.9,
+     "fin": 33.965
+    },
+    {
+     "texto": "consumo",
+     "inicio": 33.976,
+     "fin": 34.378
+    },
+    {
+     "texto": "del",
+     "inicio": 34.389,
+     "fin": 34.709
+    },
+    {
+     "texto": "16",
+     "inicio": 34.709,
+     "fin": 35.03
+    },
+    {
+     "texto": "%",
+     "inicio": 35.041,
+     "fin": 35.573
+    }
+   ]
+  },
+  {
+   "texto": "2028: la nube y algunas licencias de software pagan IVA del 5 %.",
+   "inicio": 35.695,
+   "fin": 40.256,
+   "palabras": [
+    {
+     "texto": "2028",
+     "inicio": 35.695,
+     "fin": 36.544
+    },
+    {
+     "texto": "la",
+     "inicio": 36.816,
+     "fin": 36.892
+    },
+    {
+     "texto": "nube",
+     "inicio": 36.903,
+     "fin": 37.175
+    },
+    {
+     "texto": "y",
+     "inicio": 37.186,
+     "fin": 37.262
+    },
+    {
+     "texto": "algunas",
+     "inicio": 37.273,
+     "fin": 37.653
+    },
+    {
+     "texto": "licencias",
+     "inicio": 37.664,
+     "fin": 38.142
+    },
+    {
+     "texto": "de",
+     "inicio": 38.153,
+     "fin": 38.218
+    },
+    {
+     "texto": "software",
+     "inicio": 38.229,
+     "fin": 38.675
+    },
+    {
+     "texto": "pagan",
+     "inicio": 38.686,
+     "fin": 39.001
+    },
+    {
+     "texto": "IVA",
+     "inicio": 39.012,
+     "fin": 39.164
+    },
+    {
+     "texto": "del",
+     "inicio": 39.175,
+     "fin": 39.43
+    },
+    {
+     "texto": "5",
+     "inicio": 39.43,
+     "fin": 39.686
+    },
+    {
+     "texto": "%",
+     "inicio": 39.697,
+     "fin": 40.251
+    }
+   ]
+  },
+  {
+   "texto": "Y en 2029, los paneles solares pierden la exención y pagan IVA del 19 %.",
+   "inicio": 40.376,
+   "fin": 45.32,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 40.376,
+     "fin": 40.444
+    },
+    {
+     "texto": "en",
+     "inicio": 40.455,
+     "fin": 40.542
+    },
+    {
+     "texto": "2029",
+     "inicio": 40.552,
+     "fin": 41.4
+    },
+    {
+     "texto": "los",
+     "inicio": 41.694,
+     "fin": 41.813
+    },
+    {
+     "texto": "paneles",
+     "inicio": 41.824,
+     "fin": 42.172
+    },
+    {
+     "texto": "solares",
+     "inicio": 42.183,
+     "fin": 42.574
+    },
+    {
+     "texto": "pierden",
+     "inicio": 42.585,
+     "fin": 42.933
+    },
+    {
+     "texto": "la",
+     "inicio": 42.944,
+     "fin": 43.009
+    },
+    {
+     "texto": "exención",
+     "inicio": 43.02,
+     "fin": 43.498
+    },
+    {
+     "texto": "y",
+     "inicio": 43.509,
+     "fin": 43.563
+    },
+    {
+     "texto": "pagan",
+     "inicio": 43.574,
+     "fin": 43.9
+    },
+    {
+     "texto": "IVA",
+     "inicio": 43.911,
+     "fin": 44.063
+    },
+    {
+     "texto": "del",
+     "inicio": 44.074,
+     "fin": 44.406
+    },
+    {
+     "texto": "19",
+     "inicio": 44.406,
+     "fin": 44.737
+    },
+    {
+     "texto": "%",
+     "inicio": 44.748,
+     "fin": 45.313
+    }
+   ]
+  },
+  {
+   "texto": "¿Cuál te pega más?",
+   "inicio": 45.44,
+   "fin": 46.305,
+   "palabras": [
+    {
+     "texto": "Cuál",
+     "inicio": 45.44,
+     "fin": 45.558
+    },
+    {
+     "texto": "te",
+     "inicio": 45.569,
+     "fin": 45.667
+    },
+    {
+     "texto": "pega",
+     "inicio": 45.678,
+     "fin": 45.917
+    },
+    {
+     "texto": "más",
+     "inicio": 45.928,
+     "fin": 46.298
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 46.425,
+   "fin": 52.021,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 46.425,
+     "fin": 46.616
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 46.626,
+     "fin": 47.05
+    },
+    {
+     "texto": "Natural",
+     "inicio": 47.061,
+     "fin": 47.518
+    },
+    {
+     "texto": "Y",
+     "inicio": 48.261,
+     "fin": 48.392
+    },
+    {
+     "texto": "tú",
+     "inicio": 48.403,
+     "fin": 48.631
+    },
+    {
+     "texto": "qué",
+     "inicio": 48.881,
+     "fin": 48.989
+    },
+    {
+     "texto": "tan",
+     "inicio": 49.0,
+     "fin": 49.142
+    },
+    {
+     "texto": "curioso",
+     "inicio": 49.153,
+     "fin": 49.598
+    },
+    {
+     "texto": "eres",
+     "inicio": 49.609,
+     "fin": 50.0
+    },
+    {
+     "texto": "Te",
+     "inicio": 50.75,
+     "fin": 50.848
+    },
+    {
+     "texto": "leo",
+     "inicio": 50.859,
+     "fin": 51.076
+    },
+    {
+     "texto": "en",
+     "inicio": 51.087,
+     "fin": 51.142
+    },
+    {
+     "texto": "los",
+     "inicio": 51.153,
+     "fin": 51.261
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 51.272,
+     "fin": 51.989
+    }
+   ]
+  }
+ ],
+ "duracion": 53.221
+}

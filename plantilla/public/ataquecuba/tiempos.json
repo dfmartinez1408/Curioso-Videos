@@ -1,0 +1,811 @@
+{
+ "lineas": [
+  {
+   "texto": "Estados Unidos atacó a Cuba. Te explico qué pasó, por qué y qué viene.",
+   "inicio": 0.0,
+   "fin": 4.235,
+   "palabras": [
+    {
+     "texto": "Estados",
+     "inicio": 0.0,
+     "fin": 0.346
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 0.357,
+     "fin": 0.705
+    },
+    {
+     "texto": "atacó",
+     "inicio": 0.716,
+     "fin": 1.02
+    },
+    {
+     "texto": "a",
+     "inicio": 1.031,
+     "fin": 1.074
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 1.085,
+     "fin": 1.444
+    },
+    {
+     "texto": "Te",
+     "inicio": 2.188,
+     "fin": 2.285
+    },
+    {
+     "texto": "explico",
+     "inicio": 2.296,
+     "fin": 2.709
+    },
+    {
+     "texto": "qué",
+     "inicio": 2.72,
+     "fin": 2.818
+    },
+    {
+     "texto": "pasó",
+     "inicio": 2.829,
+     "fin": 3.166
+    },
+    {
+     "texto": "por",
+     "inicio": 3.361,
+     "fin": 3.514
+    },
+    {
+     "texto": "qué",
+     "inicio": 3.524,
+     "fin": 3.677
+    },
+    {
+     "texto": "y",
+     "inicio": 3.688,
+     "fin": 3.774
+    },
+    {
+     "texto": "qué",
+     "inicio": 3.785,
+     "fin": 3.894
+    },
+    {
+     "texto": "viene",
+     "inicio": 3.905,
+     "fin": 4.235
+    }
+   ]
+  },
+  {
+   "texto": "La madrugada del 28 de diciembre, aviones F-35 de Estados Unidos bombardearon una instalación militar y el astillero naval del puerto de La Habana.",
+   "inicio": 4.355,
+   "fin": 12.334,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 4.355,
+     "fin": 4.426
+    },
+    {
+     "texto": "madrugada",
+     "inicio": 4.437,
+     "fin": 4.904
+    },
+    {
+     "texto": "del",
+     "inicio": 4.915,
+     "fin": 5.22
+    },
+    {
+     "texto": "28",
+     "inicio": 5.22,
+     "fin": 5.524
+    },
+    {
+     "texto": "de",
+     "inicio": 5.535,
+     "fin": 5.611
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 5.622,
+     "fin": 6.1
+    },
+    {
+     "texto": "aviones",
+     "inicio": 6.317,
+     "fin": 6.741
+    },
+    {
+     "texto": "F-35",
+     "inicio": 6.752,
+     "fin": 7.741
+    },
+    {
+     "texto": "de",
+     "inicio": 7.752,
+     "fin": 7.839
+    },
+    {
+     "texto": "Estados",
+     "inicio": 7.85,
+     "fin": 8.23
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 8.241,
+     "fin": 8.589
+    },
+    {
+     "texto": "bombardearon",
+     "inicio": 8.6,
+     "fin": 9.187
+    },
+    {
+     "texto": "una",
+     "inicio": 9.198,
+     "fin": 9.328
+    },
+    {
+     "texto": "instalación",
+     "inicio": 9.339,
+     "fin": 9.893
+    },
+    {
+     "texto": "militar",
+     "inicio": 9.904,
+     "fin": 10.317
+    },
+    {
+     "texto": "y",
+     "inicio": 10.328,
+     "fin": 10.426
+    },
+    {
+     "texto": "el",
+     "inicio": 10.437,
+     "fin": 10.524
+    },
+    {
+     "texto": "astillero",
+     "inicio": 10.535,
+     "fin": 10.97
+    },
+    {
+     "texto": "naval",
+     "inicio": 10.98,
+     "fin": 11.252
+    },
+    {
+     "texto": "del",
+     "inicio": 11.263,
+     "fin": 11.426
+    },
+    {
+     "texto": "puerto",
+     "inicio": 11.437,
+     "fin": 11.752
+    },
+    {
+     "texto": "de",
+     "inicio": 11.763,
+     "fin": 11.861
+    },
+    {
+     "texto": "La",
+     "inicio": 11.872,
+     "fin": 11.97
+    },
+    {
+     "texto": "Habana",
+     "inicio": 11.98,
+     "fin": 12.334
+    }
+   ]
+  },
+  {
+   "texto": "Trump dice que destruyó un programa de drones y misiles ofensivos que, según Washington, Cuba armaba en secreto.",
+   "inicio": 12.454,
+   "fin": 17.872,
+   "palabras": [
+    {
+     "texto": "Trump",
+     "inicio": 12.454,
+     "fin": 12.629
+    },
+    {
+     "texto": "dice",
+     "inicio": 12.64,
+     "fin": 12.9
+    },
+    {
+     "texto": "que",
+     "inicio": 12.911,
+     "fin": 13.009
+    },
+    {
+     "texto": "destruyó",
+     "inicio": 13.02,
+     "fin": 13.411
+    },
+    {
+     "texto": "un",
+     "inicio": 13.422,
+     "fin": 13.509
+    },
+    {
+     "texto": "programa",
+     "inicio": 13.52,
+     "fin": 13.879
+    },
+    {
+     "texto": "de",
+     "inicio": 13.89,
+     "fin": 13.987
+    },
+    {
+     "texto": "drones",
+     "inicio": 13.998,
+     "fin": 14.357
+    },
+    {
+     "texto": "y",
+     "inicio": 14.368,
+     "fin": 14.411
+    },
+    {
+     "texto": "misiles",
+     "inicio": 14.422,
+     "fin": 14.846
+    },
+    {
+     "texto": "ofensivos",
+     "inicio": 14.857,
+     "fin": 15.39
+    },
+    {
+     "texto": "que",
+     "inicio": 15.4,
+     "fin": 15.585
+    },
+    {
+     "texto": "según",
+     "inicio": 15.792,
+     "fin": 16.074
+    },
+    {
+     "texto": "Washington",
+     "inicio": 16.085,
+     "fin": 16.531
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 16.737,
+     "fin": 16.987
+    },
+    {
+     "texto": "armaba",
+     "inicio": 16.998,
+     "fin": 17.324
+    },
+    {
+     "texto": "en",
+     "inicio": 17.335,
+     "fin": 17.4
+    },
+    {
+     "texto": "secreto",
+     "inicio": 17.411,
+     "fin": 17.868
+    }
+   ]
+  },
+  {
+   "texto": "Cuba lo niega. El presidente Díaz-Canel habló de un golpe limitado, con un herido y un incendio controlado. Su Cancillería lo llamó una agresión injustificada que viola el derecho internacional.",
+   "inicio": 17.992,
+   "fin": 28.756,
+   "palabras": [
+    {
+     "texto": "Cuba",
+     "inicio": 17.992,
+     "fin": 18.176
+    },
+    {
+     "texto": "lo",
+     "inicio": 18.187,
+     "fin": 18.284
+    },
+    {
+     "texto": "niega",
+     "inicio": 18.295,
+     "fin": 18.687
+    },
+    {
+     "texto": "El",
+     "inicio": 19.43,
+     "fin": 19.593
+    },
+    {
+     "texto": "presidente",
+     "inicio": 19.604,
+     "fin": 20.093
+    },
+    {
+     "texto": "Díaz-Canel",
+     "inicio": 20.104,
+     "fin": 20.669
+    },
+    {
+     "texto": "habló",
+     "inicio": 20.68,
+     "fin": 20.876
+    },
+    {
+     "texto": "de",
+     "inicio": 20.887,
+     "fin": 20.984
+    },
+    {
+     "texto": "un",
+     "inicio": 20.995,
+     "fin": 21.137
+    },
+    {
+     "texto": "golpe",
+     "inicio": 21.147,
+     "fin": 21.43
+    },
+    {
+     "texto": "limitado",
+     "inicio": 21.441,
+     "fin": 21.952
+    },
+    {
+     "texto": "con",
+     "inicio": 22.169,
+     "fin": 22.321
+    },
+    {
+     "texto": "un",
+     "inicio": 22.332,
+     "fin": 22.441
+    },
+    {
+     "texto": "herido",
+     "inicio": 22.452,
+     "fin": 22.821
+    },
+    {
+     "texto": "y",
+     "inicio": 22.832,
+     "fin": 22.93
+    },
+    {
+     "texto": "un",
+     "inicio": 22.941,
+     "fin": 23.05
+    },
+    {
+     "texto": "incendio",
+     "inicio": 23.06,
+     "fin": 23.506
+    },
+    {
+     "texto": "controlado",
+     "inicio": 23.517,
+     "fin": 24.104
+    },
+    {
+     "texto": "Su",
+     "inicio": 24.854,
+     "fin": 25.039
+    },
+    {
+     "texto": "Cancillería",
+     "inicio": 25.05,
+     "fin": 25.615
+    },
+    {
+     "texto": "lo",
+     "inicio": 25.626,
+     "fin": 25.713
+    },
+    {
+     "texto": "llamó",
+     "inicio": 25.723,
+     "fin": 25.941
+    },
+    {
+     "texto": "una",
+     "inicio": 25.952,
+     "fin": 26.147
+    },
+    {
+     "texto": "agresión",
+     "inicio": 26.158,
+     "fin": 26.517
+    },
+    {
+     "texto": "injustificada",
+     "inicio": 26.528,
+     "fin": 27.213
+    },
+    {
+     "texto": "que",
+     "inicio": 27.223,
+     "fin": 27.343
+    },
+    {
+     "texto": "viola",
+     "inicio": 27.354,
+     "fin": 27.615
+    },
+    {
+     "texto": "el",
+     "inicio": 27.626,
+     "fin": 27.691
+    },
+    {
+     "texto": "derecho",
+     "inicio": 27.702,
+     "fin": 28.017
+    },
+    {
+     "texto": "internacional",
+     "inicio": 28.028,
+     "fin": 28.734
+    }
+   ]
+  },
+  {
+   "texto": "No salió de la nada: desde la captura de Maduro en enero, Washington ha aumentado la presión sobre la isla.",
+   "inicio": 28.876,
+   "fin": 34.042,
+   "palabras": [
+    {
+     "texto": "No",
+     "inicio": 28.876,
+     "fin": 28.999
+    },
+    {
+     "texto": "salió",
+     "inicio": 29.01,
+     "fin": 29.292
+    },
+    {
+     "texto": "de",
+     "inicio": 29.303,
+     "fin": 29.39
+    },
+    {
+     "texto": "la",
+     "inicio": 29.401,
+     "fin": 29.466
+    },
+    {
+     "texto": "nada",
+     "inicio": 29.477,
+     "fin": 29.749
+    },
+    {
+     "texto": "desde",
+     "inicio": 30.021,
+     "fin": 30.227
+    },
+    {
+     "texto": "la",
+     "inicio": 30.238,
+     "fin": 30.325
+    },
+    {
+     "texto": "captura",
+     "inicio": 30.336,
+     "fin": 30.716
+    },
+    {
+     "texto": "de",
+     "inicio": 30.727,
+     "fin": 30.814
+    },
+    {
+     "texto": "Maduro",
+     "inicio": 30.825,
+     "fin": 31.118
+    },
+    {
+     "texto": "en",
+     "inicio": 31.129,
+     "fin": 31.194
+    },
+    {
+     "texto": "enero",
+     "inicio": 31.205,
+     "fin": 31.542
+    },
+    {
+     "texto": "Washington",
+     "inicio": 31.825,
+     "fin": 32.26
+    },
+    {
+     "texto": "ha",
+     "inicio": 32.271,
+     "fin": 32.314
+    },
+    {
+     "texto": "aumentado",
+     "inicio": 32.325,
+     "fin": 32.792
+    },
+    {
+     "texto": "la",
+     "inicio": 32.803,
+     "fin": 32.901
+    },
+    {
+     "texto": "presión",
+     "inicio": 32.912,
+     "fin": 33.26
+    },
+    {
+     "texto": "sobre",
+     "inicio": 33.271,
+     "fin": 33.542
+    },
+    {
+     "texto": "la",
+     "inicio": 33.553,
+     "fin": 33.662
+    },
+    {
+     "texto": "isla",
+     "inicio": 33.673,
+     "fin": 34.031
+    }
+   ]
+  },
+  {
+   "texto": "¿Y ahora? Trump amenaza con un ataque mayor si Cuba responde. Cuba dice que responderá con fuerza a una nueva agresión, pero que evitará una escalada.",
+   "inicio": 34.162,
+   "fin": 42.998,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 34.162,
+     "fin": 34.259
+    },
+    {
+     "texto": "ahora",
+     "inicio": 34.27,
+     "fin": 34.672
+    },
+    {
+     "texto": "Trump",
+     "inicio": 35.427,
+     "fin": 35.677
+    },
+    {
+     "texto": "amenaza",
+     "inicio": 35.688,
+     "fin": 36.09
+    },
+    {
+     "texto": "con",
+     "inicio": 36.101,
+     "fin": 36.264
+    },
+    {
+     "texto": "un",
+     "inicio": 36.275,
+     "fin": 36.372
+    },
+    {
+     "texto": "ataque",
+     "inicio": 36.383,
+     "fin": 36.688
+    },
+    {
+     "texto": "mayor",
+     "inicio": 36.699,
+     "fin": 36.992
+    },
+    {
+     "texto": "si",
+     "inicio": 37.003,
+     "fin": 37.133
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 37.144,
+     "fin": 37.394
+    },
+    {
+     "texto": "responde",
+     "inicio": 37.405,
+     "fin": 37.905
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 38.655,
+     "fin": 38.916
+    },
+    {
+     "texto": "dice",
+     "inicio": 38.927,
+     "fin": 39.199
+    },
+    {
+     "texto": "que",
+     "inicio": 39.209,
+     "fin": 39.307
+    },
+    {
+     "texto": "responderá",
+     "inicio": 39.318,
+     "fin": 39.818
+    },
+    {
+     "texto": "con",
+     "inicio": 39.829,
+     "fin": 40.014
+    },
+    {
+     "texto": "fuerza",
+     "inicio": 40.025,
+     "fin": 40.383
+    },
+    {
+     "texto": "a",
+     "inicio": 40.394,
+     "fin": 40.481
+    },
+    {
+     "texto": "una",
+     "inicio": 40.492,
+     "fin": 40.677
+    },
+    {
+     "texto": "nueva",
+     "inicio": 40.688,
+     "fin": 40.927
+    },
+    {
+     "texto": "agresión",
+     "inicio": 40.938,
+     "fin": 41.372
+    },
+    {
+     "texto": "pero",
+     "inicio": 41.612,
+     "fin": 41.807
+    },
+    {
+     "texto": "que",
+     "inicio": 41.818,
+     "fin": 41.927
+    },
+    {
+     "texto": "evitará",
+     "inicio": 41.938,
+     "fin": 42.318
+    },
+    {
+     "texto": "una",
+     "inicio": 42.329,
+     "fin": 42.47
+    },
+    {
+     "texto": "escalada",
+     "inicio": 42.481,
+     "fin": 42.998
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué crees que pasará?",
+   "inicio": 43.117,
+   "fin": 44.002,
+   "palabras": [
+    {
+     "texto": "Qué",
+     "inicio": 43.117,
+     "fin": 43.151
+    },
+    {
+     "texto": "crees",
+     "inicio": 43.162,
+     "fin": 43.445
+    },
+    {
+     "texto": "que",
+     "inicio": 43.456,
+     "fin": 43.565
+    },
+    {
+     "texto": "pasará",
+     "inicio": 43.575,
+     "fin": 44.002
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 44.122,
+   "fin": 49.718,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 44.122,
+     "fin": 44.312
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 44.323,
+     "fin": 44.747
+    },
+    {
+     "texto": "Natural",
+     "inicio": 44.758,
+     "fin": 45.215
+    },
+    {
+     "texto": "Y",
+     "inicio": 45.958,
+     "fin": 46.089
+    },
+    {
+     "texto": "tú",
+     "inicio": 46.099,
+     "fin": 46.328
+    },
+    {
+     "texto": "qué",
+     "inicio": 46.578,
+     "fin": 46.686
+    },
+    {
+     "texto": "tan",
+     "inicio": 46.697,
+     "fin": 46.839
+    },
+    {
+     "texto": "curioso",
+     "inicio": 46.849,
+     "fin": 47.295
+    },
+    {
+     "texto": "eres",
+     "inicio": 47.306,
+     "fin": 47.697
+    },
+    {
+     "texto": "Te",
+     "inicio": 48.447,
+     "fin": 48.545
+    },
+    {
+     "texto": "leo",
+     "inicio": 48.556,
+     "fin": 48.773
+    },
+    {
+     "texto": "en",
+     "inicio": 48.784,
+     "fin": 48.839
+    },
+    {
+     "texto": "los",
+     "inicio": 48.849,
+     "fin": 48.958
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 48.969,
+     "fin": 49.686
+    }
+   ]
+  }
+ ],
+ "duracion": 50.918
+}

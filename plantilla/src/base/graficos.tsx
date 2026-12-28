@@ -1099,3 +1099,43 @@ export const Balanza: React.FC<Ico & { g?: number }> = ({ s = 200, c = C.oro, g 
     <circle cx="50" cy="12" r="5" fill={c} {...sw} strokeWidth={3} />
   </svg>
 );
+
+// ---------- Reforma calendario / OPS recortes ----------
+/** Surtidor de gasolina. */
+export const Surtidor: React.FC<Ico> = ({ s = 180, c = "#ff5a5f" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <rect x="18" y="12" width="46" height="76" rx="8" fill={c} {...sw} />
+    <rect x="26" y="20" width="30" height="20" rx="4" fill="#dff3ff" {...sw} strokeWidth={3.5} />
+    <rect x="12" y="86" width="58" height="8" rx="3" fill="#5a5f7a" {...sw} strokeWidth={3.5} />
+    <path d="M64 34 H74 Q80 34 80 40 V70 Q80 76 86 76 Q90 76 90 70 V30 L82 22" fill="none" stroke={T} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M34 56 Q41 46 48 56 Q48 64 41 64 Q34 64 34 56 Z" fill="#ffd23f" {...sw} strokeWidth={3} />
+  </svg>
+);
+
+/** Computador portátil. */
+export const Portatil: React.FC<Ico> = ({ s = 200, c = "#3a3f5c" }) => (
+  <svg width={s} height={s * 0.7} viewBox="0 0 100 70">
+    <rect x="16" y="6" width="68" height="46" rx="5" fill={c} {...sw} />
+    <rect x="22" y="12" width="56" height="34" rx="2" fill="#4cc3ff" />
+    <path d="M30 38 L42 26 L52 34 L64 20 L72 28" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+    <path d="M4 56 H96 L90 64 H10 Z" fill="#9aa6c8" {...sw} />
+  </svg>
+);
+
+/** Nube (servicios en la nube). */
+export const Nube: React.FC<Ico> = ({ s = 200, c = "#bfe7ff" }) => (
+  <svg width={s} height={s * 0.7} viewBox="0 0 100 70">
+    <path d="M24 60 Q6 60 6 44 Q6 30 22 28 Q24 10 44 10 Q60 10 66 24 Q72 20 80 22 Q94 26 94 42 Q94 60 76 60 Z" fill={c} {...sw} />
+    <path d="M38 46 L50 34 L62 46 M50 34 V56" fill="none" stroke="#3d6fd8" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+/** Panel solar con sol. */
+export const PanelSolar: React.FC<Ico> = ({ s = 200, c = "#2f5fd0" }) => (
+  <svg width={s} height={s} viewBox="0 0 100 100">
+    <circle cx="78" cy="18" r="10" fill="#ffd23f" {...sw} strokeWidth={3.5} />
+    <path d="M14 46 H80 L90 78 H4 Z" fill={c} {...sw} />
+    <path d="M36 46 L32 78 M58 46 L62 78 M10 62 H85" stroke="#9fc3ff" strokeWidth="3" />
+    <path d="M47 78 V92 M34 94 H60" stroke={T} strokeWidth="5" strokeLinecap="round" />
+  </svg>
+);
