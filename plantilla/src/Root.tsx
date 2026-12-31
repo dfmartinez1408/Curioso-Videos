@@ -3,6 +3,7 @@ import { FPS, H, W } from "./base/estilo";
 import { VideoCN, type PropsVideo } from "./base/VideoCN";
 import { VideoV2 } from "./v2/VideoV2";
 import { LeyYaEsLeyV2, meta as metaLeyYaEsLeyV2 } from "./videos/v2/LeyYaEsLeyV2";
+import { ColombiaOnuV2, meta as metaColombiaOnuV2 } from "./videos/v2/ColombiaOnuV2";
 import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
 import { Leticia, meta as metaLeticia } from "./videos/Leticia";
@@ -63,6 +64,7 @@ const videos = [
 // Plantilla v2 (piloto): fondo 2.5D, 3D, transiciones, acabado de cine, Rayo v2 y voz v2. La v1 sigue intacta.
 const videosV2 = [
   { id: "LeyYaEsLeyV2", carpeta: "leyrescateyaesley_v2", Escenas: LeyYaEsLeyV2, meta: metaLeyYaEsLeyV2 },
+  { id: "ColombiaOnuV2", carpeta: "colombiaonu", Escenas: ColombiaOnuV2, meta: metaColombiaOnuV2 },
 ];
 
 export const RemotionRoot: React.FC = () => (

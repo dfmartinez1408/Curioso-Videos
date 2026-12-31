@@ -189,3 +189,40 @@ export const ContratoPartido3D: React.FC<{ k: number; position?: [number, number
     </group>
   );
 };
+
+/**
+ * Mesa circular genérica de un consejo (15 puestos): mesa, sillas y una luz por puesto.
+ * `color(i)` da el color de la luz del puesto i (null = apagado, gris).
+ */
+export const Mesa3D: React.FC<{ puestos?: number; color: (i: number) => string | null; position?: [number, number, number]; giro?: number }> = ({
+  puestos = 15, color, position = [0, 0, 0], giro = 0,
+}) => (
+  <group position={position} rotation={[0, giro, 0]}>
+    <mesh castShadow receiveShadow position={[0, 0, 0]}>
+      <cylinderGeometry args={[2.1, 2.1, 0.12, 96, 1, false]} />
+      <meshStandardMaterial color="#3a4a66" roughness={0.35} metalness={0.25} />
+    </mesh>
+    <mesh position={[0, 0.062, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+      <ringGeometry args={[1.05, 1.9, 96]} />
+      <meshStandardMaterial color="#e9edf5" roughness={0.6} />
+    </mesh>
+    <mesh position={[0, -0.6, 0]} castShadow><cylinderGeometry args={[0.6, 0.8, 1.1, 48]} /><meshStandardMaterial color="#2a3448" roughness={0.6} /></mesh>
+    {Array.from({ length: puestos }, (_, i) => {
+      const a = (i / puestos) * Math.PI * 2;
+      const c = color(i);
+      const x = Math.sin(a), z = Math.cos(a);
+      return (
+        <group key={i}>
+          <mesh position={[x * 1.6, 0.09, z * 1.6]} rotation={[0, a, 0]}>
+            <boxGeometry args={[0.32, 0.05, 0.16]} />
+            <meshStandardMaterial color={c ?? "#7c8597"} emissive={c ?? "#000000"} emissiveIntensity={c ? 1.6 : 0} roughness={0.4} />
+          </mesh>
+          <group position={[x * 2.5, -0.35, z * 2.5]} rotation={[0, a, 0]}>
+            <mesh castShadow position={[0, 0, 0]}><boxGeometry args={[0.42, 0.08, 0.42]} /><meshStandardMaterial color={c ? "#5a6478" : "#4a5263"} roughness={0.7} /></mesh>
+            <mesh castShadow position={[0, 0.32, 0.19]}><boxGeometry args={[0.42, 0.6, 0.06]} /><meshStandardMaterial color={c ? "#5a6478" : "#4a5263"} roughness={0.7} /></mesh>
+          </group>
+        </group>
+      );
+    })}
+  </group>
+);

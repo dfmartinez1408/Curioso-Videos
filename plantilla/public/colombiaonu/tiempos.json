@@ -1,0 +1,791 @@
+{
+ "lineas": [
+  {
+   "texto": "Colombia fue el único país del Consejo de Seguridad de la ONU, aparte de Estados Unidos, que respaldó el ataque a Cuba. Te explico qué pasó.",
+   "inicio": 0.0,
+   "fin": 8.059,
+   "palabras": [
+    {
+     "texto": "Colombia",
+     "inicio": 0.0,
+     "fin": 0.363
+    },
+    {
+     "texto": "fue",
+     "inicio": 0.375,
+     "fin": 0.552
+    },
+    {
+     "texto": "el",
+     "inicio": 0.564,
+     "fin": 0.646
+    },
+    {
+     "texto": "único",
+     "inicio": 0.658,
+     "fin": 0.965
+    },
+    {
+     "texto": "país",
+     "inicio": 0.977,
+     "fin": 1.283
+    },
+    {
+     "texto": "del",
+     "inicio": 1.295,
+     "fin": 1.413
+    },
+    {
+     "texto": "Consejo",
+     "inicio": 1.425,
+     "fin": 1.885
+    },
+    {
+     "texto": "de",
+     "inicio": 1.896,
+     "fin": 1.991
+    },
+    {
+     "texto": "Seguridad",
+     "inicio": 2.003,
+     "fin": 2.521
+    },
+    {
+     "texto": "de",
+     "inicio": 2.533,
+     "fin": 2.628
+    },
+    {
+     "texto": "la",
+     "inicio": 2.639,
+     "fin": 2.757
+    },
+    {
+     "texto": "ONU",
+     "inicio": 2.769,
+     "fin": 3.076
+    },
+    {
+     "texto": "aparte",
+     "inicio": 3.402,
+     "fin": 3.755
+    },
+    {
+     "texto": "de",
+     "inicio": 3.767,
+     "fin": 3.861
+    },
+    {
+     "texto": "Estados",
+     "inicio": 3.873,
+     "fin": 4.262
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 4.274,
+     "fin": 4.772
+    },
+    {
+     "texto": "que",
+     "inicio": 5.072,
+     "fin": 5.113
+    },
+    {
+     "texto": "respaldó",
+     "inicio": 5.125,
+     "fin": 5.62
+    },
+    {
+     "texto": "el",
+     "inicio": 5.632,
+     "fin": 5.726
+    },
+    {
+     "texto": "ataque",
+     "inicio": 5.738,
+     "fin": 6.092
+    },
+    {
+     "texto": "a",
+     "inicio": 6.104,
+     "fin": 6.151
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 6.163,
+     "fin": 6.548
+    },
+    {
+     "texto": "Te",
+     "inicio": 7.048,
+     "fin": 7.064
+    },
+    {
+     "texto": "explico",
+     "inicio": 7.076,
+     "fin": 7.571
+    },
+    {
+     "texto": "qué",
+     "inicio": 7.583,
+     "fin": 7.689
+    },
+    {
+     "texto": "pasó",
+     "inicio": 7.701,
+     "fin": 8.059
+    }
+   ]
+  },
+  {
+   "texto": "Tras el bombardeo del 28 de diciembre, Cuba rompió relaciones diplomáticas con Estados Unidos y pidió una reunión de emergencia, con apoyo de Rusia y China.",
+   "inicio": 8.609,
+   "fin": 17.335,
+   "palabras": [
+    {
+     "texto": "Tras",
+     "inicio": 8.609,
+     "fin": 8.77
+    },
+    {
+     "texto": "el",
+     "inicio": 8.782,
+     "fin": 8.877
+    },
+    {
+     "texto": "bombardeo",
+     "inicio": 8.888,
+     "fin": 9.407
+    },
+    {
+     "texto": "del",
+     "inicio": 9.419,
+     "fin": 9.749
+    },
+    {
+     "texto": "28",
+     "inicio": 9.749,
+     "fin": 10.079
+    },
+    {
+     "texto": "de",
+     "inicio": 10.091,
+     "fin": 10.174
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 10.186,
+     "fin": 10.74
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 11.049,
+     "fin": 11.22
+    },
+    {
+     "texto": "rompió",
+     "inicio": 11.231,
+     "fin": 11.585
+    },
+    {
+     "texto": "relaciones",
+     "inicio": 11.597,
+     "fin": 12.139
+    },
+    {
+     "texto": "diplomáticas",
+     "inicio": 12.151,
+     "fin": 12.835
+    },
+    {
+     "texto": "con",
+     "inicio": 12.847,
+     "fin": 12.988
+    },
+    {
+     "texto": "Estados",
+     "inicio": 13.0,
+     "fin": 13.401
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 13.413,
+     "fin": 13.885
+    },
+    {
+     "texto": "y",
+     "inicio": 13.896,
+     "fin": 13.967
+    },
+    {
+     "texto": "pidió",
+     "inicio": 13.979,
+     "fin": 14.274
+    },
+    {
+     "texto": "una",
+     "inicio": 14.286,
+     "fin": 14.486
+    },
+    {
+     "texto": "reunión",
+     "inicio": 14.498,
+     "fin": 14.922
+    },
+    {
+     "texto": "de",
+     "inicio": 14.934,
+     "fin": 15.005
+    },
+    {
+     "texto": "emergencia",
+     "inicio": 15.017,
+     "fin": 15.654
+    },
+    {
+     "texto": "con",
+     "inicio": 15.96,
+     "fin": 16.053
+    },
+    {
+     "texto": "apoyo",
+     "inicio": 16.065,
+     "fin": 16.407
+    },
+    {
+     "texto": "de",
+     "inicio": 16.418,
+     "fin": 16.513
+    },
+    {
+     "texto": "Rusia",
+     "inicio": 16.525,
+     "fin": 16.867
+    },
+    {
+     "texto": "y",
+     "inicio": 16.878,
+     "fin": 16.937
+    },
+    {
+     "texto": "China",
+     "inicio": 16.949,
+     "fin": 17.335
+    }
+   ]
+  },
+  {
+   "texto": "El martes 29, la mayoría de países criticó el ataque, y el secretario general, António Guterres, dijo que violó el derecho internacional.",
+   "inicio": 17.885,
+   "fin": 26.467,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 17.885,
+     "fin": 17.983
+    },
+    {
+     "texto": "martes",
+     "inicio": 17.995,
+     "fin": 18.384
+    },
+    {
+     "texto": "29",
+     "inicio": 18.396,
+     "fin": 18.984
+    },
+    {
+     "texto": "la",
+     "inicio": 19.284,
+     "fin": 19.363
+    },
+    {
+     "texto": "mayoría",
+     "inicio": 19.375,
+     "fin": 19.799
+    },
+    {
+     "texto": "de",
+     "inicio": 19.811,
+     "fin": 19.929
+    },
+    {
+     "texto": "países",
+     "inicio": 19.941,
+     "fin": 20.389
+    },
+    {
+     "texto": "criticó",
+     "inicio": 20.401,
+     "fin": 20.837
+    },
+    {
+     "texto": "el",
+     "inicio": 20.849,
+     "fin": 20.943
+    },
+    {
+     "texto": "ataque",
+     "inicio": 20.955,
+     "fin": 21.391
+    },
+    {
+     "texto": "y",
+     "inicio": 21.703,
+     "fin": 21.794
+    },
+    {
+     "texto": "el",
+     "inicio": 21.805,
+     "fin": 21.912
+    },
+    {
+     "texto": "secretario",
+     "inicio": 21.923,
+     "fin": 22.466
+    },
+    {
+     "texto": "general",
+     "inicio": 22.478,
+     "fin": 22.926
+    },
+    {
+     "texto": "António",
+     "inicio": 23.138,
+     "fin": 23.645
+    },
+    {
+     "texto": "Guterres",
+     "inicio": 23.657,
+     "fin": 24.247
+    },
+    {
+     "texto": "dijo",
+     "inicio": 24.547,
+     "fin": 24.816
+    },
+    {
+     "texto": "que",
+     "inicio": 24.828,
+     "fin": 24.946
+    },
+    {
+     "texto": "violó",
+     "inicio": 24.958,
+     "fin": 25.241
+    },
+    {
+     "texto": "el",
+     "inicio": 25.253,
+     "fin": 25.323
+    },
+    {
+     "texto": "derecho",
+     "inicio": 25.335,
+     "fin": 25.665
+    },
+    {
+     "texto": "internacional",
+     "inicio": 25.677,
+     "fin": 26.444
+    }
+   ]
+  },
+  {
+   "texto": "Pero el embajador de Colombia, Mauricio Gaona, lo defendió. Dijo que Colombia es \"víctima del régimen cubano\".",
+   "inicio": 27.017,
+   "fin": 33.309,
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 27.017,
+     "fin": 27.127
+    },
+    {
+     "texto": "el",
+     "inicio": 27.139,
+     "fin": 27.21
+    },
+    {
+     "texto": "embajador",
+     "inicio": 27.221,
+     "fin": 27.693
+    },
+    {
+     "texto": "de",
+     "inicio": 27.705,
+     "fin": 27.787
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 27.799,
+     "fin": 28.294
+    },
+    {
+     "texto": "Mauricio",
+     "inicio": 28.578,
+     "fin": 29.026
+    },
+    {
+     "texto": "Gaona",
+     "inicio": 29.037,
+     "fin": 29.427
+    },
+    {
+     "texto": "lo",
+     "inicio": 29.71,
+     "fin": 29.792
+    },
+    {
+     "texto": "defendió",
+     "inicio": 29.804,
+     "fin": 30.354
+    },
+    {
+     "texto": "Dijo",
+     "inicio": 30.854,
+     "fin": 31.132
+    },
+    {
+     "texto": "que",
+     "inicio": 31.144,
+     "fin": 31.25
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 31.262,
+     "fin": 31.722
+    },
+    {
+     "texto": "es",
+     "inicio": 31.734,
+     "fin": 31.864
+    },
+    {
+     "texto": "víctima",
+     "inicio": 31.875,
+     "fin": 32.229
+    },
+    {
+     "texto": "del",
+     "inicio": 32.241,
+     "fin": 32.406
+    },
+    {
+     "texto": "régimen",
+     "inicio": 32.418,
+     "fin": 32.842
+    },
+    {
+     "texto": "cubano",
+     "inicio": 32.854,
+     "fin": 33.302
+    }
+   ]
+  },
+  {
+   "texto": "El embajador de Cuba le respondió con dureza y recordó que el Acuerdo de Paz de 2016 se negoció en La Habana.",
+   "inicio": 33.859,
+   "fin": 39.627,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 33.859,
+     "fin": 33.939
+    },
+    {
+     "texto": "embajador",
+     "inicio": 33.95,
+     "fin": 34.422
+    },
+    {
+     "texto": "de",
+     "inicio": 34.434,
+     "fin": 34.517
+    },
+    {
+     "texto": "Cuba",
+     "inicio": 34.528,
+     "fin": 34.788
+    },
+    {
+     "texto": "le",
+     "inicio": 34.8,
+     "fin": 34.906
+    },
+    {
+     "texto": "respondió",
+     "inicio": 34.917,
+     "fin": 35.425
+    },
+    {
+     "texto": "con",
+     "inicio": 35.436,
+     "fin": 35.59
+    },
+    {
+     "texto": "dureza",
+     "inicio": 35.601,
+     "fin": 35.991
+    },
+    {
+     "texto": "y",
+     "inicio": 36.002,
+     "fin": 36.073
+    },
+    {
+     "texto": "recordó",
+     "inicio": 36.085,
+     "fin": 36.521
+    },
+    {
+     "texto": "que",
+     "inicio": 36.533,
+     "fin": 36.663
+    },
+    {
+     "texto": "el",
+     "inicio": 36.675,
+     "fin": 36.781
+    },
+    {
+     "texto": "Acuerdo",
+     "inicio": 36.792,
+     "fin": 37.158
+    },
+    {
+     "texto": "de",
+     "inicio": 37.17,
+     "fin": 37.276
+    },
+    {
+     "texto": "Paz",
+     "inicio": 37.288,
+     "fin": 37.535
+    },
+    {
+     "texto": "de",
+     "inicio": 37.547,
+     "fin": 37.606
+    },
+    {
+     "texto": "2016",
+     "inicio": 37.618,
+     "fin": 38.502
+    },
+    {
+     "texto": "se",
+     "inicio": 38.514,
+     "fin": 38.62
+    },
+    {
+     "texto": "negoció",
+     "inicio": 38.632,
+     "fin": 39.033
+    },
+    {
+     "texto": "en",
+     "inicio": 39.045,
+     "fin": 39.127
+    },
+    {
+     "texto": "La",
+     "inicio": 39.139,
+     "fin": 39.234
+    },
+    {
+     "texto": "Habana",
+     "inicio": 39.245,
+     "fin": 39.623
+    }
+   ]
+  },
+  {
+   "texto": "¿Y el resultado? La reunión terminó sin resolución y sin votación.",
+   "inicio": 40.177,
+   "fin": 44.128,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 40.177,
+     "fin": 40.26
+    },
+    {
+     "texto": "el",
+     "inicio": 40.272,
+     "fin": 40.366
+    },
+    {
+     "texto": "resultado",
+     "inicio": 40.378,
+     "fin": 41.048
+    },
+    {
+     "texto": "La",
+     "inicio": 41.548,
+     "fin": 41.659
+    },
+    {
+     "texto": "reunión",
+     "inicio": 41.67,
+     "fin": 42.095
+    },
+    {
+     "texto": "terminó",
+     "inicio": 42.107,
+     "fin": 42.496
+    },
+    {
+     "texto": "sin",
+     "inicio": 42.508,
+     "fin": 42.708
+    },
+    {
+     "texto": "resolución",
+     "inicio": 42.72,
+     "fin": 43.286
+    },
+    {
+     "texto": "y",
+     "inicio": 43.298,
+     "fin": 43.345
+    },
+    {
+     "texto": "sin",
+     "inicio": 43.357,
+     "fin": 43.545
+    },
+    {
+     "texto": "votación",
+     "inicio": 43.557,
+     "fin": 44.123
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú qué opinas de la postura de Colombia?",
+   "inicio": 44.678,
+   "fin": 46.415,
+   "palabras": [
+    {
+     "texto": "Tú",
+     "inicio": 44.678,
+     "fin": 44.704
+    },
+    {
+     "texto": "qué",
+     "inicio": 44.716,
+     "fin": 44.822
+    },
+    {
+     "texto": "opinas",
+     "inicio": 44.834,
+     "fin": 45.223
+    },
+    {
+     "texto": "de",
+     "inicio": 45.235,
+     "fin": 45.305
+    },
+    {
+     "texto": "la",
+     "inicio": 45.317,
+     "fin": 45.4
+    },
+    {
+     "texto": "postura",
+     "inicio": 45.411,
+     "fin": 45.812
+    },
+    {
+     "texto": "de",
+     "inicio": 45.824,
+     "fin": 45.918
+    },
+    {
+     "texto": "Colombia",
+     "inicio": 45.93,
+     "fin": 46.415
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 46.965,
+   "fin": 52.232,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 46.965,
+     "fin": 47.172
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 47.184,
+     "fin": 47.644
+    },
+    {
+     "texto": "Natural",
+     "inicio": 47.655,
+     "fin": 48.151
+    },
+    {
+     "texto": "Y",
+     "inicio": 48.668,
+     "fin": 48.728
+    },
+    {
+     "texto": "tú",
+     "inicio": 48.74,
+     "fin": 48.987
+    },
+    {
+     "texto": "qué",
+     "inicio": 49.258,
+     "fin": 49.376
+    },
+    {
+     "texto": "tan",
+     "inicio": 49.388,
+     "fin": 49.541
+    },
+    {
+     "texto": "curioso",
+     "inicio": 49.553,
+     "fin": 50.037
+    },
+    {
+     "texto": "eres",
+     "inicio": 50.049,
+     "fin": 50.442
+    },
+    {
+     "texto": "Te",
+     "inicio": 50.942,
+     "fin": 50.962
+    },
+    {
+     "texto": "leo",
+     "inicio": 50.973,
+     "fin": 51.209
+    },
+    {
+     "texto": "en",
+     "inicio": 51.221,
+     "fin": 51.28
+    },
+    {
+     "texto": "los",
+     "inicio": 51.292,
+     "fin": 51.41
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 51.422,
+     "fin": 52.2
+    }
+   ]
+  }
+ ],
+ "duracion": 53.432
+}

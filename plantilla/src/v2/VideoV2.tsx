@@ -41,7 +41,8 @@ const CICLO: (() => Pres)[] = [
 ];
 
 /** Una escena por línea del guion. `trans` elige la transición de entrada; `fuga` agrega un light leak sutil. */
-export type EscenaV2 = { nodo: React.ReactNode; trans?: "zoom" | "slide" | "wipe" | "fade"; fuga?: boolean };
+/** `lineas`: cuántas líneas del guion cubre la escena (por defecto 1), para escenas que siguen a través de varias líneas. */
+export type EscenaV2 = { nodo: React.ReactNode; trans?: "zoom" | "slide" | "wipe" | "fade"; fuga?: boolean; lineas?: number };
 const PRES: Record<NonNullable<EscenaV2["trans"]>, () => Pres> = {
   zoom: () => zoomDesenfoque() as Pres, slide: () => slide({ direction: "from-right" }) as Pres,
   wipe: () => wipe({ direction: "from-left" }) as Pres, fade: () => fade() as Pres,
@@ -56,16 +57,18 @@ export const LineasV2: React.FC<{ t: Tiempos; escenas: EscenaV2[] }> = ({ t, esc
   const total = Math.ceil(t.duracion * FPS);
   const desde = t.lineas.map((l) => Math.round(l.inicio * FPS));
   const items: React.ReactNode[] = [];
+  const ini: number[] = [];
+  escenas.reduce((li, e) => { ini.push(desde[li]); return li + (e.lineas ?? 1); }, 0);
   escenas.forEach((e, i) => {
     const ultimo = i === escenas.length - 1;
-    const dur = (ultimo ? total : desde[i + 1]) - desde[i] + (ultimo ? 0 : TRANS);
+    const dur = (ultimo ? total : ini[i + 1]) - ini[i] + (ultimo ? 0 : TRANS);
     if (i > 0) {
       const pres = e.trans ? PRES[e.trans]() : CICLO[(i - 1) % CICLO.length]();
       items.push(<TransitionSeries.Transition key={`t${i}`} presentation={pres} timing={linearTiming({ durationInFrames: TRANS, easing: inOut })} />);
     }
     items.push(
       <TransitionSeries.Sequence key={`s${i}`} durationInFrames={dur}>
-        <Plano dur={dur} desde={desde[i]} dir={i % 2 ? -1 : 1}>{e.nodo}</Plano>
+        <Plano dur={dur} desde={ini[i]} dir={i % 2 ? -1 : 1}>{e.nodo}</Plano>
       </TransitionSeries.Sequence>,
     );
   });
@@ -73,10 +76,10 @@ export const LineasV2: React.FC<{ t: Tiempos; escenas: EscenaV2[] }> = ({ t, esc
     <>
       <TransitionSeries>{items}</TransitionSeries>
       {escenas.map((e, i) => i > 0 && (
-        <Sequence key={`w${i}`} from={desde[i]} durationInFrames={30} layout="none"><Sfx at={0} s="whoosh" v={0.8} /></Sequence>
+        <Sequence key={`w${i}`} from={ini[i]} durationInFrames={30} layout="none"><Sfx at={0} s="whoosh" v={0.8} /></Sequence>
       ))}
       {escenas.map((e, i) => e.fuga && (
-        <Sequence key={`l${i}`} from={Math.max(0, desde[i] - 8)} durationInFrames={30}>
+        <Sequence key={`l${i}`} from={Math.max(0, ini[i] - 8)} durationInFrames={30}>
           <AbsoluteFill style={{ opacity: 0.16, mixBlendMode: "screen" }}><LightLeak durationInFrames={30} seed={i * 7} hueShift={30} /></AbsoluteFill>
         </Sequence>
       ))}
