@@ -1,0 +1,828 @@
+{
+ "lineas": [
+  {
+   "texto": "Desde el primero de enero, un número cambia muchas de tus cuentas con la DIAN: la UVT.",
+   "inicio": 0.0,
+   "fin": 4.688,
+   "palabras": [
+    {
+     "texto": "Desde",
+     "inicio": 0.0,
+     "fin": 0.271
+    },
+    {
+     "texto": "el",
+     "inicio": 0.283,
+     "fin": 0.365
+    },
+    {
+     "texto": "primero",
+     "inicio": 0.377,
+     "fin": 0.743
+    },
+    {
+     "texto": "de",
+     "inicio": 0.755,
+     "fin": 0.872
+    },
+    {
+     "texto": "enero",
+     "inicio": 0.884,
+     "fin": 1.273
+    },
+    {
+     "texto": "un",
+     "inicio": 1.392,
+     "fin": 1.444
+    },
+    {
+     "texto": "número",
+     "inicio": 1.456,
+     "fin": 1.75
+    },
+    {
+     "texto": "cambia",
+     "inicio": 1.762,
+     "fin": 2.081
+    },
+    {
+     "texto": "muchas",
+     "inicio": 2.092,
+     "fin": 2.458
+    },
+    {
+     "texto": "de",
+     "inicio": 2.47,
+     "fin": 2.564
+    },
+    {
+     "texto": "tus",
+     "inicio": 2.576,
+     "fin": 2.741
+    },
+    {
+     "texto": "cuentas",
+     "inicio": 2.753,
+     "fin": 3.118
+    },
+    {
+     "texto": "con",
+     "inicio": 3.13,
+     "fin": 3.272
+    },
+    {
+     "texto": "la",
+     "inicio": 3.283,
+     "fin": 3.342
+    },
+    {
+     "texto": "DIAN",
+     "inicio": 3.354,
+     "fin": 3.708
+    },
+    {
+     "texto": "la",
+     "inicio": 3.901,
+     "fin": 4.012
+    },
+    {
+     "texto": "UVT",
+     "inicio": 4.024,
+     "fin": 4.688
+    }
+   ]
+  },
+  {
+   "texto": "La UVT es la unidad que usa la DIAN para fijar multas, topes e impuestos. Y para 2027 quedó en 55.673 pesos.",
+   "inicio": 4.896,
+   "fin": 13.433,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 4.896,
+     "fin": 4.986
+    },
+    {
+     "texto": "UVT",
+     "inicio": 4.998,
+     "fin": 5.411
+    },
+    {
+     "texto": "es",
+     "inicio": 5.422,
+     "fin": 5.552
+    },
+    {
+     "texto": "la",
+     "inicio": 5.564,
+     "fin": 5.623
+    },
+    {
+     "texto": "unidad",
+     "inicio": 5.635,
+     "fin": 6.012
+    },
+    {
+     "texto": "que",
+     "inicio": 6.024,
+     "fin": 6.154
+    },
+    {
+     "texto": "usa",
+     "inicio": 6.165,
+     "fin": 6.413
+    },
+    {
+     "texto": "la",
+     "inicio": 6.425,
+     "fin": 6.507
+    },
+    {
+     "texto": "DIAN",
+     "inicio": 6.519,
+     "fin": 6.79
+    },
+    {
+     "texto": "para",
+     "inicio": 6.802,
+     "fin": 7.003
+    },
+    {
+     "texto": "fijar",
+     "inicio": 7.014,
+     "fin": 7.333
+    },
+    {
+     "texto": "multas",
+     "inicio": 7.345,
+     "fin": 7.875
+    },
+    {
+     "texto": "topes",
+     "inicio": 8.018,
+     "fin": 8.279
+    },
+    {
+     "texto": "e",
+     "inicio": 8.291,
+     "fin": 8.326
+    },
+    {
+     "texto": "impuestos",
+     "inicio": 8.338,
+     "fin": 8.991
+    },
+    {
+     "texto": "Y",
+     "inicio": 9.18,
+     "fin": 9.22
+    },
+    {
+     "texto": "para",
+     "inicio": 9.232,
+     "fin": 9.444
+    },
+    {
+     "texto": "2027",
+     "inicio": 9.456,
+     "fin": 10.458
+    },
+    {
+     "texto": "quedó",
+     "inicio": 10.47,
+     "fin": 10.706
+    },
+    {
+     "texto": "en",
+     "inicio": 10.718,
+     "fin": 10.8
+    },
+    {
+     "texto": "55.673",
+     "inicio": 10.812,
+     "fin": 12.139
+    },
+    {
+     "texto": "pesos",
+     "inicio": 12.139,
+     "fin": 13.433
+    }
+   ]
+  },
+  {
+   "texto": "Lo confirmó la Resolución 45 del 23 de diciembre. Sube 6,30 % frente a los 52.374 pesos de 2026.",
+   "inicio": 13.641,
+   "fin": 22.966,
+   "palabras": [
+    {
+     "texto": "Lo",
+     "inicio": 13.641,
+     "fin": 13.72
+    },
+    {
+     "texto": "confirmó",
+     "inicio": 13.732,
+     "fin": 14.18
+    },
+    {
+     "texto": "la",
+     "inicio": 14.192,
+     "fin": 14.298
+    },
+    {
+     "texto": "Resolución",
+     "inicio": 14.31,
+     "fin": 14.911
+    },
+    {
+     "texto": "45",
+     "inicio": 14.923,
+     "fin": 15.654
+    },
+    {
+     "texto": "del",
+     "inicio": 15.666,
+     "fin": 16.002
+    },
+    {
+     "texto": "23",
+     "inicio": 16.002,
+     "fin": 16.338
+    },
+    {
+     "texto": "de",
+     "inicio": 16.35,
+     "fin": 16.409
+    },
+    {
+     "texto": "diciembre",
+     "inicio": 16.421,
+     "fin": 16.987
+    },
+    {
+     "texto": "Sube",
+     "inicio": 17.181,
+     "fin": 17.438
+    },
+    {
+     "texto": "6,30",
+     "inicio": 17.45,
+     "fin": 18.193
+    },
+    {
+     "texto": "%",
+     "inicio": 18.193,
+     "fin": 18.936
+    },
+    {
+     "texto": "frente",
+     "inicio": 18.948,
+     "fin": 19.219
+    },
+    {
+     "texto": "a",
+     "inicio": 19.231,
+     "fin": 19.254
+    },
+    {
+     "texto": "los",
+     "inicio": 19.266,
+     "fin": 19.372
+    },
+    {
+     "texto": "52.374",
+     "inicio": 19.384,
+     "fin": 20.557
+    },
+    {
+     "texto": "pesos",
+     "inicio": 20.557,
+     "fin": 21.731
+    },
+    {
+     "texto": "de",
+     "inicio": 21.743,
+     "fin": 21.825
+    },
+    {
+     "texto": "2026",
+     "inicio": 21.837,
+     "fin": 22.934
+    }
+   ]
+  },
+  {
+   "texto": "¿Qué cambia? La multa mínima de la DIAN pasa a 556.730 pesos.",
+   "inicio": 23.173,
+   "fin": 28.46,
+   "palabras": [
+    {
+     "texto": "Qué",
+     "inicio": 23.173,
+     "fin": 23.224
+    },
+    {
+     "texto": "cambia",
+     "inicio": 23.235,
+     "fin": 23.679
+    },
+    {
+     "texto": "La",
+     "inicio": 23.868,
+     "fin": 23.943
+    },
+    {
+     "texto": "multa",
+     "inicio": 23.955,
+     "fin": 24.249
+    },
+    {
+     "texto": "mínima",
+     "inicio": 24.261,
+     "fin": 24.615
+    },
+    {
+     "texto": "de",
+     "inicio": 24.627,
+     "fin": 24.733
+    },
+    {
+     "texto": "la",
+     "inicio": 24.745,
+     "fin": 24.815
+    },
+    {
+     "texto": "DIAN",
+     "inicio": 24.827,
+     "fin": 25.11
+    },
+    {
+     "texto": "pasa",
+     "inicio": 25.122,
+     "fin": 25.405
+    },
+    {
+     "texto": "a",
+     "inicio": 25.417,
+     "fin": 25.464
+    },
+    {
+     "texto": "556.730",
+     "inicio": 25.476,
+     "fin": 26.979
+    },
+    {
+     "texto": "pesos",
+     "inicio": 26.979,
+     "fin": 28.46
+    }
+   ]
+  },
+  {
+   "texto": "Tu cuenta exenta del 4 por mil queda libre hasta 19.485.550 pesos al mes.",
+   "inicio": 28.667,
+   "fin": 35.504,
+   "palabras": [
+    {
+     "texto": "Tu",
+     "inicio": 28.667,
+     "fin": 28.718
+    },
+    {
+     "texto": "cuenta",
+     "inicio": 28.729,
+     "fin": 29.012
+    },
+    {
+     "texto": "exenta",
+     "inicio": 29.024,
+     "fin": 29.413
+    },
+    {
+     "texto": "del",
+     "inicio": 29.425,
+     "fin": 29.667
+    },
+    {
+     "texto": "4",
+     "inicio": 29.667,
+     "fin": 29.909
+    },
+    {
+     "texto": "por",
+     "inicio": 29.92,
+     "fin": 30.085
+    },
+    {
+     "texto": "mil",
+     "inicio": 30.097,
+     "fin": 30.286
+    },
+    {
+     "texto": "queda",
+     "inicio": 30.298,
+     "fin": 30.534
+    },
+    {
+     "texto": "libre",
+     "inicio": 30.545,
+     "fin": 30.864
+    },
+    {
+     "texto": "hasta",
+     "inicio": 30.876,
+     "fin": 31.064
+    },
+    {
+     "texto": "19",
+     "inicio": 31.076,
+     "fin": 31.595
+    },
+    {
+     "texto": ".",
+     "inicio": 31.607,
+     "fin": 31.937
+    },
+    {
+     "texto": "485",
+     "inicio": 31.949,
+     "fin": 33.305
+    },
+    {
+     "texto": ".",
+     "inicio": 33.317,
+     "fin": 33.635
+    },
+    {
+     "texto": "550",
+     "inicio": 33.647,
+     "fin": 34.602
+    },
+    {
+     "texto": "pesos",
+     "inicio": 34.614,
+     "fin": 35.003
+    },
+    {
+     "texto": "al",
+     "inicio": 35.015,
+     "fin": 35.121
+    },
+    {
+     "texto": "mes",
+     "inicio": 35.133,
+     "fin": 35.504
+    }
+   ]
+  },
+  {
+   "texto": "Y ojo con la renta: con la nueva ley, uno de los topes para declarar baja a 1.040 UVT. Con la UVT de 2027, son unos 57,9 millones de pesos de ingresos en el año.",
+   "inicio": 35.712,
+   "fin": 48.007,
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 35.712,
+     "fin": 35.825
+    },
+    {
+     "texto": "ojo",
+     "inicio": 35.837,
+     "fin": 36.085
+    },
+    {
+     "texto": "con",
+     "inicio": 36.097,
+     "fin": 36.238
+    },
+    {
+     "texto": "la",
+     "inicio": 36.25,
+     "fin": 36.332
+    },
+    {
+     "texto": "renta",
+     "inicio": 36.344,
+     "fin": 36.757
+    },
+    {
+     "texto": "con",
+     "inicio": 36.947,
+     "fin": 37.03
+    },
+    {
+     "texto": "la",
+     "inicio": 37.042,
+     "fin": 37.124
+    },
+    {
+     "texto": "nueva",
+     "inicio": 37.136,
+     "fin": 37.384
+    },
+    {
+     "texto": "ley",
+     "inicio": 37.396,
+     "fin": 37.643
+    },
+    {
+     "texto": "uno",
+     "inicio": 37.867,
+     "fin": 38.017
+    },
+    {
+     "texto": "de",
+     "inicio": 38.029,
+     "fin": 38.123
+    },
+    {
+     "texto": "los",
+     "inicio": 38.135,
+     "fin": 38.3
+    },
+    {
+     "texto": "topes",
+     "inicio": 38.312,
+     "fin": 38.654
+    },
+    {
+     "texto": "para",
+     "inicio": 38.666,
+     "fin": 38.843
+    },
+    {
+     "texto": "declarar",
+     "inicio": 38.854,
+     "fin": 39.314
+    },
+    {
+     "texto": "baja",
+     "inicio": 39.326,
+     "fin": 39.621
+    },
+    {
+     "texto": "a",
+     "inicio": 39.633,
+     "fin": 39.727
+    },
+    {
+     "texto": "1.040",
+     "inicio": 39.739,
+     "fin": 41.225
+    },
+    {
+     "texto": "UVT",
+     "inicio": 41.236,
+     "fin": 41.857
+    },
+    {
+     "texto": "Con",
+     "inicio": 42.046,
+     "fin": 42.143
+    },
+    {
+     "texto": "la",
+     "inicio": 42.154,
+     "fin": 42.249
+    },
+    {
+     "texto": "UVT",
+     "inicio": 42.261,
+     "fin": 42.756
+    },
+    {
+     "texto": "de",
+     "inicio": 42.768,
+     "fin": 42.874
+    },
+    {
+     "texto": "2027",
+     "inicio": 42.886,
+     "fin": 43.947
+    },
+    {
+     "texto": "son",
+     "inicio": 44.151,
+     "fin": 44.322
+    },
+    {
+     "texto": "unos",
+     "inicio": 44.333,
+     "fin": 44.522
+    },
+    {
+     "texto": "57,9",
+     "inicio": 44.534,
+     "fin": 45.466
+    },
+    {
+     "texto": "millones",
+     "inicio": 45.466,
+     "fin": 46.397
+    },
+    {
+     "texto": "de",
+     "inicio": 46.409,
+     "fin": 46.491
+    },
+    {
+     "texto": "pesos",
+     "inicio": 46.503,
+     "fin": 46.857
+    },
+    {
+     "texto": "de",
+     "inicio": 46.869,
+     "fin": 46.94
+    },
+    {
+     "texto": "ingresos",
+     "inicio": 46.951,
+     "fin": 47.447
+    },
+    {
+     "texto": "en",
+     "inicio": 47.458,
+     "fin": 47.553
+    },
+    {
+     "texto": "el",
+     "inicio": 47.565,
+     "fin": 47.683
+    },
+    {
+     "texto": "año",
+     "inicio": 47.694,
+     "fin": 48.001
+    }
+   ]
+  },
+  {
+   "texto": "Eso aplica a lo que ganes en 2027, que declaras en 2028.",
+   "inicio": 48.215,
+   "fin": 52.411,
+   "palabras": [
+    {
+     "texto": "Eso",
+     "inicio": 48.215,
+     "fin": 48.355
+    },
+    {
+     "texto": "aplica",
+     "inicio": 48.366,
+     "fin": 48.756
+    },
+    {
+     "texto": "a",
+     "inicio": 48.767,
+     "fin": 48.803
+    },
+    {
+     "texto": "lo",
+     "inicio": 48.815,
+     "fin": 48.921
+    },
+    {
+     "texto": "que",
+     "inicio": 48.932,
+     "fin": 49.05
+    },
+    {
+     "texto": "ganes",
+     "inicio": 49.062,
+     "fin": 49.416
+    },
+    {
+     "texto": "en",
+     "inicio": 49.428,
+     "fin": 49.546
+    },
+    {
+     "texto": "2027",
+     "inicio": 49.557,
+     "fin": 50.595
+    },
+    {
+     "texto": "que",
+     "inicio": 50.77,
+     "fin": 50.804
+    },
+    {
+     "texto": "declaras",
+     "inicio": 50.816,
+     "fin": 51.323
+    },
+    {
+     "texto": "en",
+     "inicio": 51.335,
+     "fin": 51.465
+    },
+    {
+     "texto": "2028",
+     "inicio": 51.476,
+     "fin": 52.411
+    }
+   ]
+  },
+  {
+   "texto": "¿Tú declaras renta?",
+   "inicio": 52.619,
+   "fin": 53.545,
+   "palabras": [
+    {
+     "texto": "Tú",
+     "inicio": 52.619,
+     "fin": 52.646
+    },
+    {
+     "texto": "declaras",
+     "inicio": 52.657,
+     "fin": 53.129
+    },
+    {
+     "texto": "renta",
+     "inicio": 53.141,
+     "fin": 53.542
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 53.753,
+   "fin": 58.4,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 53.753,
+     "fin": 53.96
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 53.972,
+     "fin": 54.432
+    },
+    {
+     "texto": "Natural",
+     "inicio": 54.444,
+     "fin": 54.939
+    },
+    {
+     "texto": "Y",
+     "inicio": 55.145,
+     "fin": 55.202
+    },
+    {
+     "texto": "tú",
+     "inicio": 55.214,
+     "fin": 55.462
+    },
+    {
+     "texto": "qué",
+     "inicio": 55.733,
+     "fin": 55.851
+    },
+    {
+     "texto": "tan",
+     "inicio": 55.863,
+     "fin": 56.016
+    },
+    {
+     "texto": "curioso",
+     "inicio": 56.028,
+     "fin": 56.511
+    },
+    {
+     "texto": "eres",
+     "inicio": 56.523,
+     "fin": 56.924
+    },
+    {
+     "texto": "Te",
+     "inicio": 57.113,
+     "fin": 57.134
+    },
+    {
+     "texto": "leo",
+     "inicio": 57.146,
+     "fin": 57.382
+    },
+    {
+     "texto": "en",
+     "inicio": 57.394,
+     "fin": 57.453
+    },
+    {
+     "texto": "los",
+     "inicio": 57.464,
+     "fin": 57.582
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 57.594,
+     "fin": 58.372
+    }
+   ]
+  }
+ ],
+ "duracion": 59.6
+}

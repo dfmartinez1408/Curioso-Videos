@@ -104,7 +104,7 @@ pausas = [0.0 if k == 0 else (P_LINEA if plan[k][0] != plan[k - 1][0] else plan[
 habla = sum(len(c[0]) for c in clips) / SR
 total = habla + sum(pausas) + a.cola
 if total > a.max:
-    f = max(0.55, (a.max - habla - a.cola) / sum(pausas))
+    f = max(0.2, (a.max - habla - a.cola) / sum(pausas))  # pausas hasta un 20 % de lo normal; la velocidad no se toca
     pausas = [p * f for p in pausas]
 
 pistas, t, res = [], 0.0, [{"texto": l, "inicio": None, "fin": None, "palabras": []} for l in lineas]
