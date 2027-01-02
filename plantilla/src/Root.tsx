@@ -5,6 +5,7 @@ import { VideoV2 } from "./v2/VideoV2";
 import { LeyYaEsLeyV2, meta as metaLeyYaEsLeyV2 } from "./videos/v2/LeyYaEsLeyV2";
 import { ColombiaOnuV2, meta as metaColombiaOnuV2 } from "./videos/v2/ColombiaOnuV2";
 import { Uvt2027V2, meta as metaUvt2027V2 } from "./videos/v2/Uvt2027V2";
+import { SoatOficialV2, meta as metaSoatOficialV2 } from "./videos/v2/SoatOficialV2";
 import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
 import { Leticia, meta as metaLeticia } from "./videos/Leticia";
@@ -67,6 +68,7 @@ const videosV2 = [
   { id: "LeyYaEsLeyV2", carpeta: "leyrescateyaesley_v2", Escenas: LeyYaEsLeyV2, meta: metaLeyYaEsLeyV2 },
   { id: "ColombiaOnuV2", carpeta: "colombiaonu", Escenas: ColombiaOnuV2, meta: metaColombiaOnuV2 },
   { id: "Uvt2027V2", carpeta: "uvt2027", Escenas: Uvt2027V2, meta: metaUvt2027V2 },
+  { id: "SoatOficialV2", carpeta: "soatoficial", Escenas: SoatOficialV2, meta: metaSoatOficialV2 },
 ];
 
 export const RemotionRoot: React.FC = () => (

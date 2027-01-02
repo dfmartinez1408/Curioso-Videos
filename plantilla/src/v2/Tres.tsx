@@ -226,3 +226,47 @@ export const Mesa3D: React.FC<{ puestos?: number; color: (i: number) => string |
     })}
   </group>
 );
+
+const Rueda: React.FC<{ position: [number, number, number]; r?: number; ancho?: number; giro?: number }> = ({ position, r = 0.32, ancho = 0.14, giro = 0 }) => (
+  <group position={position} rotation={[Math.PI / 2, 0, 0]}>
+    <mesh castShadow rotation={[0, giro, 0]}><torusGeometry args={[r * 0.78, r * 0.24, 16, 40]} /><meshStandardMaterial color="#1c1f26" roughness={0.9} /></mesh>
+    <mesh rotation={[0, giro, 0]}><cylinderGeometry args={[r * 0.55, r * 0.55, ancho, 24]} /><meshStandardMaterial color="#c9ced8" metalness={0.9} roughness={0.25} /></mesh>
+  </group>
+);
+
+/** Moto genérica (sin marca) construida con primitivas. `giro`: rotación de las ruedas. */
+export const Moto3D: React.FC<{ position?: [number, number, number]; rotation?: [number, number, number]; escala?: number; color?: string; giro?: number }> = ({
+  position = [0, 0, 0], rotation = [0, 0, 0], escala = 1, color = "#e0453a", giro = 0,
+}) => (
+  <group position={position} rotation={rotation} scale={escala}>
+    <Rueda position={[-0.75, 0, 0]} giro={giro} />
+    <Rueda position={[0.75, 0, 0]} giro={giro} />
+    {/* chasis y tanque */}
+    <mesh castShadow position={[0, 0.38, 0]} rotation={[0, 0, 0.08]}><boxGeometry args={[1.0, 0.14, 0.16]} /><meshStandardMaterial color="#2b2f38" metalness={0.6} roughness={0.35} /></mesh>
+    <mesh castShadow position={[0.15, 0.58, 0]} scale={[1, 0.62, 0.7]}><sphereGeometry args={[0.34, 32, 20]} /><meshStandardMaterial color={color} metalness={0.3} roughness={0.25} /></mesh>
+    <mesh castShadow position={[-0.35, 0.56, 0]}><boxGeometry args={[0.55, 0.09, 0.28]} /><meshStandardMaterial color="#15171c" roughness={0.8} /></mesh>
+    <mesh castShadow position={[-0.55, 0.46, 0]} rotation={[0, 0, -0.35]}><boxGeometry args={[0.42, 0.1, 0.24]} /><meshStandardMaterial color={color} metalness={0.3} roughness={0.3} /></mesh>
+    {/* motor */}
+    <mesh castShadow position={[0.05, 0.22, 0]}><boxGeometry args={[0.36, 0.26, 0.26]} /><meshStandardMaterial color="#8d939e" metalness={0.8} roughness={0.35} /></mesh>
+    {/* horquilla, manubrio y farol */}
+    <mesh castShadow position={[0.62, 0.42, 0]} rotation={[0, 0, -0.42]}><cylinderGeometry args={[0.035, 0.035, 0.85, 12]} /><meshStandardMaterial color="#c9ced8" metalness={0.9} roughness={0.2} /></mesh>
+    <mesh castShadow position={[0.48, 0.86, 0]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.03, 0.03, 0.62, 12]} /><meshStandardMaterial color="#2b2f38" metalness={0.6} roughness={0.3} /></mesh>
+    <mesh position={[0.62, 0.72, 0]} rotation={[0, 0, -Math.PI / 2]}><cylinderGeometry args={[0.1, 0.12, 0.08, 20]} /><meshStandardMaterial color="#fff6d6" emissive="#ffe8a0" emissiveIntensity={1.2} /></mesh>
+    {/* escape */}
+    <mesh castShadow position={[-0.35, 0.16, 0.16]} rotation={[0, 0, Math.PI / 2 + 0.12]}><cylinderGeometry args={[0.05, 0.06, 0.7, 14]} /><meshStandardMaterial color="#b8bec9" metalness={1} roughness={0.2} /></mesh>
+  </group>
+);
+
+/** Carro familiar genérico (sin marca). */
+export const Carro3D: React.FC<{ position?: [number, number, number]; rotation?: [number, number, number]; escala?: number; color?: string; giro?: number }> = ({
+  position = [0, 0, 0], rotation = [0, 0, 0], escala = 1, color = "#2f7de1", giro = 0,
+}) => (
+  <group position={position} rotation={rotation} scale={escala}>
+    {[[-0.78, 0.42], [0.78, 0.42], [-0.78, -0.42], [0.78, -0.42]].map(([x, z], i) => <Rueda key={i} position={[x, 0, z]} r={0.3} giro={giro} />)}
+    <mesh castShadow receiveShadow position={[0, 0.32, 0]}><boxGeometry args={[2.3, 0.42, 0.95]} /><meshStandardMaterial color={color} metalness={0.45} roughness={0.28} /></mesh>
+    <mesh castShadow position={[-0.1, 0.72, 0]}><boxGeometry args={[1.25, 0.42, 0.85]} /><meshStandardMaterial color={color} metalness={0.45} roughness={0.28} /></mesh>
+    <mesh position={[-0.1, 0.74, 0]}><boxGeometry args={[1.27, 0.3, 0.87]} /><meshStandardMaterial color="#1b2a3f" metalness={0.9} roughness={0.08} /></mesh>
+    {[0.43, -0.43].map((z) => <mesh key={z} position={[1.16, 0.36, z * 0.75]}><boxGeometry args={[0.02, 0.1, 0.2]} /><meshStandardMaterial color="#fff6d6" emissive="#ffe8a0" emissiveIntensity={1.2} /></mesh>)}
+    {[0.43, -0.43].map((z) => <mesh key={`t${z}`} position={[-1.16, 0.38, z * 0.75]}><boxGeometry args={[0.02, 0.1, 0.2]} /><meshStandardMaterial color="#c0262d" emissive="#c0262d" emissiveIntensity={0.8} /></mesh>)}
+  </group>
+);
