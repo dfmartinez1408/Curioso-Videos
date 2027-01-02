@@ -1,0 +1,691 @@
+{
+ "lineas": [
+  {
+   "texto": "La gasolina subió 1.770 pesos por galón. Y la mayor parte son impuestos.",
+   "inicio": 0.0,
+   "fin": 5.608,
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 0.0,
+     "fin": 0.08
+    },
+    {
+     "texto": "gasolina",
+     "inicio": 0.092,
+     "fin": 0.587
+    },
+    {
+     "texto": "subió",
+     "inicio": 0.599,
+     "fin": 0.929
+    },
+    {
+     "texto": "1.770",
+     "inicio": 0.941,
+     "fin": 1.902
+    },
+    {
+     "texto": "pesos",
+     "inicio": 1.902,
+     "fin": 2.863
+    },
+    {
+     "texto": "por",
+     "inicio": 2.875,
+     "fin": 3.028
+    },
+    {
+     "texto": "galón",
+     "inicio": 3.04,
+     "fin": 3.429
+    },
+    {
+     "texto": "Y",
+     "inicio": 3.941,
+     "fin": 3.979
+    },
+    {
+     "texto": "la",
+     "inicio": 3.991,
+     "fin": 4.097
+    },
+    {
+     "texto": "mayor",
+     "inicio": 4.109,
+     "fin": 4.439
+    },
+    {
+     "texto": "parte",
+     "inicio": 4.451,
+     "fin": 4.769
+    },
+    {
+     "texto": "son",
+     "inicio": 4.781,
+     "fin": 4.97
+    },
+    {
+     "texto": "impuestos",
+     "inicio": 4.982,
+     "fin": 5.608
+    }
+   ]
+  },
+  {
+   "texto": "Desde el primero de enero, el galón de gasolina corriente sube 10,8 %. El ACPM sube 329 pesos, un 2,8 %.",
+   "inicio": 6.158,
+   "fin": 16.466,
+   "palabras": [
+    {
+     "texto": "Desde",
+     "inicio": 6.158,
+     "fin": 6.438
+    },
+    {
+     "texto": "el",
+     "inicio": 6.449,
+     "fin": 6.532
+    },
+    {
+     "texto": "primero",
+     "inicio": 6.544,
+     "fin": 6.909
+    },
+    {
+     "texto": "de",
+     "inicio": 6.921,
+     "fin": 7.039
+    },
+    {
+     "texto": "enero",
+     "inicio": 7.051,
+     "fin": 7.44
+    },
+    {
+     "texto": "el",
+     "inicio": 7.894,
+     "fin": 7.987
+    },
+    {
+     "texto": "galón",
+     "inicio": 7.998,
+     "fin": 8.27
+    },
+    {
+     "texto": "de",
+     "inicio": 8.281,
+     "fin": 8.352
+    },
+    {
+     "texto": "gasolina",
+     "inicio": 8.364,
+     "fin": 8.859
+    },
+    {
+     "texto": "corriente",
+     "inicio": 8.871,
+     "fin": 9.343
+    },
+    {
+     "texto": "sube",
+     "inicio": 9.355,
+     "fin": 9.626
+    },
+    {
+     "texto": "10,8",
+     "inicio": 9.638,
+     "fin": 10.404
+    },
+    {
+     "texto": "%",
+     "inicio": 10.404,
+     "fin": 11.171
+    },
+    {
+     "texto": "El",
+     "inicio": 11.681,
+     "fin": 11.792
+    },
+    {
+     "texto": "ACPM",
+     "inicio": 11.804,
+     "fin": 12.453
+    },
+    {
+     "texto": "sube",
+     "inicio": 12.464,
+     "fin": 12.771
+    },
+    {
+     "texto": "329",
+     "inicio": 12.783,
+     "fin": 13.608
+    },
+    {
+     "texto": "pesos",
+     "inicio": 13.608,
+     "fin": 14.415
+    },
+    {
+     "texto": "un",
+     "inicio": 14.865,
+     "fin": 14.959
+    },
+    {
+     "texto": "2,8",
+     "inicio": 14.971,
+     "fin": 15.714
+    },
+    {
+     "texto": "%",
+     "inicio": 15.714,
+     "fin": 16.456
+    }
+   ]
+  },
+  {
+   "texto": "En Bogotá, la gasolina pasó de 16.331 a 18.101 pesos por galón. Y el promedio de las 13 ciudades principales quedó en 17.426.",
+   "inicio": 17.016,
+   "fin": 28.481,
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 17.016,
+     "fin": 17.104
+    },
+    {
+     "texto": "Bogotá",
+     "inicio": 17.115,
+     "fin": 17.564
+    },
+    {
+     "texto": "la",
+     "inicio": 17.87,
+     "fin": 17.941
+    },
+    {
+     "texto": "gasolina",
+     "inicio": 17.953,
+     "fin": 18.46
+    },
+    {
+     "texto": "pasó",
+     "inicio": 18.472,
+     "fin": 18.766
+    },
+    {
+     "texto": "de",
+     "inicio": 18.778,
+     "fin": 18.861
+    },
+    {
+     "texto": "16.331",
+     "inicio": 18.872,
+     "fin": 20.012
+    },
+    {
+     "texto": "a",
+     "inicio": 20.012,
+     "fin": 21.152
+    },
+    {
+     "texto": "18.101",
+     "inicio": 21.152,
+     "fin": 22.292
+    },
+    {
+     "texto": "pesos",
+     "inicio": 22.304,
+     "fin": 22.693
+    },
+    {
+     "texto": "por",
+     "inicio": 22.705,
+     "fin": 22.858
+    },
+    {
+     "texto": "galón",
+     "inicio": 22.87,
+     "fin": 23.283
+    },
+    {
+     "texto": "Y",
+     "inicio": 23.802,
+     "fin": 23.893
+    },
+    {
+     "texto": "el",
+     "inicio": 23.904,
+     "fin": 24.011
+    },
+    {
+     "texto": "promedio",
+     "inicio": 24.022,
+     "fin": 24.423
+    },
+    {
+     "texto": "de",
+     "inicio": 24.435,
+     "fin": 24.541
+    },
+    {
+     "texto": "las",
+     "inicio": 24.553,
+     "fin": 24.864
+    },
+    {
+     "texto": "13",
+     "inicio": 24.864,
+     "fin": 25.174
+    },
+    {
+     "texto": "ciudades",
+     "inicio": 25.174,
+     "fin": 25.485
+    },
+    {
+     "texto": "principales",
+     "inicio": 25.496,
+     "fin": 26.133
+    },
+    {
+     "texto": "quedó",
+     "inicio": 26.145,
+     "fin": 26.404
+    },
+    {
+     "texto": "en",
+     "inicio": 26.416,
+     "fin": 26.499
+    },
+    {
+     "texto": "17.426",
+     "inicio": 26.511,
+     "fin": 28.409
+    }
+   ]
+  },
+  {
+   "texto": "¿Por qué tanto? De los 1.770 pesos, 1.639 son impuestos de la Ley de Rescate. El IVA sobre el ingreso al productor pasó del 5 al 19 %.",
+   "inicio": 29.031,
+   "fin": 40.233,
+   "palabras": [
+    {
+     "texto": "Por",
+     "inicio": 29.031,
+     "fin": 29.104
+    },
+    {
+     "texto": "qué",
+     "inicio": 29.116,
+     "fin": 29.234
+    },
+    {
+     "texto": "tanto",
+     "inicio": 29.246,
+     "fin": 29.635
+    },
+    {
+     "texto": "De",
+     "inicio": 30.135,
+     "fin": 30.223
+    },
+    {
+     "texto": "los",
+     "inicio": 30.235,
+     "fin": 30.4
+    },
+    {
+     "texto": "1.770",
+     "inicio": 30.412,
+     "fin": 31.414
+    },
+    {
+     "texto": "pesos",
+     "inicio": 31.414,
+     "fin": 32.416
+    },
+    {
+     "texto": "1.639",
+     "inicio": 32.905,
+     "fin": 34.214
+    },
+    {
+     "texto": "son",
+     "inicio": 34.226,
+     "fin": 34.415
+    },
+    {
+     "texto": "impuestos",
+     "inicio": 34.427,
+     "fin": 34.934
+    },
+    {
+     "texto": "de",
+     "inicio": 34.946,
+     "fin": 35.028
+    },
+    {
+     "texto": "la",
+     "inicio": 35.04,
+     "fin": 35.134
+    },
+    {
+     "texto": "Ley",
+     "inicio": 35.146,
+     "fin": 35.347
+    },
+    {
+     "texto": "de",
+     "inicio": 35.358,
+     "fin": 35.464
+    },
+    {
+     "texto": "Rescate",
+     "inicio": 35.476,
+     "fin": 36.007
+    },
+    {
+     "texto": "El",
+     "inicio": 36.511,
+     "fin": 36.622
+    },
+    {
+     "texto": "IVA",
+     "inicio": 36.633,
+     "fin": 36.799
+    },
+    {
+     "texto": "sobre",
+     "inicio": 36.81,
+     "fin": 37.082
+    },
+    {
+     "texto": "el",
+     "inicio": 37.093,
+     "fin": 37.188
+    },
+    {
+     "texto": "ingreso",
+     "inicio": 37.2,
+     "fin": 37.589
+    },
+    {
+     "texto": "al",
+     "inicio": 37.6,
+     "fin": 37.671
+    },
+    {
+     "texto": "productor",
+     "inicio": 37.683,
+     "fin": 38.167
+    },
+    {
+     "texto": "pasó",
+     "inicio": 38.178,
+     "fin": 38.45
+    },
+    {
+     "texto": "del",
+     "inicio": 38.461,
+     "fin": 38.747
+    },
+    {
+     "texto": "5",
+     "inicio": 38.747,
+     "fin": 39.033
+    },
+    {
+     "texto": "al",
+     "inicio": 39.033,
+     "fin": 39.319
+    },
+    {
+     "texto": "19",
+     "inicio": 39.319,
+     "fin": 39.605
+    },
+    {
+     "texto": "%",
+     "inicio": 39.617,
+     "fin": 40.23
+    }
+   ]
+  },
+  {
+   "texto": "El resto es la actualización anual de costos como el transporte.",
+   "inicio": 40.783,
+   "fin": 43.821,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 40.783,
+     "fin": 40.885
+    },
+    {
+     "texto": "resto",
+     "inicio": 40.896,
+     "fin": 41.215
+    },
+    {
+     "texto": "es",
+     "inicio": 41.227,
+     "fin": 41.368
+    },
+    {
+     "texto": "la",
+     "inicio": 41.38,
+     "fin": 41.427
+    },
+    {
+     "texto": "actualización",
+     "inicio": 41.439,
+     "fin": 42.099
+    },
+    {
+     "texto": "anual",
+     "inicio": 42.111,
+     "fin": 42.382
+    },
+    {
+     "texto": "de",
+     "inicio": 42.394,
+     "fin": 42.477
+    },
+    {
+     "texto": "costos",
+     "inicio": 42.488,
+     "fin": 42.889
+    },
+    {
+     "texto": "como",
+     "inicio": 42.901,
+     "fin": 43.102
+    },
+    {
+     "texto": "el",
+     "inicio": 43.113,
+     "fin": 43.196
+    },
+    {
+     "texto": "transporte",
+     "inicio": 43.208,
+     "fin": 43.809
+    }
+   ]
+  },
+  {
+   "texto": "Haz la cuenta: si tanqueas 10 galones, pagas 17.700 pesos más cada vez.",
+   "inicio": 44.371,
+   "fin": 50.626,
+   "palabras": [
+    {
+     "texto": "Haz",
+     "inicio": 44.371,
+     "fin": 44.501
+    },
+    {
+     "texto": "la",
+     "inicio": 44.512,
+     "fin": 44.583
+    },
+    {
+     "texto": "cuenta",
+     "inicio": 44.595,
+     "fin": 45.014
+    },
+    {
+     "texto": "si",
+     "inicio": 45.514,
+     "fin": 45.658
+    },
+    {
+     "texto": "tanqueas",
+     "inicio": 45.67,
+     "fin": 46.153
+    },
+    {
+     "texto": "10",
+     "inicio": 46.165,
+     "fin": 46.56
+    },
+    {
+     "texto": "galones",
+     "inicio": 46.56,
+     "fin": 46.95
+    },
+    {
+     "texto": "pagas",
+     "inicio": 47.4,
+     "fin": 47.62
+    },
+    {
+     "texto": "17.700",
+     "inicio": 47.632,
+     "fin": 48.699
+    },
+    {
+     "texto": "pesos",
+     "inicio": 48.699,
+     "fin": 49.766
+    },
+    {
+     "texto": "más",
+     "inicio": 49.778,
+     "fin": 49.99
+    },
+    {
+     "texto": "cada",
+     "inicio": 50.002,
+     "fin": 50.238
+    },
+    {
+     "texto": "vez",
+     "inicio": 50.25,
+     "fin": 50.626
+    }
+   ]
+  },
+  {
+   "texto": "¿Cada cuánto tanqueas?",
+   "inicio": 51.176,
+   "fin": 52.348,
+   "palabras": [
+    {
+     "texto": "Cada",
+     "inicio": 51.176,
+     "fin": 51.354
+    },
+    {
+     "texto": "cuánto",
+     "inicio": 51.366,
+     "fin": 51.685
+    },
+    {
+     "texto": "tanqueas",
+     "inicio": 51.696,
+     "fin": 52.348
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 52.898,
+   "fin": 58.165,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 52.898,
+     "fin": 53.105
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 53.117,
+     "fin": 53.577
+    },
+    {
+     "texto": "Natural",
+     "inicio": 53.589,
+     "fin": 54.084
+    },
+    {
+     "texto": "Y",
+     "inicio": 54.601,
+     "fin": 54.661
+    },
+    {
+     "texto": "tú",
+     "inicio": 54.673,
+     "fin": 54.92
+    },
+    {
+     "texto": "qué",
+     "inicio": 55.192,
+     "fin": 55.309
+    },
+    {
+     "texto": "tan",
+     "inicio": 55.321,
+     "fin": 55.475
+    },
+    {
+     "texto": "curioso",
+     "inicio": 55.486,
+     "fin": 55.97
+    },
+    {
+     "texto": "eres",
+     "inicio": 55.982,
+     "fin": 56.375
+    },
+    {
+     "texto": "Te",
+     "inicio": 56.875,
+     "fin": 56.895
+    },
+    {
+     "texto": "leo",
+     "inicio": 56.907,
+     "fin": 57.142
+    },
+    {
+     "texto": "en",
+     "inicio": 57.154,
+     "fin": 57.213
+    },
+    {
+     "texto": "los",
+     "inicio": 57.225,
+     "fin": 57.343
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 57.355,
+     "fin": 58.133
+    }
+   ]
+  }
+ ],
+ "duracion": 59.365
+}

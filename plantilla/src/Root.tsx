@@ -7,6 +7,7 @@ import { ColombiaOnuV2, meta as metaColombiaOnuV2 } from "./videos/v2/ColombiaOn
 import { Uvt2027V2, meta as metaUvt2027V2 } from "./videos/v2/Uvt2027V2";
 import { VideoV3 } from "./v3/VideoV3";
 import { IranEeuuV3 } from "./videos/v3/IranEeuuV3";
+import { GasolinaV3 } from "./videos/v3/GasolinaV3";
 import { SoatOficialV2, meta as metaSoatOficialV2 } from "./videos/v2/SoatOficialV2";
 import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
@@ -73,9 +74,10 @@ const videosV2 = [
   { id: "SoatOficialV2", carpeta: "soatoficial", Escenas: SoatOficialV2, meta: metaSoatOficialV2 },
 ];
 
-// Estilo v3 "caricatura explicativa" (ilustración plana 2D). Ver ESTILO_CARICATURA.md.
+// Estilo v3 "caricatura explicativa" (ilustración plana 2D): ESTILO POR DEFECTO desde el 2-1-2027. Ver ESTILO_CARICATURA.md y V3.md.
 const videosV3 = [
   { id: "IranEeuuV3", carpeta: "iran", Escenas: IranEeuuV3 },
+  { id: "GasolinaV3", carpeta: "gasolina", Escenas: GasolinaV3 },
 ];
 
 export const RemotionRoot: React.FC = () => (

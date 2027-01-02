@@ -8,6 +8,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { useMemo } from "react";
 import { interpolate, random, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import geoMO from "../geo/medio_oriente.json";
+import geoNorte from "../geo/sudamerica_norte.json";
 
 export const redonda = "Fredoka";
 loadFont({ family: redonda, url: staticFile("fonts/fredoka-latin.woff2"), weight: "700" });
@@ -131,7 +132,9 @@ export type Expresion = "preocupado" | "susto" | "serio" | "duda" | "neutro";
 export const Personaje: React.FC<{
   x: number; y: number; s?: number; piel?: string; ropa?: string; gorro?: "gorra" | "pelo" | "traje" | "ninguno"; gorroColor?: string;
   expresion?: Expresion; brazo?: number; cabeza?: number; salto?: number; corbata?: string; semilla?: string; espejo?: boolean;
-}> = ({ x, y, s = 1, piel = K.piel1, ropa = K.azul, gorro = "gorra", gorroColor = K.rojo, expresion = "neutro", brazo = 0, cabeza = 0, salto = 0, corbata, semilla = "p", espejo = false }) => {
+  /** Bigote y camisa de cuadros (color de las líneas del cuadriculado). */ bigote?: boolean; cuadros?: string; sinGorra?: boolean;
+}> = ({ x, y, s = 1, piel = K.piel1, ropa = K.azul, gorro = "gorra", gorroColor = K.rojo, expresion = "neutro", brazo = 0, cabeza = 0, salto = 0, corbata, semilla = "p", espejo = false, bigote = false, cuadros, sinGorra = false }) => {
+  const idc = `cuadros-${semilla}`;
   const f = useCurrentFrame();
   const parpa = [0, 1, 2].some((k) => { const p = Math.floor(random(`${semilla}${k}`) * 60) + k * 95; return (f % 280) >= p && (f % 280) < p + 4; });
   const ojoY = parpa ? 0.12 : 1;
@@ -161,7 +164,16 @@ export const Personaje: React.FC<{
       <path d="M58 186 Q40 220 46 250" stroke={ropa} strokeWidth={14} strokeLinecap="round" fill="none" />
       <circle cx="46" cy="254" r="11" fill={piel} stroke={T} strokeWidth={G} />
       {/* torso */}
-      <path d="M52 180 Q52 160 100 160 Q148 160 148 180 L150 262 L50 262 Z" fill={ropa} stroke={T} strokeWidth={G} strokeLinejoin="round" />
+      {cuadros && (
+        <defs>
+          <pattern id={idc} width="26" height="26" patternUnits="userSpaceOnUse">
+            <rect width="26" height="26" fill={ropa} />
+            <rect x="0" y="9" width="26" height="8" fill={cuadros} opacity=".55" />
+            <rect x="9" y="0" width="8" height="26" fill={cuadros} opacity=".55" />
+          </pattern>
+        </defs>
+      )}
+      <path d="M52 180 Q52 160 100 160 Q148 160 148 180 L150 262 L50 262 Z" fill={cuadros ? `url(#${idc})` : ropa} stroke={T} strokeWidth={G} strokeLinejoin="round" />
       <path d="M52 230 L150 230 L150 262 L50 262 Z" fill="#000" opacity=".12" />
       {gorro === "traje" && (
         <>
@@ -194,7 +206,8 @@ export const Personaje: React.FC<{
         <circle cx="62" cy="114" r="8" fill="#ff8f8f" opacity=".45" />
         <circle cx="138" cy="114" r="8" fill="#ff8f8f" opacity=".45" />
         {boca}
-        {gorro === "gorra" && (
+        {bigote && <path d="M70 116 Q84 104 100 112 Q116 104 130 116 Q118 122 100 118 Q82 122 70 116 Z" fill="#4a2e1c" stroke={T} strokeWidth={4} strokeLinejoin="round" />}
+        {gorro === "gorra" && !sinGorra && (
           <>
             <path d="M40 74 Q42 22 100 24 Q158 22 160 74 Z" fill={gorroColor} stroke={T} strokeWidth={G} strokeLinejoin="round" />
             <path d="M140 66 Q186 62 196 76 Q176 82 140 78 Z" fill={gorroColor} stroke={T} strokeWidth={G} strokeLinejoin="round" />
@@ -492,7 +505,8 @@ export const Atril: React.FC<{ x: number; y: number; nombre: string; pais: Pais;
 // ---------------- Mapa plano ----------------
 
 type FCm = FeatureCollection<Geometry, { ADM0_A3: string; NAME_ES: string | null }>;
-const PAISES = (geoMO as unknown as { paises: FCm }).paises;
+/** Geografías disponibles para el mapa plano: "oriente" (Medio Oriente) y "colombia" (norte de Suramérica). */
+const GEOS = { oriente: (geoMO as unknown as { paises: FCm }).paises, colombia: (geoNorte as unknown as { paises: FCm }).paises };
 
 export type Vista = { centro: [number, number]; escala: number };
 
@@ -503,7 +517,8 @@ export const proyeccion = (v: Vista) => geoMercator().center(v.centro).scale(v.e
  * Mapa plano estilizado: agua azul, tierra en tonos planos, país protagonista resaltado.
  * `vista` puede interpolarse desde fuera para mover la cámara.
  */
-export const MapaPlano: React.FC<{ vista: Vista; resaltar?: { pais: string; color: string }[]; children?: (p: (lon: number, lat: number) => [number, number]) => React.ReactNode }> = ({ vista, resaltar = [], children }) => {
+export const MapaPlano: React.FC<{ vista: Vista; geo?: keyof typeof GEOS; resaltar?: { pais: string; color: string }[]; children?: (p: (lon: number, lat: number) => [number, number]) => React.ReactNode }> = ({ vista, geo = "oriente", resaltar = [], children }) => {
+  const PAISES = GEOS[geo];
   const proj = useMemo(() => proyeccion(vista), [vista]);
   const path = geoPath(proj);
   const tonos = ["#f2d8a7", "#e9c98f", "#f5e1b8", "#e3c089"];
@@ -625,3 +640,247 @@ export const Tierra: React.FC<{ s?: number }> = ({ s = 360 }) => {
     </svg>
   );
 };
+
+// ---------------- Plata y vehículos (genéricos, sin marcas) ----------------
+
+/** Formato exacto con punto de miles y coma decimal. */
+export const cifra3 = (v: number, dec = 0) => {
+  const [e, d] = v.toFixed(dec).split(".");
+  const ent = e.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return d ? `${ent},${d}` : ent;
+};
+
+/**
+ * Contador que gira y TERMINA en el valor exacto (y se queda quieto). Rebota al llegar.
+ * `desde` permite contar de un valor a otro.
+ */
+export const Contador3: React.FC<{ hasta: number; at: number; dur?: number; desde?: number; dec?: number; prefijo?: string; sufijo?: string; tam?: number; color?: string; borde?: boolean }> = ({
+  hasta, at, dur = 20, desde = 0, dec = 0, prefijo = "", sufijo = "", tam = 100, color = "#fff", borde = true,
+}) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = interpolate(f, [at, at + dur], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 });
+  const v = f >= at + dur ? hasta : desde + (hasta - desde) * k;
+  const r = spring({ frame: f - at - dur, fps, config: { damping: 8, stiffness: 200, mass: 0.5 } });
+  const esc = f < at + dur ? 1 : 1 + 0.16 * Math.sin(Math.PI * Math.min(1, r)) * (1 - Math.min(1, r) * 0.5);
+  return (
+    <span style={{ display: "inline-block", fontFamily: redonda, fontWeight: 700, fontSize: tam, lineHeight: 1, color, whiteSpace: "nowrap", scale: `${esc}`,
+      opacity: interpolate(f, [at - 3, at + 2], [0, 1], clamp),
+      WebkitTextStroke: borde ? `${Math.max(5, tam / 14)}px ${T}` : undefined, paintOrder: "stroke", textShadow: borde ? `0 ${tam / 16}px 0 ${T}` : undefined }}>
+      {prefijo}{cifra3(v, dec)}{sufijo}
+    </span>
+  );
+};
+
+/** Surtidor de caricatura con pantalla (children) y manguera. Sin marca. */
+export const Surtidor: React.FC<{ x: number; y: number; s?: number; color?: string; rotulo?: string; children?: React.ReactNode; anchoPantalla?: number }> = ({
+  x, y, s = 1, color = K.rojo, rotulo, children, anchoPantalla = 250,
+}) => (
+  <div style={{ position: "absolute", left: x - 160 * s, top: y - 520 * s, width: 320 * s, height: 520 * s }}>
+    <svg width={320 * s} height={520 * s} viewBox="0 0 320 520" style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+      <rect x="20" y="490" width="280" height="30" rx="8" fill="#9aa0ad" stroke={T} strokeWidth={G} />
+      <rect x="40" y="20" width="220" height="480" rx="30" fill={color} stroke={T} strokeWidth={G} />
+      <rect x="150" y="20" width="110" height="480" rx="0" fill="#000" opacity=".1" />
+      <rect x="40" y="20" width="220" height="70" rx="30" fill="#fff" stroke={T} strokeWidth={G} />
+      <rect x="60" y="120" width="180" height="150" rx="16" fill="#1d2a1f" stroke={T} strokeWidth={G} />
+      <rect x="80" y="310" width="140" height="120" rx="14" fill="#fff" opacity=".85" stroke={T} strokeWidth={4} />
+      <path d="M260 160 Q310 170 306 260 L306 380" stroke={T} strokeWidth="18" fill="none" strokeLinecap="round" />
+      <path d="M260 160 Q310 170 306 260 L306 380" stroke="#3a3f55" strokeWidth="10" fill="none" strokeLinecap="round" />
+      <path d="M290 380 L322 380 L322 430 Q306 440 290 430 Z" fill="#3a3f55" stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    </svg>
+    {rotulo && <div style={{ position: "absolute", top: 30 * s, height: 56 * s, left: 40 * s, width: 220 * s, display: "flex", alignItems: "center", justifyContent: "center",
+      fontFamily: redonda, fontWeight: 700, fontSize: 40 * s, color: T }}>{rotulo}</div>}
+    <div style={{ position: "absolute", top: 125 * s, left: 160 * s - (anchoPantalla * s) / 2, width: anchoPantalla * s, height: 140 * s, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>{children}</div>
+  </div>
+);
+
+/** Carrito redondeado de caricatura (vista lateral). `tanque` 0..10 rayitas encendidas (medidor opcional). */
+export const Carrito: React.FC<{ x: number; y: number; s?: number; color?: string; giro?: number }> = ({ x, y, s = 1, color = K.amarillo, giro = 0 }) => (
+  <svg width={420 * s} height={240 * s} viewBox="0 0 420 240" style={{ position: "absolute", left: x - 210 * s, top: y - 240 * s, overflow: "visible" }}>
+    <ellipse cx="210" cy="232" rx="180" ry="10" fill="#000" opacity=".18" />
+    <path d="M30 170 Q24 120 70 112 L120 110 Q150 40 230 40 Q300 40 330 110 Q390 116 394 160 L394 180 Q394 196 378 196 L46 196 Q30 196 30 180 Z" fill={color} stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <path d="M140 110 Q160 60 220 60 L220 110 Z" fill="#bfe6ff" stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <path d="M240 60 Q294 62 312 110 L240 110 Z" fill="#bfe6ff" stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <path d="M30 160 L394 160 L394 180 Q394 196 378 196 L46 196 Q30 196 30 180 Z" fill="#000" opacity=".1" />
+    <rect x="370" y="128" width="22" height="16" rx="5" fill="#fff6d6" stroke={T} strokeWidth={4} />
+    <rect x="30" y="130" width="16" height="16" rx="4" fill={K.rojo} stroke={T} strokeWidth={4} />
+    {[110, 310].map((cx) => (
+      <g key={cx} transform={`rotate(${giro} ${cx} 196)`}>
+        <circle cx={cx} cy="196" r="38" fill="#2b2f38" stroke={T} strokeWidth={G} />
+        <circle cx={cx} cy="196" r="16" fill="#c9ced8" stroke={T} strokeWidth={4} />
+        <path d={`M${cx - 14} 196 L${cx + 14} 196`} stroke={T} strokeWidth="4" />
+      </g>
+    ))}
+  </svg>
+);
+
+export const Camion: React.FC<{ x: number; y: number; s?: number; color?: string; tanque?: boolean; giro?: number }> = ({ x, y, s = 1, color = K.azul, tanque = false, giro = 0 }) => (
+  <svg width={520 * s} height={280 * s} viewBox="0 0 520 280" style={{ position: "absolute", left: x - 260 * s, top: y - 280 * s, overflow: "visible" }}>
+    <ellipse cx="260" cy="272" rx="230" ry="10" fill="#000" opacity=".18" />
+    {tanque ? (
+      <>
+        <rect x="20" y="70" width="330" height="150" rx="75" fill="#e6e9f0" stroke={T} strokeWidth={G} />
+        <rect x="20" y="150" width="330" height="70" rx="0" fill="#000" opacity=".08" />
+        <rect x="60" y="120" width="250" height="40" rx="12" fill={K.amarillo} stroke={T} strokeWidth={4} />
+        <rect x="150" y="52" width="70" height="22" rx="6" fill="#c9ced8" stroke={T} strokeWidth={4} />
+      </>
+    ) : (
+      <rect x="20" y="50" width="330" height="170" rx="14" fill="#f4efe4" stroke={T} strokeWidth={G} />
+    )}
+    <path d="M360 220 L360 90 L440 90 Q470 92 486 140 L500 170 L500 220 Z" fill={color} stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <path d="M380 104 L436 104 Q456 106 468 146 L380 146 Z" fill="#bfe6ff" stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <rect x="14" y="214" width="492" height="18" rx="6" fill="#3a3f55" stroke={T} strokeWidth={4} />
+    {[90, 190, 430].map((cx) => (
+      <g key={cx} transform={`rotate(${giro} ${cx} 236)`}>
+        <circle cx={cx} cy="236" r="34" fill="#2b2f38" stroke={T} strokeWidth={G} />
+        <circle cx={cx} cy="236" r="14" fill="#c9ced8" stroke={T} strokeWidth={4} />
+        <path d={`M${cx - 12} 236 L${cx + 12} 236`} stroke={T} strokeWidth="4" />
+      </g>
+    ))}
+  </svg>
+);
+
+/** Letrero de precios de estación (sin marca) que se voltea de un valor a otro en `flip`. */
+export const LetreroPrecio: React.FC<{ x: number; y: number; titulo: string; antes: string; despues?: string; flip?: number; s?: number }> = ({ x, y, titulo, antes, despues, flip = 1e9, s = 1 }) => {
+  const f = useCurrentFrame();
+  const g = interpolate(f, [flip, flip + 10], [0, 180], clamp);
+  const txt = g < 90 ? antes : despues ?? antes;
+  return (
+    <div style={{ position: "absolute", left: x - 230 * s, top: y - 560 * s, width: 460 * s, height: 560 * s }}>
+      <div style={{ position: "absolute", left: 210 * s, top: 250 * s, width: 40 * s, height: 310 * s, background: "#8e98ad", border: `${G}px solid ${T}` }} />
+      <div style={{ position: "absolute", left: 0, top: 0, width: 460 * s, height: 270 * s, borderRadius: 26 * s, background: K.azul, border: `${G}px solid ${T}`, boxShadow: `0 ${10 * s}px 0 ${T}` }}>
+        <div style={{ fontFamily: redonda, fontWeight: 700, fontSize: 48 * s, color: "#fff", textAlign: "center", marginTop: 16 * s }}>{titulo}</div>
+        <div style={{ position: "absolute", left: 26 * s, right: 26 * s, top: 90 * s, height: 150 * s, borderRadius: 16 * s, background: "#14201a", border: `${G}px solid ${T}`,
+          display: "flex", alignItems: "center", justifyContent: "center", perspective: 600 }}>
+          <div style={{ transform: `rotateX(${g < 90 ? g : g - 180}deg)`, fontFamily: redonda, fontWeight: 700, fontSize: 100 * s, color: g < 90 ? "#ffd23c" : "#ff6b5a", lineHeight: 1 }}>{txt}</div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/** Calculadora de caricatura con pantalla (children). */
+export const Calculadora: React.FC<{ s?: number; children?: React.ReactNode }> = ({ s = 1, children }) => (
+  <div style={{ position: "relative", width: 520 * s, height: 640 * s }}>
+    <svg width={520 * s} height={640 * s} viewBox="0 0 520 640" style={{ position: "absolute", inset: 0 }}>
+      <rect x="16" y="16" width="488" height="608" rx="50" fill="#000" opacity=".18" transform="translate(10 12)" />
+      <rect x="16" y="16" width="488" height="608" rx="50" fill="#3b4a6b" stroke={T} strokeWidth={G} />
+      <rect x="50" y="50" width="420" height="170" rx="22" fill="#cfe8c4" stroke={T} strokeWidth={G} />
+      {Array.from({ length: 12 }, (_, i) => (
+        <rect key={i} x={60 + (i % 4) * 102} y={260 + Math.floor(i / 4) * 116} width="84" height="92" rx="20" fill={i % 4 === 3 ? K.naranja : "#e9edf5"} stroke={T} strokeWidth={G} />
+      ))}
+    </svg>
+    <div style={{ position: "absolute", left: 60 * s, top: 56 * s, width: 400 * s, height: 160 * s, display: "flex", alignItems: "center", justifyContent: "flex-end", paddingRight: 14 * s }}>{children}</div>
+  </div>
+);
+
+/** Billete genérico (rectángulo verde con "$"), NO reproduce billetes reales. */
+export const BilleteGen: React.FC<{ s?: number; giro?: number }> = ({ s = 1, giro = 0 }) => (
+  <svg width={170 * s} height={90 * s} viewBox="0 0 170 90" style={{ rotate: `${giro}deg`, overflow: "visible" }}>
+    <rect x="4" y="4" width="162" height="82" rx="10" fill="#7fd08a" stroke={T} strokeWidth={G} />
+    <rect x="18" y="16" width="134" height="58" rx="6" fill="none" stroke="#3f9a52" strokeWidth="4" />
+    <circle cx="85" cy="45" r="22" fill="#a6e3ae" stroke="#3f9a52" strokeWidth="4" />
+    <text x="85" y="58" textAnchor="middle" fontFamily={redonda} fontWeight={700} fontSize="36" fill="#2e7a40">$</text>
+  </svg>
+);
+
+export const Billetera: React.FC<{ s?: number; abierta?: number }> = ({ s = 1, abierta = 0 }) => (
+  <svg width={320 * s} height={240 * s} viewBox="0 0 320 240" style={{ overflow: "visible" }}>
+    <rect x="20" y="60" width="280" height="170" rx="26" fill="#8f5a2b" stroke={T} strokeWidth={G} />
+    <rect x="40" y={60 - abierta * 40} width="240" height="40" rx="8" fill="#7fd08a" stroke={T} strokeWidth={4} />
+    <path d="M20 90 Q20 40 70 40 L250 40 Q300 40 300 90" fill="#a86a35" stroke={T} strokeWidth={G} transform={`rotate(${-abierta * 18} 20 90)`} />
+    <rect x="220" y="120" width="80" height="50" rx="14" fill="#a86a35" stroke={T} strokeWidth={G} />
+    <circle cx="250" cy="145" r="8" fill={K.amarillo} stroke={T} strokeWidth={3} />
+  </svg>
+);
+
+/** Moneda gigante que se parte como pastel: `k` 0..1 separa el trozo; `parte` es la fracción del trozo grande. */
+export const MonedaPastel: React.FC<{ s?: number; parte: number; k: number; colorA?: string; colorB?: string }> = ({ s = 1, parte, k, colorA = K.rojo, colorB = K.amarillo }) => {
+  const a = parte * Math.PI * 2;
+  const arc = (r: number, a0: number, a1: number) => {
+    const p0 = [Math.sin(a0) * r, -Math.cos(a0) * r], p1 = [Math.sin(a1) * r, -Math.cos(a1) * r];
+    return `M0 0 L${p0[0]} ${p0[1]} A${r} ${r} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${p1[0]} ${p1[1]} Z`;
+  };
+  const mid = a + (Math.PI * 2 - a) / 2;
+  const dx = Math.sin(mid) * 60 * k, dy = -Math.cos(mid) * 60 * k;
+  return (
+    <svg width={460 * s} height={460 * s} viewBox="-230 -230 460 460" style={{ overflow: "visible" }}>
+      <circle cx="10" cy="14" r="200" fill="#000" opacity=".18" />
+      <path d={arc(200, 0, a)} fill={colorA} stroke={T} strokeWidth={G} strokeLinejoin="round" />
+      <path d={arc(200, a, Math.PI * 2)} fill={colorB} stroke={T} strokeWidth={G} strokeLinejoin="round" transform={`translate(${dx} ${dy})`} />
+      <circle cx="0" cy="0" r="170" fill="none" stroke="#fff" strokeWidth="5" opacity=".35" strokeDasharray="14 12" />
+    </svg>
+  );
+};
+
+/** Sello de caucho que baja y golpea en `golpe`. */
+export const SelloCaucho: React.FC<{ golpe: number; s?: number; color?: string }> = ({ golpe, s = 1, color = K.rojo }) => {
+  const f = useCurrentFrame();
+  const y = interpolate(f, [golpe - 10, golpe, golpe + 3, golpe + 14], [-220, 0, 0, -160], clamp);
+  return (
+    <svg width={220 * s} height={260 * s} viewBox="0 0 220 260" style={{ overflow: "visible", translate: `0px ${y * s}px` }}>
+      <rect x="80" y="10" width="60" height="110" rx="28" fill={K.madera} stroke={T} strokeWidth={G} />
+      <rect x="40" y="110" width="140" height="60" rx="12" fill={K.maderaOsc} stroke={T} strokeWidth={G} />
+      <rect x="30" y="170" width="160" height="40" rx="8" fill={color} stroke={T} strokeWidth={G} />
+    </svg>
+  );
+};
+
+/** Flecha gruesa hacia arriba que rebota. */
+export const FlechaArriba: React.FC<{ s?: number; color?: string }> = ({ s = 1, color = K.rojo }) => {
+  const f = useCurrentFrame();
+  return (
+    <svg width={160 * s} height={220 * s} viewBox="0 0 160 220" style={{ overflow: "visible", translate: `0px ${Math.sin(f / 5) * 8 * s}px` }}>
+      <path d="M80 8 L152 96 L108 96 L108 212 L52 212 L52 96 L8 96 Z" fill={color} stroke={T} strokeWidth={G + 1} strokeLinejoin="round" />
+      <path d="M80 8 L152 96 L108 96 L108 212 L80 212 Z" fill="#000" opacity=".12" />
+    </svg>
+  );
+};
+
+/** Pin de mapa que cae con rebote. */
+export const Pin: React.FC<{ x: number; y: number; at: number; color?: string; s?: number }> = ({ x, y, at, color = K.rojo, s = 1 }) => {
+  const f = useCurrentFrame();
+  const p = usePop(at, 240);
+  const cae = interpolate(f, [at, at + 8], [-120, 0], clamp);
+  if (f < at) return null;
+  return (
+    <svg width={60 * s} height={84 * s} viewBox="0 0 60 84" style={{ position: "absolute", left: x - 30 * s, top: y - 80 * s + cae, scale: `${Math.min(1, p)}`, transformOrigin: "50% 100%", overflow: "visible" }}>
+      <ellipse cx="30" cy="80" rx="12" ry="4" fill="#000" opacity=".25" />
+      <path d="M30 80 Q4 46 4 30 A26 26 0 0 1 56 30 Q56 46 30 80 Z" fill={color} stroke={T} strokeWidth={G} strokeLinejoin="round" />
+      <circle cx="30" cy="30" r="9" fill="#fff" stroke={T} strokeWidth={3} />
+    </svg>
+  );
+};
+
+/** Skyline bogotano genérico: edificios de ladrillo y cerros verdes con una iglesita en la cima. */
+export const SkylineBogota: React.FC<{ y?: number }> = ({ y = 1450 }) => (
+  <svg width={1080} height={900} viewBox="0 0 1080 900" style={{ position: "absolute", left: 0, top: y - 800 }}>
+    <path d="M-20 700 L-20 360 Q140 180 300 300 Q430 120 560 110 Q700 130 820 300 Q960 220 1100 330 L1100 700 Z" fill="#5fae5a" stroke={T} strokeWidth={G} strokeLinejoin="round" />
+    <path d="M-20 700 L-20 480 Q260 380 540 460 Q820 380 1100 470 L1100 700 Z" fill="#000" opacity=".1" />
+    <g transform="translate(560 110)">
+      <rect x="-40" y="-60" width="80" height="60" fill="#fff6e3" stroke={T} strokeWidth={4} />
+      <path d="M-50 -60 L0 -100 L50 -60 Z" fill={K.rojo} stroke={T} strokeWidth={4} strokeLinejoin="round" />
+      <rect x="-12" y="-130" width="24" height="40" fill="#fff6e3" stroke={T} strokeWidth={4} />
+      <path d="M0 -150 L0 -130 M-8 -142 L8 -142" stroke={T} strokeWidth={4} />
+    </g>
+    {[[0, 170, 260], [150, 140, 360], [270, 190, 300], [440, 150, 420], [580, 200, 280], [760, 150, 380], [890, 190, 320]].map(([x, w, h], i) => (
+      <g key={i}>
+        <rect x={x} y={800 - h} width={w} height={h + 100} fill={i % 2 ? "#b5583a" : "#c96a45"} stroke={T} strokeWidth={G} />
+        {Array.from({ length: Math.floor(h / 55) * Math.floor(w / 42) }, (_, k) => {
+          const cols = Math.floor(w / 42);
+          return random(`bg${i}-${k}`) > 0.4 ? <rect key={k} x={x + 14 + (k % cols) * 42} y={820 - h + Math.floor(k / cols) * 55} width="18" height="24" rx="3" fill="#ffd77a" /> : null;
+        })}
+      </g>
+    ))}
+  </svg>
+);
+
+/** Estación de servicio genérica: techo con columnas, sin marca. */
+export const Estacion: React.FC<{ y?: number; color?: string }> = ({ y = 1500, color = K.rojo }) => (
+  <svg width={1080} height={700} viewBox="0 0 1080 700" style={{ position: "absolute", left: 0, top: y - 650 }}>
+    <rect x="60" y="40" width="960" height="90" rx="16" fill={color} stroke={T} strokeWidth={G} />
+    <rect x="60" y="100" width="960" height="30" fill="#000" opacity=".12" />
+    <rect x="60" y="40" width="960" height="24" rx="12" fill="#fff" opacity=".3" />
+    {[140, 940].map((x) => <rect key={x} x={x - 22} y="130" width="44" height="520" fill="#e6e9f0" stroke={T} strokeWidth={G} />)}
+  </svg>
+);
