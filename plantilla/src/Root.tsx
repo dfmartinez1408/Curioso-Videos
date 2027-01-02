@@ -5,6 +5,8 @@ import { VideoV2 } from "./v2/VideoV2";
 import { LeyYaEsLeyV2, meta as metaLeyYaEsLeyV2 } from "./videos/v2/LeyYaEsLeyV2";
 import { ColombiaOnuV2, meta as metaColombiaOnuV2 } from "./videos/v2/ColombiaOnuV2";
 import { Uvt2027V2, meta as metaUvt2027V2 } from "./videos/v2/Uvt2027V2";
+import { VideoV3 } from "./v3/VideoV3";
+import { IranEeuuV3 } from "./videos/v3/IranEeuuV3";
 import { SoatOficialV2, meta as metaSoatOficialV2 } from "./videos/v2/SoatOficialV2";
 import { Bolivar, meta as metaBolivar } from "./videos/Bolivar";
 import { Catatumbo, meta as metaCatatumbo } from "./videos/Catatumbo";
@@ -71,8 +73,26 @@ const videosV2 = [
   { id: "SoatOficialV2", carpeta: "soatoficial", Escenas: SoatOficialV2, meta: metaSoatOficialV2 },
 ];
 
+// Estilo v3 "caricatura explicativa" (ilustración plana 2D). Ver ESTILO_CARICATURA.md.
+const videosV3 = [
+  { id: "IranEeuuV3", carpeta: "iran", Escenas: IranEeuuV3 },
+];
+
 export const RemotionRoot: React.FC = () => (
   <>
+    {videosV3.map((v) => (
+      <Composition
+        key={v.id}
+        id={v.id}
+        component={(p: PropsVideo) => <VideoV3 {...p} Escenas={v.Escenas} />}
+        durationInFrames={FPS * 60}
+        fps={FPS}
+        width={W}
+        height={H}
+        defaultProps={{ carpeta: v.carpeta, tiempos: null, boca: [] } as PropsVideo}
+        calculateMetadata={cargar}
+      />
+    ))}
     {videosV2.map((v) => (
       <Composition
         key={v.id}

@@ -19,7 +19,9 @@ Al agregar un recurso nuevo, anótalo aquí con su fuente y su licencia.
 | Íconos (`src/base/graficos.tsx`) | Dibujados en SVG por nosotros | Propia |
 | Bebas Neue | Dharma Type, vía Google Fonts | SIL Open Font License 1.1 |
 | Inter | Rasmus Andersson, vía Google Fonts | SIL Open Font License 1.1 |
-| Mapas (`src/geo/*.json`) | Natural Earth (naturalearthdata.com) | Dominio público |
+| Fredoka (estilo caricatura v3) | The Fredoka Project Authors, vía el paquete npm @fontsource/fredoka | SIL Open Font License 1.1 |
+| Mapas (`src/geo/*.json`, incluido `medio_oriente.json` de ne_50m_admin_0_countries) | Natural Earth (naturalearthdata.com) | Dominio público |
+| Ilustraciones del estilo caricatura v3 (personajes genéricos, banderas simplificadas, aviones, casas, mapas planos) | Dibujadas en SVG por nosotros en `src/v3/Caricatura.tsx` | Propia |
 | Texturas v2: grano, papel y bokeh | Generadas en código (feTurbulence de SVG, canvas 2D, CSS) | Propia |
 | Modelos 3D v2: documento, sello, monedas, paquete, casa y contrato | Construidos en código con geometrías de three.js | Propia |
 | Entorno de luz 3D (RoomEnvironment) | Ejemplos de three.js | MIT |

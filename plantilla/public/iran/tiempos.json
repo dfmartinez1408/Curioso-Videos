@@ -1,0 +1,806 @@
+{
+ "lineas": [
+  {
+   "texto": "¿Qué está pasando entre Estados Unidos e Irán? Te lo explico fácil.",
+   "inicio": 0.0,
+   "fin": 3.76,
+   "palabras": [
+    {
+     "texto": "Qué",
+     "inicio": 0.0,
+     "fin": 0.026
+    },
+    {
+     "texto": "está",
+     "inicio": 0.038,
+     "fin": 0.262
+    },
+    {
+     "texto": "pasando",
+     "inicio": 0.274,
+     "fin": 0.686
+    },
+    {
+     "texto": "entre",
+     "inicio": 0.698,
+     "fin": 0.899
+    },
+    {
+     "texto": "Estados",
+     "inicio": 0.911,
+     "fin": 1.311
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 1.323,
+     "fin": 1.712
+    },
+    {
+     "texto": "e",
+     "inicio": 1.724,
+     "fin": 1.783
+    },
+    {
+     "texto": "Irán",
+     "inicio": 1.795,
+     "fin": 2.196
+    },
+    {
+     "texto": "Te",
+     "inicio": 2.698,
+     "fin": 2.725
+    },
+    {
+     "texto": "lo",
+     "inicio": 2.737,
+     "fin": 2.808
+    },
+    {
+     "texto": "explico",
+     "inicio": 2.819,
+     "fin": 3.267
+    },
+    {
+     "texto": "fácil",
+     "inicio": 3.279,
+     "fin": 3.692
+    }
+   ]
+  },
+  {
+   "texto": "El primero de enero, Estados Unidos e Israel volvieron a atacar a Irán con misiles, aviones y drones. La guerra había empezado en febrero de 2026 y estaba en pausa desde abril.",
+   "inicio": 4.31,
+   "fin": 15.058,
+   "palabras": [
+    {
+     "texto": "El",
+     "inicio": 4.31,
+     "fin": 4.421
+    },
+    {
+     "texto": "primero",
+     "inicio": 4.433,
+     "fin": 4.811
+    },
+    {
+     "texto": "de",
+     "inicio": 4.822,
+     "fin": 4.94
+    },
+    {
+     "texto": "enero",
+     "inicio": 4.952,
+     "fin": 5.341
+    },
+    {
+     "texto": "Estados",
+     "inicio": 5.644,
+     "fin": 6.035
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 6.047,
+     "fin": 6.436
+    },
+    {
+     "texto": "e",
+     "inicio": 6.448,
+     "fin": 6.495
+    },
+    {
+     "texto": "Israel",
+     "inicio": 6.507,
+     "fin": 6.943
+    },
+    {
+     "texto": "volvieron",
+     "inicio": 6.955,
+     "fin": 7.403
+    },
+    {
+     "texto": "a",
+     "inicio": 7.415,
+     "fin": 7.462
+    },
+    {
+     "texto": "atacar",
+     "inicio": 7.474,
+     "fin": 7.863
+    },
+    {
+     "texto": "a",
+     "inicio": 7.875,
+     "fin": 7.933
+    },
+    {
+     "texto": "Irán",
+     "inicio": 7.945,
+     "fin": 8.228
+    },
+    {
+     "texto": "con",
+     "inicio": 8.24,
+     "fin": 8.393
+    },
+    {
+     "texto": "misiles",
+     "inicio": 8.405,
+     "fin": 9.018
+    },
+    {
+     "texto": "aviones",
+     "inicio": 9.321,
+     "fin": 9.813
+    },
+    {
+     "texto": "y",
+     "inicio": 9.825,
+     "fin": 9.872
+    },
+    {
+     "texto": "drones",
+     "inicio": 9.884,
+     "fin": 10.426
+    },
+    {
+     "texto": "La",
+     "inicio": 10.937,
+     "fin": 11.019
+    },
+    {
+     "texto": "guerra",
+     "inicio": 11.031,
+     "fin": 11.314
+    },
+    {
+     "texto": "había",
+     "inicio": 11.326,
+     "fin": 11.538
+    },
+    {
+     "texto": "empezado",
+     "inicio": 11.55,
+     "fin": 11.986
+    },
+    {
+     "texto": "en",
+     "inicio": 11.998,
+     "fin": 12.069
+    },
+    {
+     "texto": "febrero",
+     "inicio": 12.081,
+     "fin": 12.564
+    },
+    {
+     "texto": "de",
+     "inicio": 12.564,
+     "fin": 13.048
+    },
+    {
+     "texto": "2026",
+     "inicio": 13.048,
+     "fin": 13.531
+    },
+    {
+     "texto": "y",
+     "inicio": 13.543,
+     "fin": 13.602
+    },
+    {
+     "texto": "estaba",
+     "inicio": 13.614,
+     "fin": 13.956
+    },
+    {
+     "texto": "en",
+     "inicio": 13.968,
+     "fin": 14.085
+    },
+    {
+     "texto": "pausa",
+     "inicio": 14.097,
+     "fin": 14.427
+    },
+    {
+     "texto": "desde",
+     "inicio": 14.439,
+     "fin": 14.687
+    },
+    {
+     "texto": "abril",
+     "inicio": 14.699,
+     "fin": 15.029
+    }
+   ]
+  },
+  {
+   "texto": "Piénsalo como una pelea entre vecinos que tenía una tregua frágil. Ahora volvieron a volar las piedras.",
+   "inicio": 15.608,
+   "fin": 21.261,
+   "palabras": [
+    {
+     "texto": "Piénsalo",
+     "inicio": 15.608,
+     "fin": 15.987
+    },
+    {
+     "texto": "como",
+     "inicio": 15.998,
+     "fin": 16.199
+    },
+    {
+     "texto": "una",
+     "inicio": 16.211,
+     "fin": 16.435
+    },
+    {
+     "texto": "pelea",
+     "inicio": 16.447,
+     "fin": 16.765
+    },
+    {
+     "texto": "entre",
+     "inicio": 16.777,
+     "fin": 16.989
+    },
+    {
+     "texto": "vecinos",
+     "inicio": 17.001,
+     "fin": 17.461
+    },
+    {
+     "texto": "que",
+     "inicio": 17.472,
+     "fin": 17.59
+    },
+    {
+     "texto": "tenía",
+     "inicio": 17.602,
+     "fin": 17.932
+    },
+    {
+     "texto": "una",
+     "inicio": 17.944,
+     "fin": 18.145
+    },
+    {
+     "texto": "tregua",
+     "inicio": 18.156,
+     "fin": 18.498
+    },
+    {
+     "texto": "frágil",
+     "inicio": 18.51,
+     "fin": 18.923
+    },
+    {
+     "texto": "Ahora",
+     "inicio": 19.475,
+     "fin": 19.691
+    },
+    {
+     "texto": "volvieron",
+     "inicio": 19.703,
+     "fin": 20.174
+    },
+    {
+     "texto": "a",
+     "inicio": 20.186,
+     "fin": 20.21
+    },
+    {
+     "texto": "volar",
+     "inicio": 20.222,
+     "fin": 20.528
+    },
+    {
+     "texto": "las",
+     "inicio": 20.54,
+     "fin": 20.705
+    },
+    {
+     "texto": "piedras",
+     "inicio": 20.717,
+     "fin": 21.259
+    }
+   ]
+  },
+  {
+   "texto": "Trump dice que Irán planeaba atentados contra funcionarios estadounidenses y quería reconstruir su programa nuclear. Israel también habla de frenar ese programa.",
+   "inicio": 21.811,
+   "fin": 30.444,
+   "palabras": [
+    {
+     "texto": "Trump",
+     "inicio": 21.811,
+     "fin": 22.047
+    },
+    {
+     "texto": "dice",
+     "inicio": 22.059,
+     "fin": 22.353
+    },
+    {
+     "texto": "que",
+     "inicio": 22.365,
+     "fin": 22.495
+    },
+    {
+     "texto": "Irán",
+     "inicio": 22.507,
+     "fin": 22.778
+    },
+    {
+     "texto": "planeaba",
+     "inicio": 22.79,
+     "fin": 23.214
+    },
+    {
+     "texto": "atentados",
+     "inicio": 23.226,
+     "fin": 23.792
+    },
+    {
+     "texto": "contra",
+     "inicio": 23.804,
+     "fin": 24.052
+    },
+    {
+     "texto": "funcionarios",
+     "inicio": 24.063,
+     "fin": 24.712
+    },
+    {
+     "texto": "estadounidenses",
+     "inicio": 24.724,
+     "fin": 25.62
+    },
+    {
+     "texto": "y",
+     "inicio": 25.632,
+     "fin": 25.702
+    },
+    {
+     "texto": "quería",
+     "inicio": 25.714,
+     "fin": 26.033
+    },
+    {
+     "texto": "reconstruir",
+     "inicio": 26.044,
+     "fin": 26.681
+    },
+    {
+     "texto": "su",
+     "inicio": 26.693,
+     "fin": 26.835
+    },
+    {
+     "texto": "programa",
+     "inicio": 26.846,
+     "fin": 27.283
+    },
+    {
+     "texto": "nuclear",
+     "inicio": 27.294,
+     "fin": 27.813
+    },
+    {
+     "texto": "Israel",
+     "inicio": 28.323,
+     "fin": 28.665
+    },
+    {
+     "texto": "también",
+     "inicio": 28.676,
+     "fin": 29.03
+    },
+    {
+     "texto": "habla",
+     "inicio": 29.042,
+     "fin": 29.231
+    },
+    {
+     "texto": "de",
+     "inicio": 29.242,
+     "fin": 29.349
+    },
+    {
+     "texto": "frenar",
+     "inicio": 29.36,
+     "fin": 29.714
+    },
+    {
+     "texto": "ese",
+     "inicio": 29.726,
+     "fin": 29.903
+    },
+    {
+     "texto": "programa",
+     "inicio": 29.915,
+     "fin": 30.444
+    }
+   ]
+  },
+  {
+   "texto": "Irán lo niega: dice que no busca una bomba atómica. Y respondió con misiles y drones contra Israel y contra objetivos de Estados Unidos en Medio Oriente.",
+   "inicio": 30.994,
+   "fin": 39.899,
+   "palabras": [
+    {
+     "texto": "Irán",
+     "inicio": 30.994,
+     "fin": 31.292
+    },
+    {
+     "texto": "lo",
+     "inicio": 31.303,
+     "fin": 31.386
+    },
+    {
+     "texto": "niega",
+     "inicio": 31.398,
+     "fin": 31.818
+    },
+    {
+     "texto": "dice",
+     "inicio": 32.318,
+     "fin": 32.595
+    },
+    {
+     "texto": "que",
+     "inicio": 32.607,
+     "fin": 32.713
+    },
+    {
+     "texto": "no",
+     "inicio": 32.725,
+     "fin": 32.866
+    },
+    {
+     "texto": "busca",
+     "inicio": 32.878,
+     "fin": 33.173
+    },
+    {
+     "texto": "una",
+     "inicio": 33.185,
+     "fin": 33.35
+    },
+    {
+     "texto": "bomba",
+     "inicio": 33.362,
+     "fin": 33.633
+    },
+    {
+     "texto": "atómica",
+     "inicio": 33.645,
+     "fin": 34.197
+    },
+    {
+     "texto": "Y",
+     "inicio": 34.697,
+     "fin": 34.764
+    },
+    {
+     "texto": "respondió",
+     "inicio": 34.776,
+     "fin": 35.295
+    },
+    {
+     "texto": "con",
+     "inicio": 35.307,
+     "fin": 35.448
+    },
+    {
+     "texto": "misiles",
+     "inicio": 35.46,
+     "fin": 35.967
+    },
+    {
+     "texto": "y",
+     "inicio": 35.979,
+     "fin": 36.026
+    },
+    {
+     "texto": "drones",
+     "inicio": 36.038,
+     "fin": 36.38
+    },
+    {
+     "texto": "contra",
+     "inicio": 36.391,
+     "fin": 36.686
+    },
+    {
+     "texto": "Israel",
+     "inicio": 36.698,
+     "fin": 37.123
+    },
+    {
+     "texto": "y",
+     "inicio": 37.134,
+     "fin": 37.193
+    },
+    {
+     "texto": "contra",
+     "inicio": 37.205,
+     "fin": 37.5
+    },
+    {
+     "texto": "objetivos",
+     "inicio": 37.512,
+     "fin": 38.054
+    },
+    {
+     "texto": "de",
+     "inicio": 38.066,
+     "fin": 38.149
+    },
+    {
+     "texto": "Estados",
+     "inicio": 38.16,
+     "fin": 38.573
+    },
+    {
+     "texto": "Unidos",
+     "inicio": 38.585,
+     "fin": 38.974
+    },
+    {
+     "texto": "en",
+     "inicio": 38.986,
+     "fin": 39.116
+    },
+    {
+     "texto": "Medio",
+     "inicio": 39.127,
+     "fin": 39.41
+    },
+    {
+     "texto": "Oriente",
+     "inicio": 39.422,
+     "fin": 39.894
+    }
+   ]
+  },
+  {
+   "texto": "Según Irán, ya hay cerca de 100 muertos. Trump dice que esto tomará el tiempo que sea necesario.",
+   "inicio": 40.449,
+   "fin": 46.239,
+   "palabras": [
+    {
+     "texto": "Según",
+     "inicio": 40.449,
+     "fin": 40.76
+    },
+    {
+     "texto": "Irán",
+     "inicio": 40.772,
+     "fin": 41.079
+    },
+    {
+     "texto": "ya",
+     "inicio": 41.35,
+     "fin": 41.515
+    },
+    {
+     "texto": "hay",
+     "inicio": 41.527,
+     "fin": 41.609
+    },
+    {
+     "texto": "cerca",
+     "inicio": 41.621,
+     "fin": 41.963
+    },
+    {
+     "texto": "de",
+     "inicio": 41.975,
+     "fin": 42.081
+    },
+    {
+     "texto": "100",
+     "inicio": 42.093,
+     "fin": 42.506
+    },
+    {
+     "texto": "muertos",
+     "inicio": 42.506,
+     "fin": 42.903
+    },
+    {
+     "texto": "Trump",
+     "inicio": 43.403,
+     "fin": 43.629
+    },
+    {
+     "texto": "dice",
+     "inicio": 43.641,
+     "fin": 43.935
+    },
+    {
+     "texto": "que",
+     "inicio": 43.947,
+     "fin": 44.1
+    },
+    {
+     "texto": "esto",
+     "inicio": 44.112,
+     "fin": 44.36
+    },
+    {
+     "texto": "tomará",
+     "inicio": 44.372,
+     "fin": 44.702
+    },
+    {
+     "texto": "el",
+     "inicio": 44.714,
+     "fin": 44.82
+    },
+    {
+     "texto": "tiempo",
+     "inicio": 44.832,
+     "fin": 45.185
+    },
+    {
+     "texto": "que",
+     "inicio": 45.197,
+     "fin": 45.315
+    },
+    {
+     "texto": "sea",
+     "inicio": 45.327,
+     "fin": 45.574
+    },
+    {
+     "texto": "necesario",
+     "inicio": 45.586,
+     "fin": 46.239
+    }
+   ]
+  },
+  {
+   "texto": "¿Crees que esto se va a calmar?",
+   "inicio": 46.789,
+   "fin": 48.278,
+   "palabras": [
+    {
+     "texto": "Crees",
+     "inicio": 46.789,
+     "fin": 47.018
+    },
+    {
+     "texto": "que",
+     "inicio": 47.03,
+     "fin": 47.183
+    },
+    {
+     "texto": "esto",
+     "inicio": 47.195,
+     "fin": 47.443
+    },
+    {
+     "texto": "se",
+     "inicio": 47.455,
+     "fin": 47.584
+    },
+    {
+     "texto": "va",
+     "inicio": 47.596,
+     "fin": 47.738
+    },
+    {
+     "texto": "a",
+     "inicio": 47.749,
+     "fin": 47.797
+    },
+    {
+     "texto": "calmar",
+     "inicio": 47.808,
+     "fin": 48.278
+    }
+   ]
+  },
+  {
+   "texto": "Soy Curioso Natural. ¿Y tú, qué tan curioso eres? Te leo en los comentarios.",
+   "inicio": 48.828,
+   "fin": 54.084,
+   "palabras": [
+    {
+     "texto": "Soy",
+     "inicio": 48.828,
+     "fin": 49.036
+    },
+    {
+     "texto": "Curioso",
+     "inicio": 49.047,
+     "fin": 49.507
+    },
+    {
+     "texto": "Natural",
+     "inicio": 49.519,
+     "fin": 50.014
+    },
+    {
+     "texto": "Y",
+     "inicio": 50.52,
+     "fin": 50.58
+    },
+    {
+     "texto": "tú",
+     "inicio": 50.591,
+     "fin": 50.839
+    },
+    {
+     "texto": "qué",
+     "inicio": 51.11,
+     "fin": 51.228
+    },
+    {
+     "texto": "tan",
+     "inicio": 51.24,
+     "fin": 51.393
+    },
+    {
+     "texto": "curioso",
+     "inicio": 51.405,
+     "fin": 51.889
+    },
+    {
+     "texto": "eres",
+     "inicio": 51.9,
+     "fin": 52.294
+    },
+    {
+     "texto": "Te",
+     "inicio": 52.794,
+     "fin": 52.813
+    },
+    {
+     "texto": "leo",
+     "inicio": 52.825,
+     "fin": 53.061
+    },
+    {
+     "texto": "en",
+     "inicio": 53.073,
+     "fin": 53.132
+    },
+    {
+     "texto": "los",
+     "inicio": 53.144,
+     "fin": 53.262
+    },
+    {
+     "texto": "comentarios",
+     "inicio": 53.273,
+     "fin": 54.052
+    }
+   ]
+  }
+ ],
+ "duracion": 55.284
+}
