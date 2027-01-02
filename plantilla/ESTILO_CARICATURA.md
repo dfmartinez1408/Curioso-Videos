@@ -1,6 +1,14 @@
 # Estilo "caricatura explicativa" (v3) — referencia de Diego, 2 ene 2027
 
-Objetivo: videos como el reel de referencia (noticia explicada con dibujos planos tipo caricatura). Se suma a la plantilla v2 como un estilo nuevo, sin borrar v2.
+Objetivo: videos como el reel de referencia (noticia explicada con dibujos planos tipo caricatura).
+
+**DESDE EL 2 DE ENERO DE 2027 ESTE ES EL ESTILO POR DEFECTO DE TODOS LOS VIDEOS** (decisión de Diego: "que así sean todos de acá en adelante"). Noticias internacionales, economía, leyes, curiosidades: todo en v3. La plantilla v2 se conserva en el repo solo como respaldo; no se usa salvo que Diego lo pida.
+
+## Adaptación a temas de plata / economía / leyes
+- Personaje guía genérico por video (conductor, trabajador, estudiante, familia) que vive la noticia y reacciona; se repite en casi todas las escenas.
+- Cifras dentro del dibujo: letreros de estación, pizarras, calculadoras, recibos, calendarios, surtidores, billeteras; contadores que terminan en el valor EXACTO y se quedan quietos 1 s.
+- Mapas planos de Colombia (COLOMBIA en naranja con nombre grande) para datos por ciudad o región; skylines colombianos genéricos sin logos.
+- Nada de logos reales de marcas, ni billetes reales, ni rostros de funcionarios; leyes y entidades solo como carteles con su nombre.
 
 ## Cómo se ve
 - Ilustración vectorial PLANA 2D (nada de 3D): formas simples, contorno oscuro grueso (4–6 px), sombras planas de un solo tono, brillos simples. Look de libro infantil / caricatura educativa.
